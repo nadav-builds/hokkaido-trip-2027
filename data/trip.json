@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Hokkaido by Bike 2027",
-    "subtitle": "Tokyo → 13 days cycling Eastern Hokkaido (lakes, Shiretoko, the orca strait, the foggy far east, oysters and cranes) → back to Tokyo for Radiohead. A little Japanese every day.",
-    "version": "2.2.1",
+    "subtitle": "Innsbruck → Tokyo → 13 days cycling Eastern Hokkaido, Memanbetsu → Obihiro (volcanic lakes, Shiretoko, the orca strait, the foggy far east, oysters, cranes, Lake Akan, the Tokachi plains) → Radiohead in Saitama. A little Japanese every day.",
+    "version": "3.0.0",
     "updated": "2026-11-27",
-    "versionNote": "Added a practical guide to rinko: what the bike bag is, how heavy, which type, how to use it on trains.",
+    "versionNote": "Option C: ends in Obihiro via Lake Akan and Lake Onneto. Leaves Munich 27 May and flies straight through to Memanbetsu, ≈815 km base (≈900 with the extras), fly to Tokyo 10 Jun, Radiohead 11 Jun.",
     "repo": "nadav-builds/hokkaido-trip-2027",
-    "glanceLead": "Fly Innsbruck → Munich → Tokyo, landing Thu 27 May. Fly to Memanbetsu (MMB) Fri 28 May, ride to Kushiro (KUH), fly back Wed 9 Jun. One Tokyo buffer day, then Radiohead on Fri 11 Jun. The day-by-day below is still the ≈715 km version: see 'Route length & airports' to stretch it to 900.",
+    "glanceLead": "Leave Munich Thu 27 May (after work), land at Haneda Fri 28 May, and connect straight to Memanbetsu. Ride 29 May – 10 Jun, ending at Tokachi-Obihiro (OBO). Fly to Tokyo Thu 10 Jun, then Radiohead Fri 11 Jun.",
     "daysLead": "Each day has a plan, wildlife odds, what to eat, practical notes and a few Japanese phrases. Rest-ish days are green. Nothing here is fixed: question everything.",
     "chips": [
       {
@@ -18,29 +18,29 @@
         "c": "matcha"
       },
       {
-        "t": "🚄 bike + train OK",
+        "t": "≈815 km base · ≈900 with extras",
         "c": "ai"
       }
     ]
   },
-  "glanceNote": "<p><b>Why fly back on the 9th?</b> Kushiro is one of Japan's foggiest airports in June. Flying back on 9 Jun leaves the morning of 10 Jun as a backup flight, and still a day before the show. Want more riding? Fly back 10 Jun morning instead (see the options).</p>",
+  "glanceNote": "<p><b>The buffer:</b> there's no spare Tokyo day any more. Instead, Obihiro has a train backup: if the 10 Jun flight cancels, JR to New Chitose (≈2.5 h) has dozens of flights to Haneda the same evening. Fog is also much less of a problem at Obihiro than at Kushiro.</p><p><b>Extras for more km</b> (each listed on its day): full Mashū rim +15 · Aidomari spin +25 · Nosappu sunrise +45 · Hosooka viewpoint +30. That's ≈815 base → ≈930 with all of them.</p>",
   "days": [
     {
       "id": "t0",
-      "date": "2027-05-27",
+      "date": "2027-05-28",
       "label": "Arrive",
       "type": "tokyo",
-      "short": "Land in Tokyo, sleep near Haneda",
-      "title": "Land in Tokyo, sleep near Haneda",
-      "sleep": "Near Haneda (HND)",
+      "short": "Land Haneda → fly through to Memanbetsu",
+      "title": "Land in Tokyo and fly straight through to Hokkaido",
+      "sleep": "Memanbetsu (or near Haneda if no same-day connection)",
       "plan": [
-        "Land, buy an IC card (Suica / PASMO) or add one to your phone, and get an eSIM or pocket Wi-Fi",
-        "Check the bikes survived the flight. Unbox at the hotel if there's space",
-        "Send everything we won't ride with to our Kushiro hotel by <i>takkyūbin</i> (Yamato TA-Q-BIN) from the hotel front desk. It takes 2–3 days, so it'll be waiting on 8 Jun",
-        "Early night: the MMB flight is in the morning"
+        "Overnight Munich → Haneda (left Munich 27 May after work)",
+        "IC card (Suica/PASMO) and eSIM at Haneda",
+        "<b>Same-day connection to Memanbetsu</b> (ANA/AIRDO or JAL) if the arrival time allows. Book it on the same ticket. Otherwise sleep near Haneda and take the first flight on 29 May (Day 1 gets shorter)",
+        "Send non-riding bags ahead to the Obihiro hotel by <i>takkyūbin</i> (Yamato), from Haneda's delivery counters"
       ],
       "food": [
-        "Convenience-store dinner: onigiri, karaage, a cold tea. A rite of passage"
+        "Konbini dinner wherever we land: onigiri, karaage, cold tea"
       ],
       "jp": [
         {
@@ -82,20 +82,33 @@
           "kana": "つかれたー",
           "note": "After a 14 h flight. The long 'aaa' is part of it.",
           "tone": "casual"
+        },
+        {
+          "jp": "駅",
+          "kana": "えき",
+          "romaji": "eki",
+          "en": "station",
+          "note": "〜駅はどこですか? = where is ~ station?"
+        },
+        {
+          "jp": "これはいくらですか",
+          "romaji": "kore wa ikura desu ka?",
+          "en": "How much is this?",
+          "note": "Or show your phone calculator."
         }
       ],
       "lesson": "Japanese politeness is mostly built into the verb ending. If you stick to the polite <i>-masu / desu</i> forms on this page, you'll never sound rude."
     },
     {
       "id": "d1",
-      "date": "2027-05-28",
+      "date": "2027-05-29",
       "label": "Day 1",
       "type": "ride",
-      "short": "MMB → Bihoro Pass → Lake Kussharo",
-      "title": "Fly north, climb Bihoro Pass, drop to a caldera lake",
-      "km": 60,
+      "short": "MMB → Bihoro Pass → Lake Kussharo → Kawayu",
+      "title": "Bihoro Pass, a caldera lake, a hot-spring village",
+      "km": 70,
       "climb": 650,
-      "sleep": "Lake Kussharo shore (Sunayu / Wakoto area)",
+      "sleep": "Kawayu Onsen",
       "route": [
         [
           43.88,
@@ -114,36 +127,27 @@
           144.33
         ],
         [
-          43.632,
-          144.35
+          43.636,
+          144.44
         ]
       ],
-      "intro": "Day 1 has the best view in eastern Hokkaido: from Bihoro Pass (525 m) the whole Kussharo caldera spreads below you.",
+      "intro": "If we slept in Memanbetsu, this is a full first day. From Bihoro Pass (525 m) the whole Kussharo caldera spreads below you.",
       "plan": [
-        "Morning flight HND → MMB (≈1 h 45 min). Assemble the bikes in the arrivals hall",
-        "≈12 km to Bihoro town. Lunch and supplies at a Seicomart, Hokkaido's own convenience-store chain",
-        "R243 climbs steadily, ≈25 km to Bihoro Pass. Take the photo stop",
-        "Descend to the lake. Dig your own hot pool in the sand at <b>Sunayu</b>, or use the free lakeside <b>Wakoto</b> open-air bath"
+        "Bikes assembled (last night, ideally) → ≈12 km to Bihoro town, supplies at Seicomart",
+        "R243 climbs steadily ≈25 km to <b>Bihoro Pass</b>",
+        "Down to the lake: <b>Wakoto peninsula</b> free open-air bath, <b>Sunayu</b> (dig your own hot pool in the sand)",
+        "Along the east shore to <b>Kawayu Onsen</b>: free footbath, sulphur-scented village"
       ],
       "wildlife": [
         "Ezo sika deer at dusk on the forest roads: high odds",
         "Kussharo is a winter swan lake. In late May you'll see mostly ducks, and the odd white-tailed eagle"
       ],
       "food": [
-        "Dinner at the inn: book 1 night + 2 meals (<i>ippaku nishoku</i>). Restaurants around the lake are sparse"
+        "Inn dinner (1 night + 2 meals). Few restaurants around here"
       ],
       "notes": [
-        "Rides after a morning flight start late, so this day is deliberately mid-length",
-        "Bike boxes or bags: arrange to store them at MMB, or post them to the Kushiro hotel (see Practical)",
-        "Sunrise ≈ 3:45, sunset ≈ 19:00: Hokkaido has very long, very early days in June"
-      ],
-      "events": [
-        {
-          "start": "07:30",
-          "end": "09:15",
-          "title": "✈ HND → MMB (time TBC)",
-          "note": "Check bike bags in at least 60 min before departure."
-        }
+        "Sunrise ≈3:45, sunset ≈19:00",
+        "If we flew in this morning instead, stop at Kussharo's Sunayu (≈60 km)"
       ],
       "jp": [
         {
@@ -193,26 +197,18 @@
     },
     {
       "id": "d2",
-      "date": "2027-05-29",
+      "date": "2027-05-30",
       "label": "Day 2",
       "type": "ride",
-      "short": "Lake Mashū rim → Mt Iō → Nogami Pass → Kiyosato",
-      "title": "Japan's clearest lake, a smoking volcano, a salmon waterfall",
-      "km": 78,
-      "climb": 900,
-      "sleep": "Kiyosato (or Shari town)",
+      "short": "Mashū 3rd viewpoint → Iōzan → Nogami Pass → Kiyosato → Shari",
+      "title": "Japan's clearest lake, a smoking volcano, the salmon falls",
+      "km": 75,
+      "climb": 850,
+      "sleep": "Shari",
       "route": [
         [
-          43.632,
-          144.35
-        ],
-        [
-          43.485,
-          144.46
-        ],
-        [
-          43.548,
-          144.513
+          43.636,
+          144.44
         ],
         [
           43.588,
@@ -227,21 +223,23 @@
           144.458
         ],
         [
-          43.76,
-          144.48
+          43.74,
+          144.47
         ],
         [
           43.836,
           144.597
+        ],
+        [
+          43.91,
+          144.666
         ]
       ],
-      "intro": "The hardest day of the trip. Lake Mashū sits in a crater with almost no inflow, and it's famous for being hidden in fog. A clear view is a gift.",
       "plan": [
-        "Around the lake to Teshikaga, then the climb to <b>Mashū 1st viewpoint</b>, then the rim road to the <b>3rd viewpoint</b>: the best one",
-        "Long descent to Kawayu Onsen. Free footbath. Detour to <b>Mt Iō (Iōzan)</b>, where yellow sulphur vents hiss right beside the road",
-        "North on R391 over <b>Nogami Pass</b> to Kiyosato",
-        "Late afternoon: <b>Sakura-no-taki</b> falls, where cherry salmon (<i>sakura-masu</i>) leap the waterfall, June–August. Early June is the very start, so it's a maybe",
-        "Optional: <b>Kaminoko-ike</b>, a cobalt spring pond about 2 km down a gravel forest road"
+        "Early climb to <b>Lake Mashū 3rd viewpoint</b> (≈12 km, +450 m) and back down. Mashū is often hidden in fog, so a clear view is lucky",
+        "<b>Iōzan</b>: yellow sulphur vents hissing beside the road. Onsen-steamed eggs",
+        "North over <b>Nogami Pass</b> to Kiyosato. <b>Sakura-no-taki</b>, where cherry salmon leap the falls (June–Aug, so early June is a maybe)",
+        "Flat run into Shari, the gateway town to Shiretoko"
       ],
       "wildlife": [
         "Sakura-masu jumping (maybe, it's early)",
@@ -249,12 +247,10 @@
         "Bears live in these forests: bells on"
       ],
       "food": [
-        "Teshikaga is buckwheat country: lunch on <b>soba</b>",
-        "Onsen-steamed eggs at Iōzan"
+        "Shari: first proper seafood dinner on the Okhotsk coast"
       ],
       "notes": [
-        "Water and snacks up front: few shops between Kawayu and Kiyosato",
-        "If legs are tired, take a shorter Mashū option: skip the 1st viewpoint and go straight Kawayu → 3rd viewpoint and back"
+        "Extra (+≈15 km): the full Mashū rim to the 1st viewpoint and down to Teshikaga"
       ],
       "jp": [
         {
@@ -303,19 +299,15 @@
     },
     {
       "id": "d3",
-      "date": "2027-05-30",
+      "date": "2027-05-31",
       "label": "Day 3",
       "type": "ride",
       "short": "Shari → Oshinkoshin Falls → Utoro, bear boat",
       "title": "Okhotsk coast into Shiretoko, then a boat to look for bears",
-      "km": 52,
-      "climb": 350,
-      "sleep": "Utoro Onsen (2 nights)",
+      "km": 42,
+      "climb": 300,
+      "sleep": "Utoro Onsen",
       "route": [
-        [
-          43.836,
-          144.597
-        ],
         [
           43.91,
           144.666
@@ -331,10 +323,10 @@
       ],
       "intro": "Shiretoko is a UNESCO site with one of the densest brown-bear populations on Earth. The safest way to see bears well is from the sea.",
       "plan": [
-        "Flat coast road R334 along the Sea of Okhotsk. Cliffs and sea stacks start after Shari",
-        "<b>Oshinkoshin Falls</b>: twin falls right beside the road",
-        "Utoro by early afternoon. Take a <b>small-boat brown bear cruise</b> along the peninsula's roadless west coast. Bears forage on the beaches in early summer",
-        "Sunset from <b>Yūhidai</b> (sunset terrace), then onsen"
+        "Coast road R334. Sea stacks and cliffs start after Shari",
+        "<b>Oshinkoshin Falls</b>, twin falls right by the road",
+        "Utoro by lunch. <b>Afternoon small-boat brown bear cruise</b> along the roadless west coast",
+        "Sunset at <b>Yūhidai</b>, onsen"
       ],
       "wildlife": [
         "Brown bear (<i>higuma</i>) from the boat: good odds in early summer, not guaranteed",
@@ -402,14 +394,14 @@
     },
     {
       "id": "d4",
-      "date": "2027-05-31",
+      "date": "2027-06-01",
       "label": "Day 4",
-      "type": "rest",
-      "short": "Shiretoko Five Lakes + Furepe Falls",
-      "title": "Shiretoko Five Lakes and the cliff-top waterfall",
-      "km": 32,
-      "climb": 450,
-      "sleep": "Utoro Onsen",
+      "type": "ride",
+      "short": "Five Lakes boardwalk → Shiretoko Pass (738 m) → Rausu",
+      "title": "Five Lakes at dawn, then over the spine of the peninsula",
+      "km": 56,
+      "climb": 1100,
+      "sleep": "Rausu (2 nights)",
       "route": [
         [
           44.071,
@@ -420,32 +412,37 @@
           145.08
         ],
         [
-          44.09,
-          145.04
+          44.064,
+          145.028
         ],
         [
-          44.071,
-          144.993
+          44.044,
+          145.088
+        ],
+        [
+          44.018,
+          145.19
         ]
       ],
+      "intro": "The big climbing day: Five Lakes before the tour buses, then sea level to 738 m and down to the orca strait, with Kunashiri Island on the horizon.",
       "plan": [
-        "Ride ≈14 km up to <b>Shiretoko Goko (Five Lakes)</b>",
-        "The <b>elevated boardwalk</b> (≈800 m, electric-fenced, free) to the first lake, with mountains behind it",
-        "For all five lakes on the ground trail: in bear season (≈10 May–31 Jul) you can only go <b>with a licensed guide</b>. Book a ≈3 h guided walk",
-        "Back down to the <b>Shiretoko Nature Center</b>. Walk the easy trail to <b>Furepe Falls</b>, where groundwater pours straight off a sea cliff",
-        "Optional: Kamuiwakka direction past the lakes. Road status changes, so check on the day"
+        "Early ride up to <b>Shiretoko Goko (Five Lakes)</b>, ≈14 km. The free <b>elevated boardwalk</b> (≈800 m, electric-fenced) has mountain views and sometimes bears",
+        "(The full ground loop needs a licensed guide in bear season, ≈3 h. Only if we're feeling strong)",
+        "Back past the <b>Nature Center</b>. Short walk to <b>Furepe Falls</b>, which pour off a sea cliff",
+        "Climb <b>Shiretoko Pass</b> (≈15 km). Snowfields and Mt Rausu",
+        "Descend to Rausu. Evening: <b>Kumanoyu</b> free riverside onsen (wash first, local rules)"
       ],
       "wildlife": [
-        "Bears are often seen from the boardwalk (safe behind the fence)",
-        "Sika deer grazing by the road",
-        "Steller's sea eagles have left by June, but white-tailed eagles stay all year"
+        "Bears from the boardwalk (behind the fence)",
+        "Sika deer and foxes by the road",
+        "White-tailed eagles. (Steller's sea eagles have left by June)"
       ],
       "food": [
-        "Picnic from the Utoro Seicomart, or lunch at the Nature Center café"
+        "Rausu: <b>kinki</b> rockfish, <b>Rausu kombu</b>, <b>tokishirazu</b> spring salmon"
       ],
       "notes": [
-        "Guided-walk dates and rules change yearly: confirm with the Shiretoko Nature Center or the Five Lakes field house",
-        "Rent or buy bear spray here. You can't fly with it"
+        "Windproof layer for the descent: the pass can be ≈5 °C and foggy",
+        "Rent or buy bear spray in Utoro. You can't fly with it"
       ],
       "jp": [
         {
@@ -488,41 +485,47 @@
           "kana": "ゆっくりいこう",
           "note": "yukkuri = slowly, relaxed. Also 'goyukkuri' = 'take your time' from hosts.",
           "tone": "casual"
+        },
+        {
+          "jp": "峠",
+          "kana": "とうげ",
+          "romaji": "tōge",
+          "en": "mountain pass",
+          "note": "知床峠 = Shiretoko Tōge. A kanji invented in Japan: 'mountain' + 'up' + 'down'."
         }
       ],
       "lesson": "<i>…ne</i> at the end means 'isn't it?' and invites agreement. Japanese conversation runs on <i>ne</i>."
     },
     {
       "id": "d5",
-      "date": "2027-06-01",
+      "date": "2027-06-02",
       "label": "Day 5",
-      "type": "ride",
-      "short": "Shiretoko Pass (738 m) → Rausu, orca cruise #1",
-      "title": "Over the spine of the peninsula to the orca strait",
-      "km": 35,
-      "climb": 750,
-      "sleep": "Rausu (2 nights)",
+      "type": "rest",
+      "short": "Rausu: two orca cruises",
+      "title": "Orca day: morning cruise, and a second chance in the afternoon",
+      "km": 20,
+      "climb": 100,
+      "sleep": "Rausu",
       "route": [
         [
-          44.071,
-          144.993
+          44.018,
+          145.19
         ],
         [
-          44.044,
-          145.088
+          44.095,
+          145.28
         ],
         [
           44.018,
           145.19
         ]
       ],
-      "intro": "One clean climb from sea level to 738 m in ≈18 km, with Mt Rausu (1,661 m) beside you, then a fast drop to the Nemuro Strait with Kunashiri Island on the horizon.",
       "plan": [
-        "Start early: cooler, and fewer tour buses on R334",
-        "Photo at the pass: Mt Rausu, and often snowfields still in early June",
-        "Descend to Rausu by late morning. Check in and drop the bags",
-        "<b>Afternoon orca/whale cruise #1</b> from Rausu port",
-        "Evening: <b>Kumanoyu</b>, a free riverside open-air onsen run by locals. Strict etiquette: wash first"
+        "<b>Orca cruise #1</b>, morning",
+        "Lunch at Michi-no-eki Shiretoko Rausu (seafood restaurant + market)",
+        "<b>Orca cruise #2</b>, afternoon. Or swap it for a sperm-whale/bird route if #1 delivered",
+        "<b>Seseki Onsen</b>: a hot spring in a rock pool on the beach, only at low tide",
+        "Optional spin north to Aidomari, where the road ends (+≈25 km)"
       ],
       "wildlife": [
         "<b>Orcas</b>: Rausu is Japan's best orca spot, peak May–June",
@@ -530,18 +533,20 @@
         "Bears and foxes near the pass road: ride as a pair, no stopping in the forest"
       ],
       "food": [
-        "Rausu specialities: <b>kinki</b> (grilled rockfish), <b>Rausu kombu</b> (the 'king of kelp'), and <b>tokishirazu</b>, the spring-run salmon caught in exactly this season"
-      ],
-      "notes": [
-        "The pass can be cold (≈5 °C) and foggy even when the coast is warm. Bring a windproof layer for the descent",
-        "The pass road closes in winter and usually opens late April. Check the date in May"
+        "Grilled kinki, uni, ikura bowls: this is the place"
       ],
       "events": [
         {
+          "start": "08:00",
+          "end": "10:30",
+          "title": "🐋 Rausu orca cruise #1 (time TBC)",
+          "note": "Check in 30 min before, ticket office behind Michi-no-eki Shiretoko Rausu."
+        },
+        {
           "start": "13:00",
           "end": "15:30",
-          "title": "🐋 Rausu orca & whale cruise #1 (time TBC)",
-          "note": "Check in 30 min before at the ticket office behind Michi-no-eki Shiretoko Rausu."
+          "title": "🐋 Rausu orca cruise #2 (time TBC)",
+          "note": "Second chance / different route."
         }
       ],
       "jp": [
@@ -563,13 +568,6 @@
           "romaji": "mite!",
           "en": "Look!",
           "note": "あそこ! (asoko!) = over there!"
-        },
-        {
-          "jp": "峠",
-          "kana": "とうげ",
-          "romaji": "tōge",
-          "en": "mountain pass",
-          "note": "知床峠 = Shiretoko Tōge. A kanji invented in Japan: 'mountain' + 'up' + 'down'."
         },
         {
           "jp": "寒くなってきた",
@@ -598,109 +596,14 @@
     },
     {
       "id": "d6",
-      "date": "2027-06-02",
-      "label": "Day 6",
-      "type": "rest",
-      "short": "Rausu: orca cruise #2, tide-pool onsen",
-      "title": "Second orca chance, seaside hot springs, legs off",
-      "km": 20,
-      "climb": 100,
-      "sleep": "Rausu",
-      "route": [
-        [
-          44.018,
-          145.19
-        ],
-        [
-          44.095,
-          145.28
-        ],
-        [
-          44.018,
-          145.19
-        ]
-      ],
-      "plan": [
-        "<b>Morning orca cruise #2</b>, a second chance if #1 was quiet or fogged out. If #1 was amazing, swap it for a bird-focused or sperm-whale cruise",
-        "Easy spin north along the coast road towards Aidomari, where the road ends",
-        "<b>Seseki Onsen</b>: a hot spring in a rock pool on the beach. It only surfaces at low tide, so check the tide table",
-        "Rausu Visitor Center"
-      ],
-      "wildlife": [
-        "Orcas (again!)",
-        "Harbour seals and sea eagles along the coast road"
-      ],
-      "food": [
-        "Lunch at Michi-no-eki Shiretoko Rausu: the seafood restaurant upstairs, and the fish market downstairs"
-      ],
-      "notes": [
-        "If both cruises are cancelled by weather, there's an early cruise on Day 7 before riding (Day 7 can start at 11:00)"
-      ],
-      "events": [
-        {
-          "start": "08:00",
-          "end": "10:30",
-          "title": "🐋 Rausu orca & whale cruise #2 (time TBC)",
-          "note": "Backup / second chance."
-        }
-      ],
-      "jp": [
-        {
-          "jp": "温泉",
-          "kana": "おんせん",
-          "romaji": "onsen",
-          "en": "hot spring",
-          "note": "男 (otoko) = men, 女 (onna) = women. Learn these two kanji before the curtain!"
-        },
-        {
-          "jp": "気持ちいい",
-          "kana": "きもちいい",
-          "romaji": "kimochi ii",
-          "en": "(this) feels great",
-          "note": "What everyone says sinking into an onsen."
-        },
-        {
-          "jp": "寒い / 暑い",
-          "kana": "さむい / あつい",
-          "romaji": "samui / atsui",
-          "en": "cold / hot",
-          "note": "Expect samui on the boat."
-        },
-        {
-          "jp": "今日もシャチ見られるかな",
-          "romaji": "kyō mo shachi mirareru kana",
-          "en": "I wonder if we'll see orcas today too",
-          "kana": "きょうもシャチみられるかな",
-          "note": "kana at the end = 'I wonder…'.",
-          "tone": "casual"
-        },
-        {
-          "jp": "ちょうどいい",
-          "romaji": "chōdo ii",
-          "en": "Just right",
-          "note": "Onsen temperature, portion size, anything.",
-          "tone": "casual"
-        },
-        {
-          "jp": "何時まで入れますか",
-          "romaji": "nanji made hairemasu ka?",
-          "en": "Until what time can we go in?",
-          "kana": "なんじまではいれますか",
-          "note": "For onsen and museums."
-        }
-      ],
-      "lesson": "Adjectives ending in -i (samui, oishii, kimochi ii) work alone as full sentences. Add <i>desu</i> to be polite: samui desu."
-    },
-    {
-      "id": "d7",
       "date": "2027-06-03",
-      "label": "Day 7",
+      "label": "Day 6",
       "type": "ride",
-      "short": "Rausu → Shibetsu → Notsuke Peninsula",
+      "short": "Rausu → Shibetsu → Notsuke Peninsula → Odaito",
       "title": "Down the strait to a 26 km sand spit full of deer",
       "km": 75,
       "climb": 200,
-      "sleep": "Shibetsu or Odaito (Bekkai)",
+      "sleep": "Odaito (Bekkai)",
       "route": [
         [
           44.018,
@@ -719,8 +622,8 @@
           145.276
         ],
         [
-          43.555,
-          145.225
+          43.53,
+          145.2
         ]
       ],
       "intro": "The Notsuke Peninsula is Japan's longest sand spit, a hook of meadows, salt marsh and ghost forest. It's one of the best wildlife spots in Hokkaido.",
@@ -728,7 +631,7 @@
         "Coastal R335 south, flat, with Kunashiri Island across the strait",
         "Shibetsu: salmon town (salmon science museum)",
         "Out along the spit to the <b>Notsuke Peninsula Nature Center</b>. Walk to <b>Todowara</b>, a dead fir forest drowned by the sea",
-        "Late light on the spit: deer silhouettes, eagles"
+        "Down the coast to Odaito for the night"
       ],
       "wildlife": [
         "Sika deer herds on the spit: near certain",
@@ -741,7 +644,8 @@
       ],
       "notes": [
         "Headwind risk on the open spit: ride it early or late, and check the wind direction",
-        "Lodging is thin. Book Shibetsu or Odaito early"
+        "Lodging is thin. Book Shibetsu or Odaito early",
+        "If both orca cruises were cancelled: an early cruise this morning, and ride from ≈11:00"
       ],
       "jp": [
         {
@@ -791,19 +695,19 @@
       "lesson": "Hokkaido animal names often start with Ezo- (エゾ): Ezo-shika, Ezo-risu (squirrel), Ezo-momonga (flying squirrel)."
     },
     {
-      "id": "d8",
+      "id": "d7",
       "date": "2027-06-04",
-      "label": "Day 8",
+      "label": "Day 7",
       "type": "ride",
       "short": "Odaito → Lake Furen & Shunkunitai → Nemuro",
       "title": "Through dairy country to Japan's birding capital",
       "km": 75,
       "climb": 300,
-      "sleep": "Nemuro (2 nights)",
+      "sleep": "Nemuro",
       "route": [
         [
-          43.555,
-          145.225
+          43.53,
+          145.2
         ],
         [
           43.39,
@@ -839,7 +743,8 @@
       ],
       "notes": [
         "Summer sea fog (<i>gasu</i>) is common here in June: cool (≈10–14 °C) and grey. Lights on, bright clothing",
-        "Strongest wind exposure of the trip is from here to Kiritappu"
+        "Strongest wind exposure of the trip is from here to Kiritappu",
+        "Crazy extra (+≈45 km): <b>sunrise at Cape Nosappu ≈3:35</b> next morning, if the Ochiishi cruise slot is late enough"
       ],
       "jp": [
         {
@@ -886,99 +791,9 @@
       "lesson": "<i>o kudasai</i> = 'please give me'. Put any noun in front: mizu o kudasai (water, please), biiru o kudasai (beer, please)."
     },
     {
-      "id": "d9",
+      "id": "d8",
       "date": "2027-06-05",
-      "label": "Day 9",
-      "type": "rest",
-      "short": "Cape Nosappu loop (Japan's east tip)",
-      "title": "Sunrise at the edge of Japan",
-      "km": 50,
-      "climb": 250,
-      "sleep": "Nemuro",
-      "route": [
-        [
-          43.33,
-          145.583
-        ],
-        [
-          43.385,
-          145.817
-        ],
-        [
-          43.29,
-          145.7
-        ],
-        [
-          43.33,
-          145.583
-        ]
-      ],
-      "plan": [
-        "Crazy option: <b>sunrise at Cape Nosappu ≈3:35</b>, the first sunrise on Japan's main islands",
-        "Out along the north shore to the cape; back along the Habomai / Pacific side",
-        "Kuril Islands views: Russian-administered, claimed by Japan. Expect political monuments at the cape",
-        "Afternoon: <b>Hanasaki harbour</b> and its basalt 'wheel rock' (Kuruma-ishi), then nap"
-      ],
-      "wildlife": [
-        "<b>Sea otters (ラッコ)</b> are increasingly seen around the Nemuro peninsula",
-        "Harbour seals, cormorants, Slaty-backed gulls"
-      ],
-      "food": [
-        "Nemuro harbour sushi or kaisen-don",
-        "Second escalope? No one's judging"
-      ],
-      "jp": [
-        {
-          "jp": "霧",
-          "kana": "きり",
-          "romaji": "kiri",
-          "en": "fog",
-          "note": "Locals call the summer sea fog ガス (gasu), from English 'gas'."
-        },
-        {
-          "jp": "風",
-          "kana": "かぜ",
-          "romaji": "kaze",
-          "en": "wind",
-          "note": "向かい風 (mukai-kaze) = headwind. 追い風 (oi-kaze) = tailwind: pray for this one."
-        },
-        {
-          "jp": "大丈夫です",
-          "kana": "だいじょうぶです",
-          "romaji": "daijōbu desu",
-          "en": "I'm OK / it's fine / no thanks",
-          "note": "Also the polite way to decline: 'bag?' 'daijōbu desu.'"
-        },
-        {
-          "jp": "早起きしてよかった",
-          "romaji": "hayaoki shite yokatta",
-          "en": "So glad we got up early",
-          "kana": "はやおきしてよかった",
-          "note": "…te yokatta = 'glad we did …'.",
-          "tone": "casual"
-        },
-        {
-          "jp": "霧で何も見えない",
-          "romaji": "kiri de nani mo mienai",
-          "en": "Can't see a thing in this fog",
-          "kana": "きりでなにもみえない",
-          "tone": "casual"
-        },
-        {
-          "jp": "大丈夫？",
-          "romaji": "daijōbu?",
-          "en": "You OK?",
-          "kana": "だいじょうぶ",
-          "note": "Rising tone = question.",
-          "tone": "casual"
-        }
-      ],
-      "lesson": "<i>daijōbu</i> means 'fine', but tone matters. 'Daijōbu?' with a rising tone = 'are you OK?'"
-    },
-    {
-      "id": "d10",
-      "date": "2027-06-06",
-      "label": "Day 10",
+      "label": "Day 8",
       "type": "ride",
       "short": "Ochiishi puffin cruise → Kiritappu",
       "title": "Puffin boat at dawn, then the wild Pacific cliff coast",
@@ -1076,15 +891,15 @@
       "lesson": "Ainu is the language of Hokkaido's indigenous people. Kussharo, Shiretoko, Notsuke and Akkeshi are all Ainu names written with borrowed kanji, which is why they're hard to read."
     },
     {
-      "id": "d11",
-      "date": "2027-06-07",
-      "label": "Day 11",
-      "type": "rest",
-      "short": "Cape Kiritappu otters → Akkeshi oysters",
-      "title": "Otters at the cape, oysters for lunch",
-      "km": 45,
-      "climb": 300,
-      "sleep": "Akkeshi",
+      "id": "d9",
+      "date": "2027-06-06",
+      "label": "Day 9",
+      "type": "ride",
+      "short": "Cape Kiritappu otters → Akkeshi oysters → Kushiro",
+      "title": "Otters at dawn, oysters at lunch, Kushiro by evening",
+      "km": 90,
+      "climb": 450,
+      "sleep": "Kushiro",
       "route": [
         [
           43.083,
@@ -1095,28 +910,30 @@
           145.14
         ],
         [
-          43.083,
-          145.13
-        ],
-        [
           43.04,
           144.845
+        ],
+        [
+          42.985,
+          144.381
         ]
       ],
       "plan": [
-        "Early: <b>Cape Kiritappu</b> lookout. Sea otters often float in the kelp below. Bring binoculars",
-        "<b>Kiritappu Wetland</b> boardwalk & visitor center",
-        "Short ride to <b>Akkeshi</b>: <b>oysters</b> at Michi-no-eki Akkeshi 'Conchiglie', or buy them at the shop and grill them yourself",
-        "Lazy afternoon by Lake Akkeshi"
+        "Early: <b>Cape Kiritappu</b>. Sea otters in the kelp below (binoculars)",
+        "<b>Kiritappu Wetland</b> boardwalk",
+        "≈40 km to <b>Akkeshi</b>: oyster lunch at Michi-no-eki 'Conchiglie'",
+        "≈50 km along R44 to Kushiro, the longest flat day. Tailwind, please"
       ],
       "wildlife": [
         "Sea otters: good odds",
-        "Cranes at the Kiritappu wetland",
-        "Ezo-kanzō daylilies may be starting to bloom on the headland (more mid-June)"
+        "Red-crowned cranes in the Kiritappu wetland"
       ],
       "food": [
-        "<b>Akkeshi oysters</b>: raw, grilled, steamed. The town's whole identity",
-        "Asari clams and kombu ramen"
+        "<b>Akkeshi oysters</b>: raw, grilled, steamed",
+        "Kushiro dinner: <b>robatayaki</b> (fireside grill) or <b>Kushiro ramen</b> (thin noodles, clear soy-bonito broth)"
+      ],
+      "notes": [
+        "If legs or wind say no: JR Hanasaki line from Akkeshi to Kushiro (bike bagged, ≈50 min)"
       ],
       "jp": [
         {
@@ -1164,51 +981,48 @@
       "lesson": "Sounds can change when words join: kaki → nama-<b>g</b>aki. You don't need the rule, just recognise it when you hear it."
     },
     {
-      "id": "d12",
-      "date": "2027-06-08",
-      "label": "Day 12",
+      "id": "d10",
+      "date": "2027-06-07",
+      "label": "Day 10",
       "type": "ride",
-      "short": "Akkeshi → Kushiro Marsh (east side) → Kushiro",
-      "title": "Japan's largest wetland and the crane's home",
-      "km": 80,
-      "climb": 400,
-      "sleep": "Kushiro city",
+      "short": "Kushiro market → Marsh Observatory → Crane Center → Lake Akan",
+      "title": "Market breakfast, the marsh, the cranes, up to Lake Akan",
+      "km": 78,
+      "climb": 600,
+      "sleep": "Akan-ko Onsen",
       "route": [
-        [
-          43.04,
-          144.845
-        ],
-        [
-          43.06,
-          144.7
-        ],
-        [
-          43.12,
-          144.52
-        ],
-        [
-          43.115,
-          144.465
-        ],
         [
           42.985,
           144.381
+        ],
+        [
+          43.055,
+          144.344
+        ],
+        [
+          43.115,
+          144.14
+        ],
+        [
+          43.433,
+          144.096
         ]
       ],
       "plan": [
-        "Inland on quiet roads to the east side of <b>Kushiro Shitsugen National Park</b>",
-        "<b>Hosooka viewpoint</b>: the classic sweeping view of the river meandering through the marsh",
-        "Lake Tōro, then down the marsh edge into Kushiro",
-        "Collect the bags we posted on Day 0, then a big dinner"
+        "<b>Washō Market</b> breakfast: <i>katte-don</i>. Buy rice, then pick toppings stall by stall",
+        "<b>Kushiro Marsh Observatory</b> + boardwalk over Japan's largest wetland",
+        "<b>Akan International Crane Center</b>: cranes guaranteed",
+        "R240 north, a long gentle climb through forest to <b>Lake Akan</b>"
       ],
       "wildlife": [
-        "<b>Red-crowned cranes (タンチョウ)</b>: summer pairs are on territory, so look in the open marsh",
-        "Sika deer, marsh harriers, Siberian rubythroats"
+        "Red-crowned cranes (タンチョウ)",
+        "Sika deer in the forest, marsh harriers"
       ],
       "food": [
-        "<b>Kushiro robatayaki</b> (fireside grill, a Kushiro claim to fame)",
-        "<b>Kushiro ramen</b>: thin curly noodles in a clear soy-and-bonito broth",
-        "<b>Zangi</b> (Hokkaido fried chicken)"
+        "Akan: <b>venison</b> dishes, <i>wakasagi</i> (pond smelt), Ainu-style food like <i>ohaw</i> soup at the Ainu Kotan"
+      ],
+      "notes": [
+        "Extra (+≈30 km): start with the <b>Hosooka viewpoint</b> on the marsh's east side"
       ],
       "jp": [
         {
@@ -1257,56 +1071,234 @@
       "lesson": "The polite <i>o-</i> in front of nouns (o-kaikei, o-cha, o-furo) adds respect. You'll hear it, and adding it yourself sounds nice."
     },
     {
-      "id": "d13",
-      "date": "2027-06-09",
-      "label": "Day 13",
+      "id": "d11",
+      "date": "2027-06-08",
+      "label": "Day 11",
       "type": "ride",
-      "short": "Kushiro market → marsh observatory → crane center → KUH ✈",
-      "title": "Market breakfast, last cranes, fly to Tokyo",
-      "km": 45,
-      "climb": 250,
-      "sleep": "Tokyo",
+      "short": "Lake Akan → Lake Onneto → Ashoro",
+      "title": "Marimo, Ainu culture, and a lake that changes colour",
+      "km": 70,
+      "climb": 700,
+      "sleep": "Ashoro",
       "route": [
         [
-          42.985,
-          144.381
+          43.433,
+          144.096
         ],
         [
-          43.055,
-          144.344
+          43.385,
+          143.97
         ],
         [
-          43.115,
-          144.14
+          43.245,
+          143.553
+        ]
+      ],
+      "intro": "Lake Akan is home to <i>marimo</i> (giant green moss balls) and Hokkaido's largest Ainu community. Lake Onneto, under the Meakan volcano, shifts from blue to emerald with the light.",
+      "plan": [
+        "Morning: <b>Ainu Kotan</b> village, and the <b>Bokke</b> mud-pot walk by the lake (≈30 min)",
+        "Optional sightseeing boat to Churui island's marimo center",
+        "Climb towards Akan Pass and turn off to <b>Lake Onneto</b>. Nonaka Onsen nearby is a rustic old onsen lodge, great for a soak stop",
+        "Long descent through forest to <b>Ashoro</b>"
+      ],
+      "wildlife": [
+        "Forest birds, sika deer",
+        "Bears live around Meakan: bells on"
+      ],
+      "food": [
+        "Lunch at Akan; dinner in Ashoro (small town: book the inn's meal)"
+      ],
+      "jp": [
+        {
+          "jp": "温泉",
+          "kana": "おんせん",
+          "romaji": "onsen",
+          "en": "hot spring",
+          "note": "男 (otoko) = men, 女 (onna) = women. Learn these two kanji before the curtain!"
+        },
+        {
+          "jp": "気持ちいい",
+          "kana": "きもちいい",
+          "romaji": "kimochi ii",
+          "en": "(this) feels great",
+          "note": "What everyone says sinking into an onsen."
+        },
+        {
+          "jp": "寒い / 暑い",
+          "kana": "さむい / あつい",
+          "romaji": "samui / atsui",
+          "en": "cold / hot",
+          "note": "Expect samui on the boat."
+        },
+        {
+          "jp": "今日もシャチ見られるかな",
+          "romaji": "kyō mo shachi mirareru kana",
+          "en": "I wonder if we'll see orcas today too",
+          "kana": "きょうもシャチみられるかな",
+          "note": "kana at the end = 'I wonder…'.",
+          "tone": "casual"
+        },
+        {
+          "jp": "ちょうどいい",
+          "romaji": "chōdo ii",
+          "en": "Just right",
+          "note": "Onsen temperature, portion size, anything.",
+          "tone": "casual"
+        },
+        {
+          "jp": "何時まで入れますか",
+          "romaji": "nanji made hairemasu ka?",
+          "en": "Until what time can we go in?",
+          "kana": "なんじまではいれますか",
+          "note": "For onsen and museums."
+        },
+        {
+          "jp": "イランカラプテ",
+          "romaji": "irankarapte",
+          "en": "Hello (in Ainu)",
+          "note": "The Ainu greeting, literally 'let me gently touch your heart'. You'll see it on signs across Hokkaido."
+        }
+      ],
+      "lesson": "Hokkaido's indigenous Ainu language is unrelated to Japanese. Many place names (Akan, Onneto, Shiretoko, Kushiro) are Ainu words written with Japanese characters."
+    },
+    {
+      "id": "d12",
+      "date": "2027-06-09",
+      "label": "Day 12",
+      "type": "ride",
+      "short": "Ashoro → Ikeda (wine) → Obihiro",
+      "title": "Across the Tokachi plains to the pork-bowl city",
+      "km": 65,
+      "climb": 200,
+      "sleep": "Obihiro (or Tokachigawa Onsen)",
+      "route": [
+        [
+          43.245,
+          143.553
         ],
         [
-          43.041,
-          144.193
+          42.925,
+          143.45
+        ],
+        [
+          42.923,
+          143.196
         ]
       ],
       "plan": [
-        "Breakfast at <b>Washō Market</b>: <i>katte-don</i>. Buy a bowl of rice, then walk the stalls choosing toppings",
-        "<b>Kushiro Marsh Observatory</b> and its short boardwalk",
-        "<b>Akan International Crane Center</b>: cranes are guaranteed here",
-        "≈15 km to KUH. Pack the bikes, fly back to Haneda in the evening"
+        "Big-sky Tokachi farmland: potatoes, beans, dairy, and the Hidaka mountains on the horizon",
+        "<b>Ikeda Wine Castle</b>: Japan's pioneering municipal winery",
+        "Into Obihiro. Evening at <b>Kita-no-Yatai</b>, an alley of tiny food stalls",
+        "Or sleep at <b>Tokachigawa Onsen</b>, famous for its 'moor' water, brown from ancient plants"
       ],
       "wildlife": [
-        "Cranes, guaranteed at the center"
+        "Red-crowned cranes sometimes feed in the fields",
+        "Skylarks everywhere"
       ],
       "food": [
-        "Katte-don: choose your own toppings",
-        "Airport snack: Kushiro <i>Spa-katsu</i> (meat sauce spaghetti + cutlet, sizzling)"
+        "<b>Butadon</b>: grilled pork on rice in a sweet soy glaze, Obihiro's own",
+        "Tokachi dairy: soft-serve, cheese. Rokkatei sweets (Obihiro is their home town)"
       ],
       "notes": [
-        "Fog plan: if the evening KUH flight is cancelled, take the 10 Jun morning flight. That still lands us a day before the show",
-        "Allow ≥1 h at the airport to box the bikes"
+        "Plains wind: ride the morning"
+      ],
+      "jp": [
+        {
+          "jp": "霧",
+          "kana": "きり",
+          "romaji": "kiri",
+          "en": "fog",
+          "note": "Locals call the summer sea fog ガス (gasu), from English 'gas'."
+        },
+        {
+          "jp": "風",
+          "kana": "かぜ",
+          "romaji": "kaze",
+          "en": "wind",
+          "note": "向かい風 (mukai-kaze) = headwind. 追い風 (oi-kaze) = tailwind: pray for this one."
+        },
+        {
+          "jp": "大丈夫です",
+          "kana": "だいじょうぶです",
+          "romaji": "daijōbu desu",
+          "en": "I'm OK / it's fine / no thanks",
+          "note": "Also the polite way to decline: 'bag?' 'daijōbu desu.'"
+        },
+        {
+          "jp": "早起きしてよかった",
+          "romaji": "hayaoki shite yokatta",
+          "en": "So glad we got up early",
+          "kana": "はやおきしてよかった",
+          "note": "…te yokatta = 'glad we did …'.",
+          "tone": "casual"
+        },
+        {
+          "jp": "霧で何も見えない",
+          "romaji": "kiri de nani mo mienai",
+          "en": "Can't see a thing in this fog",
+          "kana": "きりでなにもみえない",
+          "tone": "casual"
+        },
+        {
+          "jp": "大丈夫？",
+          "romaji": "daijōbu?",
+          "en": "You OK?",
+          "kana": "だいじょうぶ",
+          "note": "Rising tone = question.",
+          "tone": "casual"
+        },
+        {
+          "jp": "豚丼",
+          "kana": "ぶたどん",
+          "romaji": "butadon",
+          "en": "pork rice bowl",
+          "note": "buta = pork, don = bowl. Same 'don' as kaisen-don and katte-don."
+        }
+      ],
+      "lesson": "<i>daijōbu</i> means 'fine', but tone matters. 'Daijōbu?' with a rising tone = 'are you OK?'"
+    },
+    {
+      "id": "d13",
+      "date": "2027-06-10",
+      "label": "Day 13",
+      "type": "ride",
+      "short": "Obihiro → Kōfuku station → OBO ✈ Haneda",
+      "title": "Last spin to the 'Happiness' station, fly to Tokyo",
+      "km": 30,
+      "climb": 100,
+      "sleep": "Tokyo (Ueno / Akihabara side)",
+      "route": [
+        [
+          42.923,
+          143.196
+        ],
+        [
+          42.8,
+          143.17
+        ],
+        [
+          42.733,
+          143.217
+        ]
+      ],
+      "plan": [
+        "Easy ≈25 km south through the fields",
+        "<b>Kōfuku ('happiness') station</b>, an old line's station kept as a lucky-ticket shrine. Next door, Aikoku ('love of country')",
+        "Box the bikes at <b>Tokachi-Obihiro Airport</b> and fly to Haneda"
+      ],
+      "food": [
+        "Last butadon at the airport, no regrets"
+      ],
+      "notes": [
+        "<b>Backup if the flight cancels:</b> JR limited express Obihiro → Minami-Chitose (≈2–2.5 h, bikes bagged, reserved seat), then one of dozens of New Chitose → Haneda flights the same evening",
+        "Allow ≥1 h at the airport to pack"
       ],
       "events": [
         {
-          "start": "18:00",
-          "end": "19:45",
-          "title": "✈ KUH → HND (time TBC)",
-          "note": "Get there 1.5 h early to pack the bikes."
+          "start": "15:00",
+          "end": "16:40",
+          "title": "✈ OBO → HND (time TBC)",
+          "note": "Backup: JR to New Chitose."
         }
       ],
       "jp": [
@@ -1355,56 +1347,6 @@
       "lesson": "-mashita is the past of -masu. kimasu (come) → kimashita (came); narimasu → narimashita. You know polite past tense now!"
     },
     {
-      "id": "t1",
-      "date": "2027-06-10",
-      "label": "Tokyo 1",
-      "type": "tokyo",
-      "short": "Tokyo buffer day",
-      "title": "Tokyo: recover, wash, eat (and the backup flight day)",
-      "sleep": "Tokyo (Ueno / Akihabara side is handy for Saitama)",
-      "plan": [
-        "If 9 Jun's KUH flight was fogged out, today's morning flight is the backup",
-        "Laundry, sleep, send the bikes ahead (takkyūbin to HND for the flight home)",
-        "Evening ideas: a sentō, Yanaka old town, a depachika food hall"
-      ],
-      "jp": [
-        {
-          "jp": "駅",
-          "kana": "えき",
-          "romaji": "eki",
-          "en": "station",
-          "note": "〜駅はどこですか? = where is ~ station?"
-        },
-        {
-          "jp": "楽しかった！",
-          "kana": "たのしかった",
-          "romaji": "tanoshikatta!",
-          "en": "That was fun!",
-          "note": "Casual past of tanoshii. Use it with friends, or about Hokkaido."
-        },
-        {
-          "jp": "これはいくらですか",
-          "romaji": "kore wa ikura desu ka?",
-          "en": "How much is this?",
-          "note": "Or show your phone calculator."
-        },
-        {
-          "jp": "ちょっと休憩しよう",
-          "romaji": "chotto kyūkei shiyō",
-          "en": "Let's take a little break",
-          "kana": "ちょっときゅうけいしよう",
-          "tone": "casual"
-        },
-        {
-          "jp": "おすすめのお店ありますか",
-          "romaji": "osusume no o-mise arimasu ka?",
-          "en": "Any place you'd recommend?",
-          "kana": "おすすめのおみせありますか",
-          "note": "Ask hotel staff for dinner tips."
-        }
-      ]
-    },
-    {
       "id": "t3",
       "date": "2027-06-11",
       "label": "Concert",
@@ -1413,9 +1355,9 @@
       "title": "Radiohead at Saitama Super Arena (Fri 11 Jun)",
       "sleep": "Tokyo",
       "plan": [
-        "The arena is in <b>Saitama-Shintoshin</b>, not central Tokyo: ≈30–40 min by JR (Keihin-Tōhoku / Utsunomiya / Takasaki lines) from Ueno or Tokyo station",
-        "Reported times: doors ≈15:30, show ≈18:00 (check the ticket)",
-        "Japanese crowds are quiet between songs and very orderly leaving. Allow time for the station queue"
+        "Slow morning, laundry, and send the bikes to Haneda for the flight home",
+        "The arena is in <b>Saitama-Shintoshin</b>, ≈30–40 min by JR (Keihin-Tōhoku / Utsunomiya / Takasaki lines) from Ueno or Tokyo",
+        "Doors ≈15:30, show ≈18:00 (reported; check the ticket). Japanese crowds are quiet between songs and very orderly leaving"
       ],
       "events": [
         {
@@ -1460,6 +1402,20 @@
           "kana": "とりはだがたった",
           "note": "Literally 'chicken skin stood up'. After 'Everything In Its Right Place'.",
           "tone": "casual"
+        },
+        {
+          "jp": "ちょっと休憩しよう",
+          "romaji": "chotto kyūkei shiyō",
+          "en": "Let's take a little break",
+          "kana": "ちょっときゅうけいしよう",
+          "tone": "casual"
+        },
+        {
+          "jp": "おすすめのお店ありますか",
+          "romaji": "osusume no o-mise arimasu ka?",
+          "en": "Any place you'd recommend?",
+          "kana": "おすすめのおみせありますか",
+          "note": "Ask hotel staff for dinner tips."
         }
       ]
     }
@@ -1467,11 +1423,11 @@
   "orca": {
     "title": "The orca hunt 🐋",
     "lead": "Rausu, on the Nemuro Strait, is the best place in Japan to see wild orcas, and late May to June is peak season. Our plan gives two shots, plus a fallback.",
-    "html": "<div class='grid2'><div class='card'><h3>The plan</h3><ul><li><b>Cruise #1:</b> Day 5 (Tue 1 Jun) afternoon, after riding over the pass in the morning</li><li><b>Cruise #2:</b> Day 6 (Wed 2 Jun) morning. If #1 already gave us orcas, swap it for a different route or keep it anyway: every trip is different</li><li><b>Fallback:</b> Day 7 early cruise, then ride after 11:00 (the day is flat)</li><li>Two nights in Rausu, booked early: it's a small town</li></ul></div><div class='card'><h3>What to know</h3><ul><li>Season: orcas arrive from late April and stay into July. Sources call May–June the peak</li><li>Cruises run ≈2–2.5 h, roughly 28 Apr to mid-Oct</li><li>The <b>Shiretoko Nature Cruise</b> ticket office is behind Michi-no-eki Shiretoko Rausu. Check in ≥30 min before</li><li>Weather and fog cancel trips. Some operators need a minimum number of passengers</li><li>No guarantee. Orcas are wild. Minke whales, Dall's porpoises and seabirds are near-certain</li></ul></div></div><div class='note ai'><p><b>To bring:</b> everything warm (it's 5–10 °C on the water), waterproof shell, gloves, binoculars, seasickness pills taken 30 min before, and a spare camera battery: the cold drains it.</p><p><b>To book:</b> by email or online, as soon as the 2027 schedule is published (usually early in the year). Resellers like Veltra/KKday also list Rausu cruises with free cancellation.</p></div><div class='note'><p>Bonus boats on this route: 🐻 brown bear cruise from Utoro (Day 3), 🐧 Ochiishi puffin & sea otter cruise (Day 10). That's three wildlife boats plus two orca shots in 13 days.</p></div>"
+    "html": "<div class='grid2'><div class='card'><h3>The plan</h3><ul><li><b>Cruise #1:</b> Day 5 (Wed 2 Jun) morning</li><li><b>Cruise #2:</b> Day 5 afternoon. If #1 already gave us orcas, swap it for a different route, or keep it: every trip is different</li><li><b>Fallback:</b> Day 6 early cruise, then ride after 11:00 (the day is flat)</li><li>Two nights in Rausu, booked early: it's a small town</li></ul></div><div class='card'><h3>What to know</h3><ul><li>Season: orcas arrive from late April and stay into July. Sources call May–June the peak</li><li>Cruises run ≈2–2.5 h, roughly 28 Apr to mid-Oct</li><li>The <b>Shiretoko Nature Cruise</b> ticket office is behind Michi-no-eki Shiretoko Rausu. Check in ≥30 min before</li><li>Weather and fog cancel trips. Some operators need a minimum number of passengers</li><li>No guarantee. Orcas are wild. Minke whales, Dall's porpoises and seabirds are near-certain</li></ul></div></div><div class='note ai'><p><b>To bring:</b> everything warm (it's 5–10 °C on the water), waterproof shell, gloves, binoculars, seasickness pills taken 30 min before, and a spare camera battery: the cold drains it.</p><p><b>To book:</b> by email or online, as soon as the 2027 schedule is published (usually early in the year). Resellers like Veltra/KKday also list Rausu cruises with free cancellation.</p></div><div class='note'><p>Bonus boats on this route: 🐻 brown bear cruise from Utoro (Day 3), 🐧 Ochiishi puffin & sea otter cruise (Day 8). That's three wildlife boats plus two orca shots in 13 days.</p></div>"
   },
   "tokyo": {
     "title": "Tokyo & Radiohead 🎸",
-    "html": "<div class='note shu'><p><b>The show is Fri 11 June</b> at <b>GMO Arena Saitama (Saitama Super Arena)</b>, Saitama-Shintoshin, ≈30–40 min north of central Tokyo by JR. It's not in Tokyo itself. (Radiohead play there 8, 9, 11, 12 and 13 June 2027.)</p></div><p>Tokyo bookends: <b>27 May</b> (land, sleep near Haneda, fly north the next morning, or connect straight through; see Flights) and <b>9–11 June</b> (land from Kushiro, one buffer day, concert). Stay on the north/east side of central Tokyo (Ueno, Akihabara, Nippori) for a short ride to Saitama-Shintoshin. Flight home on 12 June or later.</p>"
+    "html": "<div class='note shu'><p><b>The show is Fri 11 June</b> at <b>GMO Arena Saitama (Saitama Super Arena)</b>, Saitama-Shintoshin, ≈30–40 min north of central Tokyo by JR. (Radiohead play there 8, 9, 11, 12 and 13 June 2027.)</p></div><p>Tokyo is just a transit on <b>28 May</b> (land at Haneda, fly on to Memanbetsu). We're back on <b>10 June</b>, flying in from Obihiro: stay on the north/east side (Ueno, Akihabara, Nippori) for a short ride to Saitama-Shintoshin. Flight home on 12 June or later.</p>"
   },
   "japanese": {
     "intro": "<p>The goal is easy-going, real conversation: greet, thank, order, ask, joke on a climb, leave nicely. Each day mixes <b>single words</b> with <b>short everyday sentences</b> you'll actually say that day. Each has one small 💡 idea about how the language works.</p>\n<p><b>Two registers:</b> phrases tagged <span class='chip'>😊 casual</span> are for each other and friendly moments. Everything else is the polite form, safe with anyone (staff, hosts, guides). Japanese people switch between them all the time. Getting it slightly wrong is fine: you're guests and people will just be happy you tried.</p>\n<p class='pn'>Romaji with ō/ū means a long vowel: arigatō = a-ri-ga-toh.</p>",
@@ -1491,11 +1447,11 @@
         },
         {
           "id": "intl",
-          "text": "One ticket: Innsbruck (LH bus) → Munich → Haneda → Memanbetsu, back from Kushiro/Obihiro → Haneda → Munich → Innsbruck. Ask about the bike on the bus"
+          "text": "One ticket: Innsbruck (LH bus) → Munich <b>27 May</b> → Haneda → Memanbetsu, back from Obihiro → Haneda → Munich → Innsbruck. Ask about the bike on the bus"
         },
         {
           "id": "lodge-shiretoko",
-          "text": "Lodging in <b>Utoro (2 nights) & Rausu (2 nights)</b>: limited and books up early"
+          "text": "Lodging in <b>Utoro (1 night) & Rausu (2 nights)</b>: limited and books up early"
         },
         {
           "id": "lodge-remote",
@@ -1508,27 +1464,27 @@
       "items": [
         {
           "id": "domestic",
-          "text": "Domestic flights HND → MMB (28 May) and KUH/OBO → HND (9 or 10 Jun). Check the bike-bag rules"
+          "text": "Domestic flights: HND → MMB <b>28 May</b> (same-day connection) and <b>OBO → HND 10 Jun</b>, ideally on the international ticket. Check the bike-bag rules"
         },
         {
           "id": "orca",
-          "text": "<b>Two Rausu orca cruises</b> (1 Jun pm, 2 Jun am)"
+          "text": "<b>Two Rausu orca cruises</b> (both Wed 2 Jun: am + pm)"
         },
         {
           "id": "bear",
-          "text": "Utoro small-boat bear cruise (30 May)"
+          "text": "Utoro small-boat bear cruise (Mon 31 May pm)"
         },
         {
           "id": "goko",
-          "text": "Shiretoko Five Lakes guided ground walk (31 May)"
+          "text": "Optional: Five Lakes guided ground walk (1 Jun early). The boardwalk needs no booking"
         },
         {
           "id": "ochiishi",
-          "text": "Ochiishi Nature Cruise (6 Jun am)"
+          "text": "Ochiishi Nature Cruise (Sat 5 Jun am)"
         },
         {
           "id": "lodge-rest",
-          "text": "All other nights: Kussharo, Kiyosato, Nemuro ×2, Akkeshi, Kushiro, Tokyo ×3"
+          "text": "All other nights: Memanbetsu, Kawayu, Shari, Odaito, Nemuro, Kushiro, Akan-ko, Ashoro, Obihiro, Tokyo ×2+"
         }
       ]
     },
@@ -1599,15 +1555,14 @@
     }
   ],
   "questions": [
-    "<b>Distance:</b> option A (≈715), B (≈800) or C (≈880)? Or D, starting from Monbetsu? See 'Route length & airports'",
-    "<b>Fly back</b> 9 Jun (fog buffer) or 10 Jun morning (one more riding day)?",
-    "<b>Fly-through</b> to Memanbetsu on 27 May, or one night in Tokyo first?",
     "<b>Tickets:</b> do we already have Radiohead tickets for 11 June?",
     "<b>Bikes:</b> bring our own (which bikes, which bags?) or rent? This affects the LH bus, the fees and the rinko bags",
+    "<b>Fly-through on 28 May:</b> check that the Munich flight lands early enough to connect to Memanbetsu",
+    "<b>Five Lakes:</b> boardwalk only (fits the day), or the guided 3 h ground loop (needs an earlier start)?",
     "<b>Flight home:</b> 12 Jun or later? Any more travel in Japan after the concert?",
-    "<b>Comfort level:</b> minshuku/ryokan with dinner every night, or a mix with business hotels in Nemuro and Kushiro?"
+    "<b>Comfort level:</b> minshuku/ryokan with dinner every night, or a mix with business hotels in Kushiro and Obihiro?"
   ],
-  "changes": "<h3>v2.2.1</h3><ul><li>Practical: rinko (bike bags for trains) explained</li></ul><h3>v2.2.0</h3><ul><li>Japanese: ≈40 new easy-going sentences across the trip (e.g. <i>mō chotto!</i>, <i>shashin, torimashō ka?</i>, <i>torihada ga tatta</i>), each marked casual or polite</li></ul><h3>v2.1.0</h3><ul><li><b>Concert date fixed:</b> Fri 11 June (still Saitama Super Arena). Tokyo buffer is now 1 day (10 Jun), plus the backup-flight logic</li><li><b>New: Flights from Innsbruck:</b> Lufthansa Express Bus → Munich → LH714 / NH218 nonstop to Haneda, and everything on one ticket</li><li><b>New: Route length & airports:</b> options from ≈715 to ≈880 km (Kushiro, Obihiro, Monbetsu), how to free riding days, and trains (rinko, Senmō line) as a safety net</li><li>Day-by-day unchanged until we pick an option (that will be v3)</li></ul><h3>v2.0.0: what changed from v1</h3><ul><li><b>Fixed a broken leg.</b> v1's Day 8–9 (Nemuro → Nosappu → Attoko → Kussharo) is really ≈85 km then ≈100+ km, not 65 + 72. That's because Kussharo is inland near the start of the trip</li><li><b>New shape:</b> volcanic lakes first (Kussharo, Mashū, Iōzan, straight from MMB), then Shiretoko and the orca strait, then the Pacific coast (Notsuke, Furen, Nemuro, Kiritappu, Akkeshi) to Kushiro. It's one line with no backtracking</li><li><b>Orcas:</b> one cruise → <b>two</b> (+ fallback). Added a <b>bear boat</b> (Utoro) and a <b>puffin & sea-otter boat</b> (Ochiishi)</li><li><b>Added:</b> Notsuke Peninsula, Lake Furen, Cape Kiritappu, Akkeshi oysters, Kushiro's crane center</li><li><b>Dropped:</b> Abashiri/Koshimizu and Lake Akan (see open questions)</li><li><b>Dates set:</b> Tokyo 27 May → ride 28 May–9 Jun → Tokyo 10–11 Jun → Radiohead 12 Jun (Saitama, not Tokyo!)</li><li><b>Honest wildlife notes:</b> Steller's sea eagles are winter visitors and will mostly be gone. White-tailed eagles stay. Hanasaki crab season starts around July</li><li><b>New:</b> daily Japanese, flashcards, booking checklist, calendar feed, offline mode</li></ul>",
+  "changes": "<h3>v3.0.0: option C</h3><ul><li><b>New finish:</b> Kushiro → <b>Lake Akan</b> (Ainu Kotan, marimo) → <b>Lake Onneto</b> → Ashoro → Ikeda → <b>Obihiro</b>. Fly from Tokachi-Obihiro (OBO), with JR to New Chitose as a backup</li><li><b>Dates:</b> leave Munich 27 May (we work on the 26th), land at Haneda 28 May and fly straight through to Memanbetsu. Ride 29 May–10 Jun, fly to Tokyo 10 Jun, Radiohead 11 Jun</li><li><b>Squeezed in:</b> Five Lakes + Shiretoko Pass on one day; both orca cruises on 2 Jun; Kiritappu → Akkeshi → Kushiro on one day (90 km flat)</li><li><b>Now optional extras:</b> Nosappu sunrise, Hosooka viewpoint, full Mashū rim, Aidomari</li><li>Base ≈815 km (≈900+ with extras), up from ≈715</li><li>New Japanese: <i>irankarapte</i> (Ainu hello), <i>butadon</i></li></ul><h3>v2.2.1</h3><ul><li>Practical: rinko (bike bags for trains) explained</li></ul><h3>v2.2.0</h3><ul><li>Japanese: ≈40 new easy-going sentences across the trip (e.g. <i>mō chotto!</i>, <i>shashin, torimashō ka?</i>, <i>torihada ga tatta</i>), each marked casual or polite</li></ul><h3>v2.1.0</h3><ul><li><b>Concert date fixed:</b> Fri 11 June (still Saitama Super Arena). Tokyo buffer is now 1 day (10 Jun), plus the backup-flight logic</li><li><b>New: Flights from Innsbruck:</b> Lufthansa Express Bus → Munich → LH714 / NH218 nonstop to Haneda, and everything on one ticket</li><li><b>New: Route length & airports:</b> options from ≈715 to ≈880 km (Kushiro, Obihiro, Monbetsu), how to free riding days, and trains (rinko, Senmō line) as a safety net</li><li>Day-by-day unchanged until we pick an option (that will be v3)</li></ul><h3>v2.0.0: what changed from v1</h3><ul><li><b>Fixed a broken leg.</b> v1's Day 8–9 (Nemuro → Nosappu → Attoko → Kussharo) is really ≈85 km then ≈100+ km, not 65 + 72. That's because Kussharo is inland near the start of the trip</li><li><b>New shape:</b> volcanic lakes first (Kussharo, Mashū, Iōzan, straight from MMB), then Shiretoko and the orca strait, then the Pacific coast (Notsuke, Furen, Nemuro, Kiritappu, Akkeshi) to Kushiro. It's one line with no backtracking</li><li><b>Orcas:</b> one cruise → <b>two</b> (+ fallback). Added a <b>bear boat</b> (Utoro) and a <b>puffin & sea-otter boat</b> (Ochiishi)</li><li><b>Added:</b> Notsuke Peninsula, Lake Furen, Cape Kiritappu, Akkeshi oysters, Kushiro's crane center</li><li><b>Dropped:</b> Abashiri/Koshimizu and Lake Akan (see open questions)</li><li><b>Dates set:</b> Tokyo 27 May → ride 28 May–9 Jun → Tokyo 10–11 Jun → Radiohead 12 Jun (Saitama, not Tokyo!)</li><li><b>Honest wildlife notes:</b> Steller's sea eagles are winter visitors and will mostly be gone. White-tailed eagles stay. Hanasaki crab season starts around July</li><li><b>New:</b> daily Japanese, flashcards, booking checklist, calendar feed, offline mode</li></ul>",
   "sources": [
     {
       "t": "Radiohead announce 2027 Japan return (Tokyo Weekender)",
@@ -1673,6 +1628,10 @@
     {
       "t": "Tokachi-Obihiro Airport",
       "u": "https://www.hokkaido-airports.com/en/obihiro/info/index.html"
+    },
+    {
+      "t": "Ostrich L-100 rinko bag (Urbanbikewear)",
+      "u": "https://www.urbanbikewear.com/en/products/ostrich-l-100-rinko-bike-bag-black"
     }
   ],
   "sections": [
@@ -1680,13 +1639,13 @@
       "id": "flights",
       "title": "Flights from Innsbruck ✈",
       "lead": "Innsbruck → (Lufthansa bus) → Munich → nonstop Haneda → Hokkaido, ideally all on one ticket.",
-      "html": "<div class='grid2'><div class='card'><h3>The chain</h3><ol>\n<li><b>Innsbruck → Munich Airport: Lufthansa Express Bus.</b> It leaves from in front of the Innsbruck terminal and runs ≈4×/day (per a 2025 report). <b>Only bookable as part of a Lufthansa/partner flight ticket.</b> Your boarding pass is your bus ticket, and you can't buy on board. Munich stop: bus station, stop 13 or 17 (sources disagree)</li>\n<li><b>Munich → Tokyo Haneda nonstop:</b> Lufthansa <b>LH714</b> and ANA <b>NH218</b>, daily and codeshared. Both are confirmed for winter 2026/27, and daily service is planned for summer 2027. It's an overnight flight, so leave Munich <b>26 May</b> to land on 27 May</li>\n<li><b>Haneda → Memanbetsu</b> (ANA/AIRDO or JAL), and back from <b>Kushiro or Obihiro</b>. Add the ANA domestic legs to the same Star Alliance ticket</li>\n<li><b>Home:</b> Haneda → Munich (LH715 / NH217) on 12 Jun or later, then the bus back to Innsbruck</li></ol></div>\n<div class='card'><h3>Why one ticket</h3><ul><li>Bags (and bikes) are checked through Innsbruck → Memanbetsu, and the airline rebooks us if a leg is late</li><li>Domestic add-on legs are often cheap on an international ticket</li><li><b>Fly-through option:</b> if the Haneda arrival is early enough, connect to Memanbetsu the same day (27 May). We wake up in Hokkaido and get a full riding Day 1</li></ul>\n<h3>Bike checks ⚠</h3><ul><li>Lufthansa charges a sports-equipment fee for bikes and wants them pre-registered. Check the current price per direction</li><li><b>Ask Lufthansa whether a bike box fits the Express Bus hold.</b> If not: ÖBB/DB train Innsbruck → München Hbf (≈1 h 50) + S-Bahn S1/S8 to the airport, or a van taxi</li></ul></div></div>\n<p class='pn'>Backup hubs: Lufthansa Group is expanding to ≈50 Japan flights a week in summer 2027 (incl. new Frankfurt–Narita), and Zurich (Swiss) is ≈3.5 h from Innsbruck by train. Both are worth comparing on price.</p>"
+      "html": "<div class='grid2'><div class='card'><h3>The chain</h3><ol>\n<li><b>Innsbruck → Munich Airport: Lufthansa Express Bus.</b> It leaves from in front of the Innsbruck terminal and runs ≈4×/day (per a 2025 report). <b>Only bookable as part of a Lufthansa/partner flight ticket.</b> Your boarding pass is your bus ticket, and you can't buy on board. Munich stop: bus station, stop 13 or 17 (sources disagree)</li>\n<li><b>Munich → Tokyo Haneda nonstop:</b> Lufthansa <b>LH714</b> and ANA <b>NH218</b>, daily and codeshared. Both are confirmed for winter 2026/27, and daily service is planned for summer 2027. It's an overnight flight, so leave Munich <b>27 May</b> (after the last work day) and land on 28 May</li>\n<li><b>Haneda → Memanbetsu</b> (ANA/AIRDO or JAL), and back from <b>Obihiro</b> (OBO) on 10 Jun. Add the ANA domestic legs to the same Star Alliance ticket</li>\n<li><b>Home:</b> Haneda → Munich (LH715 / NH217) on 12 Jun or later, then the bus back to Innsbruck</li></ol></div>\n<div class='card'><h3>Why one ticket</h3><ul><li>Bags (and bikes) are checked through Innsbruck → Memanbetsu, and the airline rebooks us if a leg is late</li><li>Domestic add-on legs are often cheap on an international ticket</li><li><b>Fly-through option:</b> if the Haneda arrival is early enough, connect to Memanbetsu the same day (28 May). We wake up in Hokkaido for a full riding Day 1. <b>This is now the plan</b></li></ul>\n<h3>Bike checks ⚠</h3><ul><li>Lufthansa charges a sports-equipment fee for bikes and wants them pre-registered. Check the current price per direction</li><li><b>Ask Lufthansa whether a bike box fits the Express Bus hold.</b> If not: ÖBB/DB train Innsbruck → München Hbf (≈1 h 50) + S-Bahn S1/S8 to the airport, or a van taxi</li></ul></div></div>\n<p class='pn'>Backup hubs: Lufthansa Group is expanding to ≈50 Japan flights a week in summer 2027 (incl. new Frankfurt–Narita), and Zurich (Swiss) is ≈3.5 h from Innsbruck by train. Both are worth comparing on price.</p>"
     },
     {
       "id": "options",
       "title": "Route length & airports: 700 to 900 km",
       "lead": "The total depends mostly on where we start and finish, and on how many riding days we free up. Since we're open to trains, the airport no longer has to set the distance.",
-      "html": "<div class='tablewrap'><table><thead><tr><th>Option</th><th>Route change</th><th>≈ km</th><th>Riding days</th><th>Airport → Haneda</th></tr></thead><tbody>\n<tr><td><b>A</b> (current)</td><td>MMB → … → Akkeshi → Kushiro → KUH</td><td class='num'>≈715</td><td>13</td><td>KUH: JAL + ANA/AIRDO, several a day</td></tr>\n<tr><td><b>B</b> + Lake Akan</td><td>… Kushiro → Akan-ko (Ainu village, marimo, Mt Oakan) → down to KUH</td><td class='num'>≈800</td><td>14</td><td>KUH, same as A</td></tr>\n<tr><td><b>C</b> + Akan & Tokachi</td><td>… Kushiro → Akan-ko → Lake Onneto → Ashoro → Ikeda (wine town) → Obihiro → OBO</td><td class='num'>≈880</td><td>15</td><td>OBO (Tokachi-Obihiro): JAL + AIRDO/ANA daily</td></tr>\n<tr><td><b>D</b> Okhotsk start</td><td>Start at Monbetsu (MBE) → Lake Saroma → Abashiri → Bihoro Pass → … → KUH</td><td class='num'>≈850</td><td>15</td><td>MBE: only ≈1 ANA flight a day, so it's risky with bikes</td></tr>\n<tr><td><b>E</b> Ride + train</td><td>Any of the above, then <b>JR limited express</b> (bikes bagged) from wherever we stop to Kushiro, Obihiro or New Chitose (Sapporo)</td><td class='num'>any</td><td>flexible</td><td>New Chitose (CTS): dozens of flights a day</td></tr>\n</tbody></table></div>\n<div class='grid2' style='margin-top:1rem'><div class='card'><h3>Ways to free up riding days</h3><ul><li><b>+1 day:</b> fly back 10 Jun morning instead of 9 Jun. That still leaves a day before the show, but no fog buffer</li><li><b>+½ day:</b> fly straight through to Memanbetsu on 27 May, so Day 1 becomes a full day</li><li><b>+½–1 day:</b> combine short days: Nosappu into the Nemuro days, or Five Lakes into Day 3</li></ul><p><b>B</b> fits with one of these. <b>C</b> needs two of them, or a train hop somewhere.</p></div>\n<div class='card'><h3>Trains & buses: the safety net</h3><ul><li>Bikes ride free on JR trains if they're <b>taken apart and in a bike bag</b> (<i>rinko</i>). Bring a light rinko bag</li><li>The <b>JR Senmō line</b> runs <i>along our route</i>: Abashiri – Shiretoko-Shari – Kawayu Onsen – Mashū – Kushiro. It's the bail-out for wind, rain or tired legs</li><li><b>Ozora</b> limited express: Kushiro – Obihiro – Sapporo, ≈6/day. All limited expresses have been reserved-seat only since March 2026. Book the seat, and the space behind the last row for the bag</li><li><b>Nakashibetsu airport (SHB)</b>, near Shibetsu, is a mid-route emergency exit: ≈1 ANA flight a day to Haneda</li><li>Buses: rural buses may take a bagged bike if there's room. Don't plan around it</li></ul></div></div>\n<div class='note matcha'><p><b>Suggestion:</b> <b>C</b> (≈880 km, ending in Obihiro) gives us Lake Akan back, Lake Onneto (a colour-changing lake under a volcano) and the Tokachi plains. To fit it: fly back 10 Jun morning and either fly through on 27 May or take one train hop. Pick an option and the day-by-day gets rebuilt as v3.</p></div>"
+      "html": "<div class='tablewrap'><table><thead><tr><th>Option</th><th>Route change</th><th>≈ km</th><th>Riding days</th><th>Airport → Haneda</th></tr></thead><tbody>\n<tr><td><b>A</b> (current)</td><td>MMB → … → Akkeshi → Kushiro → KUH</td><td class='num'>≈715</td><td>13</td><td>KUH: JAL + ANA/AIRDO, several a day</td></tr>\n<tr><td><b>B</b> + Lake Akan</td><td>… Kushiro → Akan-ko (Ainu village, marimo, Mt Oakan) → down to KUH</td><td class='num'>≈800</td><td>14</td><td>KUH, same as A</td></tr>\n<tr><td><b>C ✅</b> + Akan & Tokachi</td><td>… Kushiro → Akan-ko → Lake Onneto → Ashoro → Ikeda (wine town) → Obihiro → OBO</td><td class='num'>≈880</td><td>15</td><td>OBO (Tokachi-Obihiro): JAL + AIRDO/ANA daily</td></tr>\n<tr><td><b>D</b> Okhotsk start</td><td>Start at Monbetsu (MBE) → Lake Saroma → Abashiri → Bihoro Pass → … → KUH</td><td class='num'>≈850</td><td>15</td><td>MBE: only ≈1 ANA flight a day, so it's risky with bikes</td></tr>\n<tr><td><b>E</b> Ride + train</td><td>Any of the above, then <b>JR limited express</b> (bikes bagged) from wherever we stop to Kushiro, Obihiro or New Chitose (Sapporo)</td><td class='num'>any</td><td>flexible</td><td>New Chitose (CTS): dozens of flights a day</td></tr>\n</tbody></table></div>\n<div class='grid2' style='margin-top:1rem'><div class='card'><h3>Ways to free up riding days</h3><ul><li><b>+1 day:</b> fly back 10 Jun morning instead of 9 Jun. That still leaves a day before the show, but no fog buffer</li><li><b>+½ day:</b> fly straight through to Memanbetsu on 27 May, so Day 1 becomes a full day</li><li><b>+½–1 day:</b> combine short days: Nosappu into the Nemuro days, or Five Lakes into Day 3</li></ul><p><b>B</b> fits with one of these. <b>C</b> needs two of them, or a train hop somewhere.</p></div>\n<div class='card'><h3>Trains & buses: the safety net</h3><ul><li>Bikes ride free on JR trains if they're <b>taken apart and in a bike bag</b> (<i>rinko</i>). Bring a light rinko bag</li><li>The <b>JR Senmō line</b> runs <i>along our route</i>: Abashiri – Shiretoko-Shari – Kawayu Onsen – Mashū – Kushiro. It's the bail-out for wind, rain or tired legs</li><li><b>Ozora</b> limited express: Kushiro – Obihiro – Sapporo, ≈6/day. All limited expresses have been reserved-seat only since March 2026. Book the seat, and the space behind the last row for the bag</li><li><b>Nakashibetsu airport (SHB)</b>, near Shibetsu, is a mid-route emergency exit: ≈1 ANA flight a day to Haneda</li><li>Buses: rural buses may take a bagged bike if there's room. Don't plan around it</li></ul></div></div>\n<div class='note matcha'><p><b>✅ Chosen in v3.0.0: C.</b> To fit it into 13 days we fly straight through to Memanbetsu on 28 May, do Five Lakes and the pass on one day, both orca cruises on one day, and make the Nosappu and Hosooka loops optional. Base ≈815 km, ≈900+ with the extras.</p></div>"
     }
   ]
 }
