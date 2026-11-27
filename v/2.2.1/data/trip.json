@@ -1,0 +1,1692 @@
+{
+  "meta": {
+    "title": "Hokkaido by Bike 2027",
+    "subtitle": "Tokyo → 13 days cycling Eastern Hokkaido (lakes, Shiretoko, the orca strait, the foggy far east, oysters and cranes) → back to Tokyo for Radiohead. A little Japanese every day.",
+    "version": "2.2.1",
+    "updated": "2026-11-27",
+    "versionNote": "Added a practical guide to rinko: what the bike bag is, how heavy, which type, how to use it on trains.",
+    "repo": "nadav-builds/hokkaido-trip-2027",
+    "glanceLead": "Fly Innsbruck → Munich → Tokyo, landing Thu 27 May. Fly to Memanbetsu (MMB) Fri 28 May, ride to Kushiro (KUH), fly back Wed 9 Jun. One Tokyo buffer day, then Radiohead on Fri 11 Jun. The day-by-day below is still the ≈715 km version: see 'Route length & airports' to stretch it to 900.",
+    "daysLead": "Each day has a plan, wildlife odds, what to eat, practical notes and a few Japanese phrases. Rest-ish days are green. Nothing here is fixed: question everything.",
+    "chips": [
+      {
+        "t": "🎸 Radiohead · Fri 11 Jun",
+        "c": "shu"
+      },
+      {
+        "t": "🐋 2 orca cruises",
+        "c": "matcha"
+      },
+      {
+        "t": "🚄 bike + train OK",
+        "c": "ai"
+      }
+    ]
+  },
+  "glanceNote": "<p><b>Why fly back on the 9th?</b> Kushiro is one of Japan's foggiest airports in June. Flying back on 9 Jun leaves the morning of 10 Jun as a backup flight, and still a day before the show. Want more riding? Fly back 10 Jun morning instead (see the options).</p>",
+  "days": [
+    {
+      "id": "t0",
+      "date": "2027-05-27",
+      "label": "Arrive",
+      "type": "tokyo",
+      "short": "Land in Tokyo, sleep near Haneda",
+      "title": "Land in Tokyo, sleep near Haneda",
+      "sleep": "Near Haneda (HND)",
+      "plan": [
+        "Land, buy an IC card (Suica / PASMO) or add one to your phone, and get an eSIM or pocket Wi-Fi",
+        "Check the bikes survived the flight. Unbox at the hotel if there's space",
+        "Send everything we won't ride with to our Kushiro hotel by <i>takkyūbin</i> (Yamato TA-Q-BIN) from the hotel front desk. It takes 2–3 days, so it'll be waiting on 8 Jun",
+        "Early night: the MMB flight is in the morning"
+      ],
+      "food": [
+        "Convenience-store dinner: onigiri, karaage, a cold tea. A rite of passage"
+      ],
+      "jp": [
+        {
+          "jp": "こんにちは",
+          "romaji": "konnichiwa",
+          "en": "Hello / good afternoon",
+          "note": "Default greeting from about 10:00 until dark."
+        },
+        {
+          "jp": "すみません",
+          "romaji": "sumimasen",
+          "en": "Excuse me / sorry / thanks for the trouble",
+          "note": "The most useful word in Japan. Use it to get attention, to squeeze past someone, or when someone does something for you."
+        },
+        {
+          "jp": "ありがとうございます",
+          "romaji": "arigatō gozaimasu",
+          "en": "Thank you (polite)",
+          "note": "Add a small nod. Shop staff will say it to you constantly."
+        },
+        {
+          "jp": "はじめまして、よろしくお願いします",
+          "romaji": "hajimemashite, yoroshiku onegai shimasu",
+          "en": "Nice to meet you",
+          "kana": "はじめまして、よろしくおねがいします",
+          "note": "For hosts and guides. 'Yoroshiku' is untranslatable: roughly 'please treat me kindly.'"
+        },
+        {
+          "jp": "日本は初めてです",
+          "romaji": "Nihon wa hajimete desu",
+          "en": "It's our first time in Japan",
+          "kana": "にほんははじめてです",
+          "note": "A great conversation opener. People love hearing it."
+        },
+        {
+          "jp": "疲れたー！",
+          "romaji": "tsukareta~!",
+          "en": "I'm wiped out!",
+          "kana": "つかれたー",
+          "note": "After a 14 h flight. The long 'aaa' is part of it.",
+          "tone": "casual"
+        }
+      ],
+      "lesson": "Japanese politeness is mostly built into the verb ending. If you stick to the polite <i>-masu / desu</i> forms on this page, you'll never sound rude."
+    },
+    {
+      "id": "d1",
+      "date": "2027-05-28",
+      "label": "Day 1",
+      "type": "ride",
+      "short": "MMB → Bihoro Pass → Lake Kussharo",
+      "title": "Fly north, climb Bihoro Pass, drop to a caldera lake",
+      "km": 60,
+      "climb": 650,
+      "sleep": "Lake Kussharo shore (Sunayu / Wakoto area)",
+      "route": [
+        [
+          43.88,
+          144.164
+        ],
+        [
+          43.833,
+          144.107
+        ],
+        [
+          43.651,
+          144.255
+        ],
+        [
+          43.625,
+          144.33
+        ],
+        [
+          43.632,
+          144.35
+        ]
+      ],
+      "intro": "Day 1 has the best view in eastern Hokkaido: from Bihoro Pass (525 m) the whole Kussharo caldera spreads below you.",
+      "plan": [
+        "Morning flight HND → MMB (≈1 h 45 min). Assemble the bikes in the arrivals hall",
+        "≈12 km to Bihoro town. Lunch and supplies at a Seicomart, Hokkaido's own convenience-store chain",
+        "R243 climbs steadily, ≈25 km to Bihoro Pass. Take the photo stop",
+        "Descend to the lake. Dig your own hot pool in the sand at <b>Sunayu</b>, or use the free lakeside <b>Wakoto</b> open-air bath"
+      ],
+      "wildlife": [
+        "Ezo sika deer at dusk on the forest roads: high odds",
+        "Kussharo is a winter swan lake. In late May you'll see mostly ducks, and the odd white-tailed eagle"
+      ],
+      "food": [
+        "Dinner at the inn: book 1 night + 2 meals (<i>ippaku nishoku</i>). Restaurants around the lake are sparse"
+      ],
+      "notes": [
+        "Rides after a morning flight start late, so this day is deliberately mid-length",
+        "Bike boxes or bags: arrange to store them at MMB, or post them to the Kushiro hotel (see Practical)",
+        "Sunrise ≈ 3:45, sunset ≈ 19:00: Hokkaido has very long, very early days in June"
+      ],
+      "events": [
+        {
+          "start": "07:30",
+          "end": "09:15",
+          "title": "✈ HND → MMB (time TBC)",
+          "note": "Check bike bags in at least 60 min before departure."
+        }
+      ],
+      "jp": [
+        {
+          "jp": "おはようございます",
+          "romaji": "ohayō gozaimasu",
+          "en": "Good morning (polite)",
+          "note": "Use it until about 10:00. Friends shorten it to just ohayō."
+        },
+        {
+          "jp": "自転車",
+          "kana": "じてんしゃ",
+          "romaji": "jitensha",
+          "en": "bicycle",
+          "note": "ji-ten-sha: literally 'self-turning-vehicle'."
+        },
+        {
+          "jp": "お願いします",
+          "kana": "おねがいします",
+          "romaji": "onegai shimasu",
+          "en": "Please (when asking for something)",
+          "note": "Point at something and say it, and you're understood: 'this, onegai shimasu.'"
+        },
+        {
+          "jp": "いい天気ですね",
+          "romaji": "ii tenki desu ne",
+          "en": "Nice weather, isn't it?",
+          "kana": "いいてんきですね",
+          "note": "Small talk with anyone, anywhere."
+        },
+        {
+          "jp": "行こう！",
+          "romaji": "ikō!",
+          "en": "Let's go!",
+          "kana": "いこう",
+          "note": "Polite version: ikimashō!",
+          "tone": "casual"
+        },
+        {
+          "jp": "自転車でここまで来ました",
+          "romaji": "jitensha de koko made kimashita",
+          "en": "We came all the way here by bike",
+          "kana": "じてんしゃでここまできました",
+          "note": "Expect 'eeeh, sugoi!' in reply."
+        }
+      ],
+      "lesson": "Japanese drops the obvious. 'Jitensha, onegai shimasu' (bicycle, please) is a complete, polite sentence."
+    },
+    {
+      "id": "d2",
+      "date": "2027-05-29",
+      "label": "Day 2",
+      "type": "ride",
+      "short": "Lake Mashū rim → Mt Iō → Nogami Pass → Kiyosato",
+      "title": "Japan's clearest lake, a smoking volcano, a salmon waterfall",
+      "km": 78,
+      "climb": 900,
+      "sleep": "Kiyosato (or Shari town)",
+      "route": [
+        [
+          43.632,
+          144.35
+        ],
+        [
+          43.485,
+          144.46
+        ],
+        [
+          43.548,
+          144.513
+        ],
+        [
+          43.588,
+          144.552
+        ],
+        [
+          43.636,
+          144.44
+        ],
+        [
+          43.615,
+          144.458
+        ],
+        [
+          43.76,
+          144.48
+        ],
+        [
+          43.836,
+          144.597
+        ]
+      ],
+      "intro": "The hardest day of the trip. Lake Mashū sits in a crater with almost no inflow, and it's famous for being hidden in fog. A clear view is a gift.",
+      "plan": [
+        "Around the lake to Teshikaga, then the climb to <b>Mashū 1st viewpoint</b>, then the rim road to the <b>3rd viewpoint</b>: the best one",
+        "Long descent to Kawayu Onsen. Free footbath. Detour to <b>Mt Iō (Iōzan)</b>, where yellow sulphur vents hiss right beside the road",
+        "North on R391 over <b>Nogami Pass</b> to Kiyosato",
+        "Late afternoon: <b>Sakura-no-taki</b> falls, where cherry salmon (<i>sakura-masu</i>) leap the waterfall, June–August. Early June is the very start, so it's a maybe",
+        "Optional: <b>Kaminoko-ike</b>, a cobalt spring pond about 2 km down a gravel forest road"
+      ],
+      "wildlife": [
+        "Sakura-masu jumping (maybe, it's early)",
+        "Red foxes (<i>kita-kitsune</i>) around Kawayu: very likely",
+        "Bears live in these forests: bells on"
+      ],
+      "food": [
+        "Teshikaga is buckwheat country: lunch on <b>soba</b>",
+        "Onsen-steamed eggs at Iōzan"
+      ],
+      "notes": [
+        "Water and snacks up front: few shops between Kawayu and Kiyosato",
+        "If legs are tired, take a shorter Mashū option: skip the 1st viewpoint and go straight Kawayu → 3rd viewpoint and back"
+      ],
+      "jp": [
+        {
+          "jp": "いただきます",
+          "romaji": "itadakimasu",
+          "en": "(said before eating)",
+          "note": "Roughly 'I humbly receive.' Say it with hands together, quietly."
+        },
+        {
+          "jp": "ごちそうさまでした",
+          "romaji": "gochisōsama deshita",
+          "en": "Thank you for the meal (after eating)",
+          "note": "Say it to the cook or staff on your way out. They'll light up."
+        },
+        {
+          "jp": "美味しい！",
+          "kana": "おいしい",
+          "romaji": "oishii!",
+          "en": "Delicious!",
+          "note": "Past tense on the way out: oishikatta desu."
+        },
+        {
+          "jp": "もうちょっと！",
+          "romaji": "mō chotto!",
+          "en": "Just a bit more!",
+          "note": "Shout it at each other on Mashū's climb.",
+          "tone": "casual"
+        },
+        {
+          "jp": "坂がきつい…",
+          "romaji": "saka ga kitsui…",
+          "en": "This hill is brutal…",
+          "kana": "さかがきつい",
+          "tone": "casual"
+        },
+        {
+          "jp": "お腹すいた",
+          "romaji": "onaka suita",
+          "en": "I'm hungry",
+          "kana": "おなかすいた",
+          "note": "Literally 'stomach got empty'.",
+          "tone": "casual"
+        }
+      ],
+      "lesson": "These meal phrases are fixed rituals, not grammar. Say them every meal from today and they'll stick by Day 5."
+    },
+    {
+      "id": "d3",
+      "date": "2027-05-30",
+      "label": "Day 3",
+      "type": "ride",
+      "short": "Shari → Oshinkoshin Falls → Utoro, bear boat",
+      "title": "Okhotsk coast into Shiretoko, then a boat to look for bears",
+      "km": 52,
+      "climb": 350,
+      "sleep": "Utoro Onsen (2 nights)",
+      "route": [
+        [
+          43.836,
+          144.597
+        ],
+        [
+          43.91,
+          144.666
+        ],
+        [
+          44.003,
+          144.858
+        ],
+        [
+          44.071,
+          144.993
+        ]
+      ],
+      "intro": "Shiretoko is a UNESCO site with one of the densest brown-bear populations on Earth. The safest way to see bears well is from the sea.",
+      "plan": [
+        "Flat coast road R334 along the Sea of Okhotsk. Cliffs and sea stacks start after Shari",
+        "<b>Oshinkoshin Falls</b>: twin falls right beside the road",
+        "Utoro by early afternoon. Take a <b>small-boat brown bear cruise</b> along the peninsula's roadless west coast. Bears forage on the beaches in early summer",
+        "Sunset from <b>Yūhidai</b> (sunset terrace), then onsen"
+      ],
+      "wildlife": [
+        "Brown bear (<i>higuma</i>) from the boat: good odds in early summer, not guaranteed",
+        "Seabirds on Oronko Rock",
+        "Sika deer and foxes in Utoro town itself"
+      ],
+      "food": [
+        "Utoro harbour seafood bowls (<i>kaisen-don</i>): salmon, ikura and whatever came in that morning"
+      ],
+      "notes": [
+        "Book the bear boat ahead. Small boats get closer to shore than the big sightseeing ship. Operators are listed in the booking checklist",
+        "Never feed foxes, and don't touch them: tapeworm risk (<i>Echinococcus</i>, see Practical)"
+      ],
+      "events": [
+        {
+          "start": "14:00",
+          "end": "15:30",
+          "title": "🐻 Utoro bear-watching boat (time TBC)",
+          "note": "Small boat. Dress warm and waterproof."
+        }
+      ],
+      "jp": [
+        {
+          "jp": "クマ",
+          "romaji": "kuma",
+          "en": "bear",
+          "note": "You'll see クマ注意 (kuma chūi, 'bear caution') signs everywhere. Brown bear specifically: ヒグマ higuma."
+        },
+        {
+          "jp": "〜はどこですか",
+          "romaji": "~ wa doko desu ka?",
+          "en": "Where is ~?",
+          "note": "トイレはどこですか? (toire wa doko desu ka) = where's the toilet?"
+        },
+        {
+          "jp": "すごい！",
+          "romaji": "sugoi!",
+          "en": "Amazing! / wow!",
+          "note": "Universal. You'll say it on the boat."
+        },
+        {
+          "jp": "クマがいた！",
+          "romaji": "kuma ga ita!",
+          "en": "There was a bear!",
+          "note": "ita = 'was there' (for living things).",
+          "tone": "casual"
+        },
+        {
+          "jp": "近くで見られますか",
+          "romaji": "chikaku de miraremasu ka?",
+          "en": "Can we see it up close?",
+          "kana": "ちかくでみられますか",
+          "note": "Ask the boat crew."
+        },
+        {
+          "jp": "気をつけてね",
+          "romaji": "ki o tsukete ne",
+          "en": "Take care / be careful",
+          "kana": "きをつけてね",
+          "note": "Friendly goodbye, and what locals will tell you about bears.",
+          "tone": "casual"
+        }
+      ],
+      "lesson": "<i>ka</i> at the end makes a question, like a spoken question mark. '<i>wa</i>' marks the topic: 'as for X…'"
+    },
+    {
+      "id": "d4",
+      "date": "2027-05-31",
+      "label": "Day 4",
+      "type": "rest",
+      "short": "Shiretoko Five Lakes + Furepe Falls",
+      "title": "Shiretoko Five Lakes and the cliff-top waterfall",
+      "km": 32,
+      "climb": 450,
+      "sleep": "Utoro Onsen",
+      "route": [
+        [
+          44.071,
+          144.993
+        ],
+        [
+          44.124,
+          145.08
+        ],
+        [
+          44.09,
+          145.04
+        ],
+        [
+          44.071,
+          144.993
+        ]
+      ],
+      "plan": [
+        "Ride ≈14 km up to <b>Shiretoko Goko (Five Lakes)</b>",
+        "The <b>elevated boardwalk</b> (≈800 m, electric-fenced, free) to the first lake, with mountains behind it",
+        "For all five lakes on the ground trail: in bear season (≈10 May–31 Jul) you can only go <b>with a licensed guide</b>. Book a ≈3 h guided walk",
+        "Back down to the <b>Shiretoko Nature Center</b>. Walk the easy trail to <b>Furepe Falls</b>, where groundwater pours straight off a sea cliff",
+        "Optional: Kamuiwakka direction past the lakes. Road status changes, so check on the day"
+      ],
+      "wildlife": [
+        "Bears are often seen from the boardwalk (safe behind the fence)",
+        "Sika deer grazing by the road",
+        "Steller's sea eagles have left by June, but white-tailed eagles stay all year"
+      ],
+      "food": [
+        "Picnic from the Utoro Seicomart, or lunch at the Nature Center café"
+      ],
+      "notes": [
+        "Guided-walk dates and rules change yearly: confirm with the Shiretoko Nature Center or the Five Lakes field house",
+        "Rent or buy bear spray here. You can't fly with it"
+      ],
+      "jp": [
+        {
+          "jp": "きれい",
+          "romaji": "kirei",
+          "en": "beautiful / clean",
+          "note": "きれいですね! (kirei desu ne) = beautiful, isn't it!"
+        },
+        {
+          "jp": "写真を撮ってもいいですか",
+          "kana": "しゃしんをとってもいいですか",
+          "romaji": "shashin o totte mo ii desu ka?",
+          "en": "May I take a photo?",
+          "note": "Or just hold up the camera and say 'ii desu ka?'"
+        },
+        {
+          "jp": "ガイド",
+          "romaji": "gaido",
+          "en": "guide",
+          "note": "Katakana words like this are borrowed from English. Say them the Japanese way and they often just work."
+        },
+        {
+          "jp": "ここ、最高だね",
+          "romaji": "koko, saikō da ne",
+          "en": "This place is the best, huh",
+          "kana": "ここ、さいこうだね",
+          "tone": "casual"
+        },
+        {
+          "jp": "写真、撮りましょうか",
+          "romaji": "shashin, torimashō ka?",
+          "en": "Shall I take a photo for you?",
+          "kana": "しゃしん、とりましょうか",
+          "note": "Offer it to couples at viewpoints. You'll make friends."
+        },
+        {
+          "jp": "ゆっくり行こう",
+          "romaji": "yukkuri ikō",
+          "en": "Let's take it slow",
+          "kana": "ゆっくりいこう",
+          "note": "yukkuri = slowly, relaxed. Also 'goyukkuri' = 'take your time' from hosts.",
+          "tone": "casual"
+        }
+      ],
+      "lesson": "<i>…ne</i> at the end means 'isn't it?' and invites agreement. Japanese conversation runs on <i>ne</i>."
+    },
+    {
+      "id": "d5",
+      "date": "2027-06-01",
+      "label": "Day 5",
+      "type": "ride",
+      "short": "Shiretoko Pass (738 m) → Rausu, orca cruise #1",
+      "title": "Over the spine of the peninsula to the orca strait",
+      "km": 35,
+      "climb": 750,
+      "sleep": "Rausu (2 nights)",
+      "route": [
+        [
+          44.071,
+          144.993
+        ],
+        [
+          44.044,
+          145.088
+        ],
+        [
+          44.018,
+          145.19
+        ]
+      ],
+      "intro": "One clean climb from sea level to 738 m in ≈18 km, with Mt Rausu (1,661 m) beside you, then a fast drop to the Nemuro Strait with Kunashiri Island on the horizon.",
+      "plan": [
+        "Start early: cooler, and fewer tour buses on R334",
+        "Photo at the pass: Mt Rausu, and often snowfields still in early June",
+        "Descend to Rausu by late morning. Check in and drop the bags",
+        "<b>Afternoon orca/whale cruise #1</b> from Rausu port",
+        "Evening: <b>Kumanoyu</b>, a free riverside open-air onsen run by locals. Strict etiquette: wash first"
+      ],
+      "wildlife": [
+        "<b>Orcas</b>: Rausu is Japan's best orca spot, peak May–June",
+        "Minke whales, Dall's porpoises, huge shearwater flocks",
+        "Bears and foxes near the pass road: ride as a pair, no stopping in the forest"
+      ],
+      "food": [
+        "Rausu specialities: <b>kinki</b> (grilled rockfish), <b>Rausu kombu</b> (the 'king of kelp'), and <b>tokishirazu</b>, the spring-run salmon caught in exactly this season"
+      ],
+      "notes": [
+        "The pass can be cold (≈5 °C) and foggy even when the coast is warm. Bring a windproof layer for the descent",
+        "The pass road closes in winter and usually opens late April. Check the date in May"
+      ],
+      "events": [
+        {
+          "start": "13:00",
+          "end": "15:30",
+          "title": "🐋 Rausu orca & whale cruise #1 (time TBC)",
+          "note": "Check in 30 min before at the ticket office behind Michi-no-eki Shiretoko Rausu."
+        }
+      ],
+      "jp": [
+        {
+          "jp": "シャチ",
+          "romaji": "shachi",
+          "en": "orca / killer whale",
+          "note": "The word for today! The tour boats' signs say シャチ."
+        },
+        {
+          "jp": "クジラ",
+          "romaji": "kujira",
+          "en": "whale",
+          "note": "マッコウクジラ (makkō-kujira) = sperm whale."
+        },
+        {
+          "jp": "見て！",
+          "kana": "みて",
+          "romaji": "mite!",
+          "en": "Look!",
+          "note": "あそこ! (asoko!) = over there!"
+        },
+        {
+          "jp": "峠",
+          "kana": "とうげ",
+          "romaji": "tōge",
+          "en": "mountain pass",
+          "note": "知床峠 = Shiretoko Tōge. A kanji invented in Japan: 'mountain' + 'up' + 'down'."
+        },
+        {
+          "jp": "寒くなってきた",
+          "romaji": "samuku natte kita",
+          "en": "It's getting cold",
+          "kana": "さむくなってきた",
+          "note": "On the descent from the pass.",
+          "tone": "casual"
+        },
+        {
+          "jp": "酔い止めありますか",
+          "romaji": "yoidome arimasu ka?",
+          "en": "Do you have seasickness pills?",
+          "kana": "よいどめありますか",
+          "note": "Ask at a pharmacy (薬局 yakkyoku) or the cruise office."
+        },
+        {
+          "jp": "何頭いますか",
+          "romaji": "nantō imasu ka?",
+          "en": "How many (of them) are there?",
+          "kana": "なんとういますか",
+          "note": "-tō is the counter for big animals: orcas, bears, cows."
+        }
+      ],
+      "lesson": "Notice the katakana (angular script) for animals: シャチ, クジラ, クマ. Science and nature writing often uses katakana for species names."
+    },
+    {
+      "id": "d6",
+      "date": "2027-06-02",
+      "label": "Day 6",
+      "type": "rest",
+      "short": "Rausu: orca cruise #2, tide-pool onsen",
+      "title": "Second orca chance, seaside hot springs, legs off",
+      "km": 20,
+      "climb": 100,
+      "sleep": "Rausu",
+      "route": [
+        [
+          44.018,
+          145.19
+        ],
+        [
+          44.095,
+          145.28
+        ],
+        [
+          44.018,
+          145.19
+        ]
+      ],
+      "plan": [
+        "<b>Morning orca cruise #2</b>, a second chance if #1 was quiet or fogged out. If #1 was amazing, swap it for a bird-focused or sperm-whale cruise",
+        "Easy spin north along the coast road towards Aidomari, where the road ends",
+        "<b>Seseki Onsen</b>: a hot spring in a rock pool on the beach. It only surfaces at low tide, so check the tide table",
+        "Rausu Visitor Center"
+      ],
+      "wildlife": [
+        "Orcas (again!)",
+        "Harbour seals and sea eagles along the coast road"
+      ],
+      "food": [
+        "Lunch at Michi-no-eki Shiretoko Rausu: the seafood restaurant upstairs, and the fish market downstairs"
+      ],
+      "notes": [
+        "If both cruises are cancelled by weather, there's an early cruise on Day 7 before riding (Day 7 can start at 11:00)"
+      ],
+      "events": [
+        {
+          "start": "08:00",
+          "end": "10:30",
+          "title": "🐋 Rausu orca & whale cruise #2 (time TBC)",
+          "note": "Backup / second chance."
+        }
+      ],
+      "jp": [
+        {
+          "jp": "温泉",
+          "kana": "おんせん",
+          "romaji": "onsen",
+          "en": "hot spring",
+          "note": "男 (otoko) = men, 女 (onna) = women. Learn these two kanji before the curtain!"
+        },
+        {
+          "jp": "気持ちいい",
+          "kana": "きもちいい",
+          "romaji": "kimochi ii",
+          "en": "(this) feels great",
+          "note": "What everyone says sinking into an onsen."
+        },
+        {
+          "jp": "寒い / 暑い",
+          "kana": "さむい / あつい",
+          "romaji": "samui / atsui",
+          "en": "cold / hot",
+          "note": "Expect samui on the boat."
+        },
+        {
+          "jp": "今日もシャチ見られるかな",
+          "romaji": "kyō mo shachi mirareru kana",
+          "en": "I wonder if we'll see orcas today too",
+          "kana": "きょうもシャチみられるかな",
+          "note": "kana at the end = 'I wonder…'.",
+          "tone": "casual"
+        },
+        {
+          "jp": "ちょうどいい",
+          "romaji": "chōdo ii",
+          "en": "Just right",
+          "note": "Onsen temperature, portion size, anything.",
+          "tone": "casual"
+        },
+        {
+          "jp": "何時まで入れますか",
+          "romaji": "nanji made hairemasu ka?",
+          "en": "Until what time can we go in?",
+          "kana": "なんじまではいれますか",
+          "note": "For onsen and museums."
+        }
+      ],
+      "lesson": "Adjectives ending in -i (samui, oishii, kimochi ii) work alone as full sentences. Add <i>desu</i> to be polite: samui desu."
+    },
+    {
+      "id": "d7",
+      "date": "2027-06-03",
+      "label": "Day 7",
+      "type": "ride",
+      "short": "Rausu → Shibetsu → Notsuke Peninsula",
+      "title": "Down the strait to a 26 km sand spit full of deer",
+      "km": 75,
+      "climb": 200,
+      "sleep": "Shibetsu or Odaito (Bekkai)",
+      "route": [
+        [
+          44.018,
+          145.19
+        ],
+        [
+          43.8,
+          145.08
+        ],
+        [
+          43.661,
+          145.131
+        ],
+        [
+          43.578,
+          145.276
+        ],
+        [
+          43.555,
+          145.225
+        ]
+      ],
+      "intro": "The Notsuke Peninsula is Japan's longest sand spit, a hook of meadows, salt marsh and ghost forest. It's one of the best wildlife spots in Hokkaido.",
+      "plan": [
+        "Coastal R335 south, flat, with Kunashiri Island across the strait",
+        "Shibetsu: salmon town (salmon science museum)",
+        "Out along the spit to the <b>Notsuke Peninsula Nature Center</b>. Walk to <b>Todowara</b>, a dead fir forest drowned by the sea",
+        "Late light on the spit: deer silhouettes, eagles"
+      ],
+      "wildlife": [
+        "Sika deer herds on the spit: near certain",
+        "Red-crowned crane pairs nest in the marsh: decent odds",
+        "White-tailed eagles, red foxes, seals in the bay"
+      ],
+      "food": [
+        "Notsuke Bay is famous for <b>Hokkai shima-ebi</b> (striped shrimp), caught from sailboats. The season usually opens around June. Ask!",
+        "Odaito <b>hokkigai</b> (surf clam)"
+      ],
+      "notes": [
+        "Headwind risk on the open spit: ride it early or late, and check the wind direction",
+        "Lodging is thin. Book Shibetsu or Odaito early"
+      ],
+      "jp": [
+        {
+          "jp": "鹿",
+          "kana": "しか",
+          "romaji": "shika",
+          "en": "deer",
+          "note": "Hokkaido's sika deer = エゾシカ (Ezo-shika). Ezo is the old name for Hokkaido."
+        },
+        {
+          "jp": "キタキツネ",
+          "romaji": "kita-kitsune",
+          "en": "(northern) red fox",
+          "note": "kita = north, kitsune = fox."
+        },
+        {
+          "jp": "鳥",
+          "kana": "とり",
+          "romaji": "tori",
+          "en": "bird",
+          "note": "オジロワシ (ojiro-washi) = white-tailed eagle: 'white-tail eagle'."
+        },
+        {
+          "jp": "あ、鹿だ！",
+          "romaji": "a, shika da!",
+          "en": "Oh, a deer!",
+          "kana": "あ、しかだ",
+          "note": "da = casual 'is'. You'll say this 50 times today.",
+          "tone": "casual"
+        },
+        {
+          "jp": "向かい風がすごい",
+          "romaji": "mukai-kaze ga sugoi",
+          "en": "The headwind is crazy",
+          "kana": "むかいかぜがすごい",
+          "tone": "casual"
+        },
+        {
+          "jp": "道の駅で休もう",
+          "romaji": "michi-no-eki de yasumō",
+          "en": "Let's rest at the roadside station",
+          "kana": "みちのえきでやすもう",
+          "note": "-ō ending = 'let's'. Same as ikō.",
+          "tone": "casual"
+        }
+      ],
+      "lesson": "Hokkaido animal names often start with Ezo- (エゾ): Ezo-shika, Ezo-risu (squirrel), Ezo-momonga (flying squirrel)."
+    },
+    {
+      "id": "d8",
+      "date": "2027-06-04",
+      "label": "Day 8",
+      "type": "ride",
+      "short": "Odaito → Lake Furen & Shunkunitai → Nemuro",
+      "title": "Through dairy country to Japan's birding capital",
+      "km": 75,
+      "climb": 300,
+      "sleep": "Nemuro (2 nights)",
+      "route": [
+        [
+          43.555,
+          145.225
+        ],
+        [
+          43.39,
+          145.18
+        ],
+        [
+          43.3,
+          145.38
+        ],
+        [
+          43.29,
+          145.47
+        ],
+        [
+          43.33,
+          145.583
+        ]
+      ],
+      "plan": [
+        "Quiet straight roads through Bekkai's dairy plains (cows outnumber people)",
+        "<b>Lake Furen</b>: lagoon, marsh and forest. Hokkaido's top birding spot",
+        "<b>Shunkunitai</b> sandbar: boardwalk through the nature reserve",
+        "Into Nemuro, Japan's easternmost city"
+      ],
+      "wildlife": [
+        "Red-crowned cranes on the marsh edges: good odds",
+        "White-tailed eagles nest at Furen",
+        "Spring migrants: Siberian rubythroat, Middendorff's grasshopper warbler"
+      ],
+      "food": [
+        "<b>Nemuro escalope</b>: pork cutlet on buttered rice with demi-glace, a local institution",
+        "Hanasaki crab season usually starts in July, so we may just miss it. Ask anyway"
+      ],
+      "notes": [
+        "Summer sea fog (<i>gasu</i>) is common here in June: cool (≈10–14 °C) and grey. Lights on, bright clothing",
+        "Strongest wind exposure of the trip is from here to Kiritappu"
+      ],
+      "jp": [
+        {
+          "jp": "これをください",
+          "romaji": "kore o kudasai",
+          "en": "This one, please",
+          "note": "Point at the menu or the plastic food in the window. It works everywhere."
+        },
+        {
+          "jp": "おすすめは何ですか",
+          "kana": "おすすめはなんですか",
+          "romaji": "osusume wa nan desu ka?",
+          "en": "What do you recommend?",
+          "note": "In a seafood town this gets you the catch of the day."
+        },
+        {
+          "jp": "二人です",
+          "kana": "ふたりです",
+          "romaji": "futari desu",
+          "en": "Two people",
+          "note": "Staff will ask 何名様ですか (nanmei-sama desu ka?) 'how many?' Hold up two fingers too."
+        },
+        {
+          "jp": "二人分お願いします",
+          "romaji": "futari-bun onegai shimasu",
+          "en": "Portions for two, please",
+          "kana": "ふたりぶんおねがいします"
+        },
+        {
+          "jp": "これは何ですか",
+          "romaji": "kore wa nan desu ka?",
+          "en": "What is this?",
+          "kana": "これはなんですか",
+          "note": "Point at the mysterious seafood. Then eat it anyway."
+        },
+        {
+          "jp": "全部美味しかったです",
+          "romaji": "zenbu oishikatta desu",
+          "en": "Everything was delicious",
+          "kana": "ぜんぶおいしかったです",
+          "note": "Say it at checkout. Chefs will be very happy."
+        }
+      ],
+      "lesson": "<i>o kudasai</i> = 'please give me'. Put any noun in front: mizu o kudasai (water, please), biiru o kudasai (beer, please)."
+    },
+    {
+      "id": "d9",
+      "date": "2027-06-05",
+      "label": "Day 9",
+      "type": "rest",
+      "short": "Cape Nosappu loop (Japan's east tip)",
+      "title": "Sunrise at the edge of Japan",
+      "km": 50,
+      "climb": 250,
+      "sleep": "Nemuro",
+      "route": [
+        [
+          43.33,
+          145.583
+        ],
+        [
+          43.385,
+          145.817
+        ],
+        [
+          43.29,
+          145.7
+        ],
+        [
+          43.33,
+          145.583
+        ]
+      ],
+      "plan": [
+        "Crazy option: <b>sunrise at Cape Nosappu ≈3:35</b>, the first sunrise on Japan's main islands",
+        "Out along the north shore to the cape; back along the Habomai / Pacific side",
+        "Kuril Islands views: Russian-administered, claimed by Japan. Expect political monuments at the cape",
+        "Afternoon: <b>Hanasaki harbour</b> and its basalt 'wheel rock' (Kuruma-ishi), then nap"
+      ],
+      "wildlife": [
+        "<b>Sea otters (ラッコ)</b> are increasingly seen around the Nemuro peninsula",
+        "Harbour seals, cormorants, Slaty-backed gulls"
+      ],
+      "food": [
+        "Nemuro harbour sushi or kaisen-don",
+        "Second escalope? No one's judging"
+      ],
+      "jp": [
+        {
+          "jp": "霧",
+          "kana": "きり",
+          "romaji": "kiri",
+          "en": "fog",
+          "note": "Locals call the summer sea fog ガス (gasu), from English 'gas'."
+        },
+        {
+          "jp": "風",
+          "kana": "かぜ",
+          "romaji": "kaze",
+          "en": "wind",
+          "note": "向かい風 (mukai-kaze) = headwind. 追い風 (oi-kaze) = tailwind: pray for this one."
+        },
+        {
+          "jp": "大丈夫です",
+          "kana": "だいじょうぶです",
+          "romaji": "daijōbu desu",
+          "en": "I'm OK / it's fine / no thanks",
+          "note": "Also the polite way to decline: 'bag?' 'daijōbu desu.'"
+        },
+        {
+          "jp": "早起きしてよかった",
+          "romaji": "hayaoki shite yokatta",
+          "en": "So glad we got up early",
+          "kana": "はやおきしてよかった",
+          "note": "…te yokatta = 'glad we did …'.",
+          "tone": "casual"
+        },
+        {
+          "jp": "霧で何も見えない",
+          "romaji": "kiri de nani mo mienai",
+          "en": "Can't see a thing in this fog",
+          "kana": "きりでなにもみえない",
+          "tone": "casual"
+        },
+        {
+          "jp": "大丈夫？",
+          "romaji": "daijōbu?",
+          "en": "You OK?",
+          "kana": "だいじょうぶ",
+          "note": "Rising tone = question.",
+          "tone": "casual"
+        }
+      ],
+      "lesson": "<i>daijōbu</i> means 'fine', but tone matters. 'Daijōbu?' with a rising tone = 'are you OK?'"
+    },
+    {
+      "id": "d10",
+      "date": "2027-06-06",
+      "label": "Day 10",
+      "type": "ride",
+      "short": "Ochiishi puffin cruise → Kiritappu",
+      "title": "Puffin boat at dawn, then the wild Pacific cliff coast",
+      "km": 68,
+      "climb": 450,
+      "sleep": "Kiritappu (Hamanaka)",
+      "route": [
+        [
+          43.33,
+          145.583
+        ],
+        [
+          43.17,
+          145.505
+        ],
+        [
+          43.12,
+          145.33
+        ],
+        [
+          43.083,
+          145.13
+        ]
+      ],
+      "plan": [
+        "≈25 km to <b>Ochiishi</b> port for the <b>Ochiishi Nature Cruise</b>: a birding boat to Yururi & Moyururi islands (≈2.5 h)",
+        "Coast road west: Hattaushi, Biwase. Cliff, meadow and fog",
+        "Arrive at <b>Kiritappu</b>, a fishing village on a headland in a Ramsar wetland"
+      ],
+      "wildlife": [
+        "<b>Tufted puffins (エトピリカ)</b>: rare in Japan, this is the spot",
+        "Spectacled guillemots, rhinoceros auklets",
+        "<b>Sea otters</b>: frequently seen from the boat"
+      ],
+      "food": [
+        "Kombu-flavoured everything: this coast harvests kelp from early summer",
+        "Book dinner at the minshuku: almost nothing is open in the evening"
+      ],
+      "notes": [
+        "The cruise is weather-dependent. Book early: it's small and birders fill it",
+        "Kiritappu lodging is a handful of minshuku. Book early"
+      ],
+      "events": [
+        {
+          "start": "08:00",
+          "end": "10:30",
+          "title": "🐧 Ochiishi Nature Cruise (time TBC)",
+          "note": "Bring binoculars and a warm hat."
+        }
+      ],
+      "jp": [
+        {
+          "jp": "ラッコ",
+          "romaji": "rakko",
+          "en": "sea otter",
+          "note": "From Ainu, the indigenous language of Hokkaido. Many place names here are Ainu too: Shiretoko = 'end of the earth'."
+        },
+        {
+          "jp": "予約しています",
+          "kana": "よやくしています",
+          "romaji": "yoyaku shite imasu",
+          "en": "I have a reservation",
+          "note": "Follow with your name: '…no yoyaku shite imasu.'"
+        },
+        {
+          "jp": "何時ですか",
+          "kana": "なんじですか",
+          "romaji": "nanji desu ka?",
+          "en": "What time (is it)?",
+          "note": "出発は何時ですか (shuppatsu wa nanji desu ka) = what time do we depart?"
+        },
+        {
+          "jp": "船酔いしそう",
+          "romaji": "funayoi shisō",
+          "en": "I think I'm getting seasick",
+          "kana": "ふなよいしそう",
+          "tone": "casual"
+        },
+        {
+          "jp": "見えた！",
+          "romaji": "mieta!",
+          "en": "I see it!",
+          "kana": "みえた",
+          "note": "When the first puffin shows up.",
+          "tone": "casual"
+        },
+        {
+          "jp": "予約した〇〇です",
+          "romaji": "yoyaku shita ___ desu",
+          "en": "I'm ___, we have a booking",
+          "kana": "よやくした〇〇です",
+          "note": "Fill in your name. Works at every check-in."
+        }
+      ],
+      "lesson": "Ainu is the language of Hokkaido's indigenous people. Kussharo, Shiretoko, Notsuke and Akkeshi are all Ainu names written with borrowed kanji, which is why they're hard to read."
+    },
+    {
+      "id": "d11",
+      "date": "2027-06-07",
+      "label": "Day 11",
+      "type": "rest",
+      "short": "Cape Kiritappu otters → Akkeshi oysters",
+      "title": "Otters at the cape, oysters for lunch",
+      "km": 45,
+      "climb": 300,
+      "sleep": "Akkeshi",
+      "route": [
+        [
+          43.083,
+          145.13
+        ],
+        [
+          43.056,
+          145.14
+        ],
+        [
+          43.083,
+          145.13
+        ],
+        [
+          43.04,
+          144.845
+        ]
+      ],
+      "plan": [
+        "Early: <b>Cape Kiritappu</b> lookout. Sea otters often float in the kelp below. Bring binoculars",
+        "<b>Kiritappu Wetland</b> boardwalk & visitor center",
+        "Short ride to <b>Akkeshi</b>: <b>oysters</b> at Michi-no-eki Akkeshi 'Conchiglie', or buy them at the shop and grill them yourself",
+        "Lazy afternoon by Lake Akkeshi"
+      ],
+      "wildlife": [
+        "Sea otters: good odds",
+        "Cranes at the Kiritappu wetland",
+        "Ezo-kanzō daylilies may be starting to bloom on the headland (more mid-June)"
+      ],
+      "food": [
+        "<b>Akkeshi oysters</b>: raw, grilled, steamed. The town's whole identity",
+        "Asari clams and kombu ramen"
+      ],
+      "jp": [
+        {
+          "jp": "牡蠣",
+          "kana": "かき",
+          "romaji": "kaki",
+          "en": "oyster",
+          "note": "Careful: 柿, also 'kaki', is persimmon. Context saves you."
+        },
+        {
+          "jp": "生",
+          "kana": "なま",
+          "romaji": "nama",
+          "en": "raw / draught",
+          "note": "生ビール (nama-biiru) = draught beer. 生牡蠣 (nama-gaki) = raw oyster."
+        },
+        {
+          "jp": "乾杯！",
+          "kana": "かんぱい",
+          "romaji": "kanpai!",
+          "en": "Cheers!",
+          "note": "Wait until everyone has a glass. Don't start drinking before the kanpai."
+        },
+        {
+          "jp": "もう一つください",
+          "romaji": "mō hitotsu kudasai",
+          "en": "One more, please",
+          "kana": "もうひとつください",
+          "note": "For oyster number 13."
+        },
+        {
+          "jp": "お腹いっぱい",
+          "romaji": "onaka ippai",
+          "en": "I'm stuffed",
+          "kana": "おなかいっぱい",
+          "tone": "casual"
+        },
+        {
+          "jp": "生で食べられますか",
+          "romaji": "nama de taberaremasu ka?",
+          "en": "Can I eat it raw?",
+          "kana": "なまでたべられますか"
+        }
+      ],
+      "lesson": "Sounds can change when words join: kaki → nama-<b>g</b>aki. You don't need the rule, just recognise it when you hear it."
+    },
+    {
+      "id": "d12",
+      "date": "2027-06-08",
+      "label": "Day 12",
+      "type": "ride",
+      "short": "Akkeshi → Kushiro Marsh (east side) → Kushiro",
+      "title": "Japan's largest wetland and the crane's home",
+      "km": 80,
+      "climb": 400,
+      "sleep": "Kushiro city",
+      "route": [
+        [
+          43.04,
+          144.845
+        ],
+        [
+          43.06,
+          144.7
+        ],
+        [
+          43.12,
+          144.52
+        ],
+        [
+          43.115,
+          144.465
+        ],
+        [
+          42.985,
+          144.381
+        ]
+      ],
+      "plan": [
+        "Inland on quiet roads to the east side of <b>Kushiro Shitsugen National Park</b>",
+        "<b>Hosooka viewpoint</b>: the classic sweeping view of the river meandering through the marsh",
+        "Lake Tōro, then down the marsh edge into Kushiro",
+        "Collect the bags we posted on Day 0, then a big dinner"
+      ],
+      "wildlife": [
+        "<b>Red-crowned cranes (タンチョウ)</b>: summer pairs are on territory, so look in the open marsh",
+        "Sika deer, marsh harriers, Siberian rubythroats"
+      ],
+      "food": [
+        "<b>Kushiro robatayaki</b> (fireside grill, a Kushiro claim to fame)",
+        "<b>Kushiro ramen</b>: thin curly noodles in a clear soy-and-bonito broth",
+        "<b>Zangi</b> (Hokkaido fried chicken)"
+      ],
+      "jp": [
+        {
+          "jp": "タンチョウ",
+          "romaji": "tanchō",
+          "en": "red-crowned crane",
+          "note": "丹頂 = 'red top'. A symbol of luck and long life."
+        },
+        {
+          "jp": "右 / 左 / まっすぐ",
+          "kana": "みぎ / ひだり / まっすぐ",
+          "romaji": "migi / hidari / massugu",
+          "en": "right / left / straight on",
+          "note": "For asking directions, or riding as a pair."
+        },
+        {
+          "jp": "お会計お願いします",
+          "kana": "おかいけいおねがいします",
+          "romaji": "o-kaikei onegai shimasu",
+          "en": "The bill, please",
+          "note": "Or make an X with your index fingers. Pay at the counter on the way out. No tipping."
+        },
+        {
+          "jp": "この道で合っていますか",
+          "romaji": "kono michi de atte imasu ka?",
+          "en": "Is this the right road?",
+          "kana": "このみちであっていますか",
+          "note": "Show the map on your phone at the same time."
+        },
+        {
+          "jp": "あと何キロ？",
+          "romaji": "ato nan-kiro?",
+          "en": "How many more km?",
+          "kana": "あとなんキロ",
+          "note": "The eternal cycling question.",
+          "tone": "casual"
+        },
+        {
+          "jp": "乾杯しよう！",
+          "romaji": "kanpai shiyō!",
+          "en": "Let's toast!",
+          "kana": "かんぱいしよう",
+          "tone": "casual"
+        }
+      ],
+      "lesson": "The polite <i>o-</i> in front of nouns (o-kaikei, o-cha, o-furo) adds respect. You'll hear it, and adding it yourself sounds nice."
+    },
+    {
+      "id": "d13",
+      "date": "2027-06-09",
+      "label": "Day 13",
+      "type": "ride",
+      "short": "Kushiro market → marsh observatory → crane center → KUH ✈",
+      "title": "Market breakfast, last cranes, fly to Tokyo",
+      "km": 45,
+      "climb": 250,
+      "sleep": "Tokyo",
+      "route": [
+        [
+          42.985,
+          144.381
+        ],
+        [
+          43.055,
+          144.344
+        ],
+        [
+          43.115,
+          144.14
+        ],
+        [
+          43.041,
+          144.193
+        ]
+      ],
+      "plan": [
+        "Breakfast at <b>Washō Market</b>: <i>katte-don</i>. Buy a bowl of rice, then walk the stalls choosing toppings",
+        "<b>Kushiro Marsh Observatory</b> and its short boardwalk",
+        "<b>Akan International Crane Center</b>: cranes are guaranteed here",
+        "≈15 km to KUH. Pack the bikes, fly back to Haneda in the evening"
+      ],
+      "wildlife": [
+        "Cranes, guaranteed at the center"
+      ],
+      "food": [
+        "Katte-don: choose your own toppings",
+        "Airport snack: Kushiro <i>Spa-katsu</i> (meat sauce spaghetti + cutlet, sizzling)"
+      ],
+      "notes": [
+        "Fog plan: if the evening KUH flight is cancelled, take the 10 Jun morning flight. That still lands us a day before the show",
+        "Allow ≥1 h at the airport to box the bikes"
+      ],
+      "events": [
+        {
+          "start": "18:00",
+          "end": "19:45",
+          "title": "✈ KUH → HND (time TBC)",
+          "note": "Get there 1.5 h early to pack the bikes."
+        }
+      ],
+      "jp": [
+        {
+          "jp": "お世話になりました",
+          "kana": "おせわになりました",
+          "romaji": "o-sewa ni narimashita",
+          "en": "Thank you for everything (on leaving)",
+          "note": "Say it to your hosts when checking out. Deeply polite, and much appreciated."
+        },
+        {
+          "jp": "また来ます",
+          "kana": "またきます",
+          "romaji": "mata kimasu",
+          "en": "I'll come again",
+          "note": "Optional, but it makes people smile."
+        },
+        {
+          "jp": "ありがとうございました",
+          "romaji": "arigatō gozaimashita",
+          "en": "Thank you (for what you did)",
+          "note": "Past tense: thanks for something finished. You've now levelled up from gozaimasu."
+        },
+        {
+          "jp": "本当に楽しかったです",
+          "romaji": "hontō ni tanoshikatta desu",
+          "en": "It was really fun",
+          "kana": "ほんとうにたのしかったです"
+        },
+        {
+          "jp": "また北海道に来たい",
+          "romaji": "mata Hokkaidō ni kitai",
+          "en": "I want to come back to Hokkaido",
+          "kana": "またほっかいどうにきたい",
+          "note": "-tai = 'want to'.",
+          "tone": "casual"
+        },
+        {
+          "jp": "自転車を預けたいです",
+          "romaji": "jitensha o azuketai desu",
+          "en": "I'd like to check in a bicycle",
+          "kana": "じてんしゃをあずけたいです",
+          "note": "At the airport counter."
+        }
+      ],
+      "lesson": "-mashita is the past of -masu. kimasu (come) → kimashita (came); narimasu → narimashita. You know polite past tense now!"
+    },
+    {
+      "id": "t1",
+      "date": "2027-06-10",
+      "label": "Tokyo 1",
+      "type": "tokyo",
+      "short": "Tokyo buffer day",
+      "title": "Tokyo: recover, wash, eat (and the backup flight day)",
+      "sleep": "Tokyo (Ueno / Akihabara side is handy for Saitama)",
+      "plan": [
+        "If 9 Jun's KUH flight was fogged out, today's morning flight is the backup",
+        "Laundry, sleep, send the bikes ahead (takkyūbin to HND for the flight home)",
+        "Evening ideas: a sentō, Yanaka old town, a depachika food hall"
+      ],
+      "jp": [
+        {
+          "jp": "駅",
+          "kana": "えき",
+          "romaji": "eki",
+          "en": "station",
+          "note": "〜駅はどこですか? = where is ~ station?"
+        },
+        {
+          "jp": "楽しかった！",
+          "kana": "たのしかった",
+          "romaji": "tanoshikatta!",
+          "en": "That was fun!",
+          "note": "Casual past of tanoshii. Use it with friends, or about Hokkaido."
+        },
+        {
+          "jp": "これはいくらですか",
+          "romaji": "kore wa ikura desu ka?",
+          "en": "How much is this?",
+          "note": "Or show your phone calculator."
+        },
+        {
+          "jp": "ちょっと休憩しよう",
+          "romaji": "chotto kyūkei shiyō",
+          "en": "Let's take a little break",
+          "kana": "ちょっときゅうけいしよう",
+          "tone": "casual"
+        },
+        {
+          "jp": "おすすめのお店ありますか",
+          "romaji": "osusume no o-mise arimasu ka?",
+          "en": "Any place you'd recommend?",
+          "kana": "おすすめのおみせありますか",
+          "note": "Ask hotel staff for dinner tips."
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "date": "2027-06-11",
+      "label": "Concert",
+      "type": "tokyo",
+      "short": "🎸 Radiohead, Saitama Super Arena",
+      "title": "Radiohead at Saitama Super Arena (Fri 11 Jun)",
+      "sleep": "Tokyo",
+      "plan": [
+        "The arena is in <b>Saitama-Shintoshin</b>, not central Tokyo: ≈30–40 min by JR (Keihin-Tōhoku / Utsunomiya / Takasaki lines) from Ueno or Tokyo station",
+        "Reported times: doors ≈15:30, show ≈18:00 (check the ticket)",
+        "Japanese crowds are quiet between songs and very orderly leaving. Allow time for the station queue"
+      ],
+      "events": [
+        {
+          "start": "15:30",
+          "end": "21:30",
+          "title": "🎸 Radiohead · GMO Arena Saitama (Saitama Super Arena)",
+          "note": "Doors ≈15:30, show ≈18:00 (per reports, check ticket). Saitama-Shintoshin station."
+        }
+      ],
+      "jp": [
+        {
+          "jp": "ライブ",
+          "romaji": "raibu",
+          "en": "concert / gig",
+          "note": "In Japan a concert is a 'live'."
+        },
+        {
+          "jp": "最高！",
+          "kana": "さいこう",
+          "romaji": "saikō!",
+          "en": "The best! / awesome!",
+          "note": "After 'Paranoid Android'."
+        },
+        {
+          "jp": "楽しみ！",
+          "romaji": "tanoshimi!",
+          "en": "Can't wait!",
+          "kana": "たのしみ",
+          "note": "Before the show.",
+          "tone": "casual"
+        },
+        {
+          "jp": "入口はどこですか",
+          "romaji": "iriguchi wa doko desu ka?",
+          "en": "Where's the entrance?",
+          "kana": "いりぐちはどこですか"
+        },
+        {
+          "jp": "鳥肌が立った",
+          "romaji": "torihada ga tatta",
+          "en": "I got goosebumps",
+          "kana": "とりはだがたった",
+          "note": "Literally 'chicken skin stood up'. After 'Everything In Its Right Place'.",
+          "tone": "casual"
+        }
+      ]
+    }
+  ],
+  "orca": {
+    "title": "The orca hunt 🐋",
+    "lead": "Rausu, on the Nemuro Strait, is the best place in Japan to see wild orcas, and late May to June is peak season. Our plan gives two shots, plus a fallback.",
+    "html": "<div class='grid2'><div class='card'><h3>The plan</h3><ul><li><b>Cruise #1:</b> Day 5 (Tue 1 Jun) afternoon, after riding over the pass in the morning</li><li><b>Cruise #2:</b> Day 6 (Wed 2 Jun) morning. If #1 already gave us orcas, swap it for a different route or keep it anyway: every trip is different</li><li><b>Fallback:</b> Day 7 early cruise, then ride after 11:00 (the day is flat)</li><li>Two nights in Rausu, booked early: it's a small town</li></ul></div><div class='card'><h3>What to know</h3><ul><li>Season: orcas arrive from late April and stay into July. Sources call May–June the peak</li><li>Cruises run ≈2–2.5 h, roughly 28 Apr to mid-Oct</li><li>The <b>Shiretoko Nature Cruise</b> ticket office is behind Michi-no-eki Shiretoko Rausu. Check in ≥30 min before</li><li>Weather and fog cancel trips. Some operators need a minimum number of passengers</li><li>No guarantee. Orcas are wild. Minke whales, Dall's porpoises and seabirds are near-certain</li></ul></div></div><div class='note ai'><p><b>To bring:</b> everything warm (it's 5–10 °C on the water), waterproof shell, gloves, binoculars, seasickness pills taken 30 min before, and a spare camera battery: the cold drains it.</p><p><b>To book:</b> by email or online, as soon as the 2027 schedule is published (usually early in the year). Resellers like Veltra/KKday also list Rausu cruises with free cancellation.</p></div><div class='note'><p>Bonus boats on this route: 🐻 brown bear cruise from Utoro (Day 3), 🐧 Ochiishi puffin & sea otter cruise (Day 10). That's three wildlife boats plus two orca shots in 13 days.</p></div>"
+  },
+  "tokyo": {
+    "title": "Tokyo & Radiohead 🎸",
+    "html": "<div class='note shu'><p><b>The show is Fri 11 June</b> at <b>GMO Arena Saitama (Saitama Super Arena)</b>, Saitama-Shintoshin, ≈30–40 min north of central Tokyo by JR. It's not in Tokyo itself. (Radiohead play there 8, 9, 11, 12 and 13 June 2027.)</p></div><p>Tokyo bookends: <b>27 May</b> (land, sleep near Haneda, fly north the next morning, or connect straight through; see Flights) and <b>9–11 June</b> (land from Kushiro, one buffer day, concert). Stay on the north/east side of central Tokyo (Ueno, Akihabara, Nippori) for a short ride to Saitama-Shintoshin. Flight home on 12 June or later.</p>"
+  },
+  "japanese": {
+    "intro": "<p>The goal is easy-going, real conversation: greet, thank, order, ask, joke on a climb, leave nicely. Each day mixes <b>single words</b> with <b>short everyday sentences</b> you'll actually say that day. Each has one small 💡 idea about how the language works.</p>\n<p><b>Two registers:</b> phrases tagged <span class='chip'>😊 casual</span> are for each other and friendly moments. Everything else is the polite form, safe with anyone (staff, hosts, guides). Japanese people switch between them all the time. Getting it slightly wrong is fine: you're guests and people will just be happy you tried.</p>\n<p class='pn'>Romaji with ō/ū means a long vowel: arigatō = a-ri-ga-toh.</p>",
+    "etiquette": "<h3>Courtesies that matter more than words</h3><ul><li><b>Bow lightly</b> with thanks or greetings. A small nod is perfect</li><li><b>Shoes off</b> where there's a step up at the entrance. Use the toilet slippers only in the toilet</li><li><b>Onsen:</b> wash fully at the taps first. Small towel on your head, never in the water. Tattoos may be refused, so ask: <i>tatū wa daijōbu desu ka?</i></li><li><b>No tipping</b>, ever. It can cause confusion</li><li><b>Carry your trash</b>: bins are rare. Konbini have them</li><li>Quiet on trains. No phone calls</li><li>Receive and give things (cards, money) with two hands</li></ul>"
+  },
+  "bookings": [
+    {
+      "group": "Now (Dec 2026)",
+      "items": [
+        {
+          "id": "radiohead",
+          "text": "Confirm <b>Radiohead tickets</b> (Fri 11 Jun, Saitama). If none, watch general sale / resale"
+        },
+        {
+          "id": "bikes",
+          "text": "Decide: <b>bring our bikes or rent</b> (see Practical). This drives everything else"
+        },
+        {
+          "id": "intl",
+          "text": "One ticket: Innsbruck (LH bus) → Munich → Haneda → Memanbetsu, back from Kushiro/Obihiro → Haneda → Munich → Innsbruck. Ask about the bike on the bus"
+        },
+        {
+          "id": "lodge-shiretoko",
+          "text": "Lodging in <b>Utoro (2 nights) & Rausu (2 nights)</b>: limited and books up early"
+        },
+        {
+          "id": "lodge-remote",
+          "text": "Lodging in <b>Kiritappu</b> and <b>Notsuke/Odaito</b>: only a handful of minshuku"
+        }
+      ]
+    },
+    {
+      "group": "Jan – Mar 2027",
+      "items": [
+        {
+          "id": "domestic",
+          "text": "Domestic flights HND → MMB (28 May) and KUH/OBO → HND (9 or 10 Jun). Check the bike-bag rules"
+        },
+        {
+          "id": "orca",
+          "text": "<b>Two Rausu orca cruises</b> (1 Jun pm, 2 Jun am)"
+        },
+        {
+          "id": "bear",
+          "text": "Utoro small-boat bear cruise (30 May)"
+        },
+        {
+          "id": "goko",
+          "text": "Shiretoko Five Lakes guided ground walk (31 May)"
+        },
+        {
+          "id": "ochiishi",
+          "text": "Ochiishi Nature Cruise (6 Jun am)"
+        },
+        {
+          "id": "lodge-rest",
+          "text": "All other nights: Kussharo, Kiyosato, Nemuro ×2, Akkeshi, Kushiro, Tokyo ×3"
+        }
+      ]
+    },
+    {
+      "group": "Spring 2027",
+      "items": [
+        {
+          "id": "gpx",
+          "text": "Draw each day in RideWithGPS. Update the km in this guide (new version!)"
+        },
+        {
+          "id": "rinko",
+          "text": "Rinko bike bags (for trains), even if we never use them"
+        },
+        {
+          "id": "gear",
+          "text": "Bike bags/boxes, lights (front + rear, needed in tunnels and fog), bear bells, rain gear"
+        },
+        {
+          "id": "insurance",
+          "text": "Travel insurance that covers cycling"
+        },
+        {
+          "id": "esim",
+          "text": "eSIM / pocket Wi-Fi"
+        }
+      ]
+    },
+    {
+      "group": "On the spot",
+      "items": [
+        {
+          "id": "spray",
+          "text": "Bear spray in Utoro (you can't fly with it)"
+        },
+        {
+          "id": "tides",
+          "text": "Tide table for Seseki Onsen (Rausu)"
+        },
+        {
+          "id": "cash",
+          "text": "Cash: ¥30–50k each. Rural places are often cash-only"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "🚲 Bikes: bring or rent?",
+      "open": true,
+      "html": "<ul><li><b>Bring:</b> JAL/ANA take bikes as checked baggage in a bag or box, counted in your allowance (≈20 kg on domestic economy, then excess fees). The hard part is the bag or box: store it at MMB, post it to Kushiro by <i>takkyūbin</i>, or use a foldable bag you carry</li><li><b>Rent:</b> one-way rental from MMB to KUH is rare. Ask Hokkaido cycle-tour shops whether they'll deliver and collect. Usually not cheap, but it saves all the boxing</li><li>Ride on the <b>left</b>. Lights after dark and in tunnels are mandatory. Helmets are an 'effort duty' for all cyclists (since 2023)</li><li>Since April 2026, Japan issues on-the-spot <b>fines to cyclists</b> ('blue tickets') for phone use, ignoring signals, riding on pavements and similar</li></ul>"
+    },
+    {
+      "title": "🎒 Rinko: bikes on trains & buses",
+      "html": "<ul>\n<li><b>What it is:</b> <i>rinko</i> (輪行) means taking your bike on public transport, packed in a <b>rinko bag</b> (輪行袋). Take the wheels off, strap them to the frame, and slide everything into a thin nylon sack. JR's rule: the bike must be <b>fully inside the bag</b>, nothing sticking out. Then it rides free as hand luggage</li>\n<li><b>Weight & size:</b> ultralight bags are ≈250–400 g and pack to roughly water-bottle size. They live in a bottle cage, under the saddle or in a pannier for the whole trip. Sturdier ones are ≈700–900 g</li>\n<li><b>Which type:</b> <b>front-wheel-only / vertical</b> (縦型, <i>tate-gata</i>) bags stand on the rear wheel and take the least floor space, which Japanese riders prefer on trains. <b>Both-wheels-off</b> (横型, <i>yoko-gata</i>) bags are flatter. Brands: Ostrich, Tioga, mont-bell. You'll find them in any Japanese bike shop for ≈¥4,000–8,000, so we could buy them in Tokyo</li>\n<li><b>Also bring:</b> a rear-dropout protector (エンド金具) so the derailleur doesn't get crushed, 2–3 straps, and a shoulder strap. It takes ≈15 min the first time and ≈5 min with practice. Practise once at home</li>\n<li><b>On board:</b> stand it behind the last row of seats or in the door area, out of the way. Avoid rush hours</li>\n<li><b>Not a flight bag:</b> a rinko bag doesn't protect the bike in airline baggage handling. Flights still need a padded bike bag or box</li></ul>"
+    },
+    {
+      "title": "🐻 Bears, foxes & water",
+      "html": "<ul><li>Shiretoko and eastern Hokkaido have many brown bears. Ride in a pair, ring a bear bell in forests, avoid dawn/dusk forest stretches, never leave food out</li><li>If you see one: don't stop near it, don't run. Back off calmly. Bear spray ready</li><li><b>Never feed or touch foxes.</b> They can carry <i>Echinococcus</i> (a tapeworm). For the same reason, <b>don't drink untreated stream water</b></li></ul>"
+    },
+    {
+      "title": "🌫 Weather in early June",
+      "html": "<ul><li>Inland (Kussharo, Kiyosato): ≈15–22 °C days, cold nights ≈5–10 °C</li><li>Pacific coast (Nemuro → Kushiro): often sea fog, ≈10–15 °C. Grey but rarely stormy</li><li>Shiretoko Pass: can be near freezing, and snowfields may still be there</li><li>Sunrise ≈3:35–3:45, sunset ≈19:00. Start early, finish early</li><li>Wind: generally milder than the west coast, but the Notsuke spit and Nemuro coast are exposed. Ride them in the morning</li></ul>"
+    },
+    {
+      "title": "🏪 Daily life on the road",
+      "html": "<ul><li><b>Seicomart</b> (Hokkaido's convenience-store chain): hot food, ATMs, toilets, water. Your best friend</li><li><b>Michi-no-eki</b> (roadside stations): toilets, local food, sometimes showers. Good lunch stops</li><li>Book rural inns with dinner: villages have few restaurants, and many close by 20:00</li><li>Luggage: post the non-riding bags ahead by <i>takkyūbin</i> (any konbini or hotel desk)</li><li>Japan Post and Seven-Eleven ATMs take foreign cards</li></ul>"
+    }
+  ],
+  "questions": [
+    "<b>Distance:</b> option A (≈715), B (≈800) or C (≈880)? Or D, starting from Monbetsu? See 'Route length & airports'",
+    "<b>Fly back</b> 9 Jun (fog buffer) or 10 Jun morning (one more riding day)?",
+    "<b>Fly-through</b> to Memanbetsu on 27 May, or one night in Tokyo first?",
+    "<b>Tickets:</b> do we already have Radiohead tickets for 11 June?",
+    "<b>Bikes:</b> bring our own (which bikes, which bags?) or rent? This affects the LH bus, the fees and the rinko bags",
+    "<b>Flight home:</b> 12 Jun or later? Any more travel in Japan after the concert?",
+    "<b>Comfort level:</b> minshuku/ryokan with dinner every night, or a mix with business hotels in Nemuro and Kushiro?"
+  ],
+  "changes": "<h3>v2.2.1</h3><ul><li>Practical: rinko (bike bags for trains) explained</li></ul><h3>v2.2.0</h3><ul><li>Japanese: ≈40 new easy-going sentences across the trip (e.g. <i>mō chotto!</i>, <i>shashin, torimashō ka?</i>, <i>torihada ga tatta</i>), each marked casual or polite</li></ul><h3>v2.1.0</h3><ul><li><b>Concert date fixed:</b> Fri 11 June (still Saitama Super Arena). Tokyo buffer is now 1 day (10 Jun), plus the backup-flight logic</li><li><b>New: Flights from Innsbruck:</b> Lufthansa Express Bus → Munich → LH714 / NH218 nonstop to Haneda, and everything on one ticket</li><li><b>New: Route length & airports:</b> options from ≈715 to ≈880 km (Kushiro, Obihiro, Monbetsu), how to free riding days, and trains (rinko, Senmō line) as a safety net</li><li>Day-by-day unchanged until we pick an option (that will be v3)</li></ul><h3>v2.0.0: what changed from v1</h3><ul><li><b>Fixed a broken leg.</b> v1's Day 8–9 (Nemuro → Nosappu → Attoko → Kussharo) is really ≈85 km then ≈100+ km, not 65 + 72. That's because Kussharo is inland near the start of the trip</li><li><b>New shape:</b> volcanic lakes first (Kussharo, Mashū, Iōzan, straight from MMB), then Shiretoko and the orca strait, then the Pacific coast (Notsuke, Furen, Nemuro, Kiritappu, Akkeshi) to Kushiro. It's one line with no backtracking</li><li><b>Orcas:</b> one cruise → <b>two</b> (+ fallback). Added a <b>bear boat</b> (Utoro) and a <b>puffin & sea-otter boat</b> (Ochiishi)</li><li><b>Added:</b> Notsuke Peninsula, Lake Furen, Cape Kiritappu, Akkeshi oysters, Kushiro's crane center</li><li><b>Dropped:</b> Abashiri/Koshimizu and Lake Akan (see open questions)</li><li><b>Dates set:</b> Tokyo 27 May → ride 28 May–9 Jun → Tokyo 10–11 Jun → Radiohead 12 Jun (Saitama, not Tokyo!)</li><li><b>Honest wildlife notes:</b> Steller's sea eagles are winter visitors and will mostly be gone. White-tailed eagles stay. Hanasaki crab season starts around July</li><li><b>New:</b> daily Japanese, flashcards, booking checklist, calendar feed, offline mode</li></ul>",
+  "sources": [
+    {
+      "t": "Radiohead announce 2027 Japan return (Tokyo Weekender)",
+      "u": "https://www.tokyoweekender.com/entertainment/music/radiohead-announces-2027-japan-return/",
+      "n": "dates, venue, presale window"
+    },
+    {
+      "t": "Radiohead at Saitama Super Arena, 13 Jun 2027 (Songkick)",
+      "u": "https://songkick.com/concerts/43401977-radiohead-at-saitama-super-arena-saitamasupaarina"
+    },
+    {
+      "t": "Shiretoko Nature Cruise (Visit Hokkaido)",
+      "u": "https://www.visit-hokkaido.jp/en/spot/detail_10506.html"
+    },
+    {
+      "t": "Rausu cruise booking notes (Kamuiwakka)",
+      "u": "https://kamuiwakka.jp/english-booking.php",
+      "n": "season, minimum numbers"
+    },
+    {
+      "t": "Shiretoko area cruises (LIVE JAPAN)",
+      "u": "https://livejapan.com/id/in-shiretoko/article-a1000015/"
+    },
+    {
+      "t": "Shiretoko Five Lakes guided walk (Japan National Parks)",
+      "u": "https://www.japan.travel/national-parks/parks/shiretoko/see-and-do/walking-tour-shiretoko-five-lakes"
+    },
+    {
+      "t": "Guatemala trip guide: the inspiration for this site's format",
+      "u": "https://toldry.github.io/guatemala-trip-2026/"
+    },
+    {
+      "t": "Lufthansa Express Bus (Innsbruck – Munich Airport)",
+      "u": "https://www.lufthansa.com/at/en/lufthansa-express-bus",
+      "n": "booking only with a flight; stops"
+    },
+    {
+      "t": "Lufthansa verbindet Innsbruck mit München (aeroTELEGRAPH)",
+      "u": "https://www.aerotelegraph.com/austria/lufthansa-verbindet-innsbruck-mit-bus-mit-muenchen/9gb5y2g",
+      "n": "≈4×/day"
+    },
+    {
+      "t": "Lufthansa schedule for Japan routes",
+      "u": "https://www.lufthansa.com/jp/en/local-page/schedule-for-japan-routes",
+      "n": "LH714/715 daily"
+    },
+    {
+      "t": "ANA international route information (Munich–Haneda)",
+      "u": "https://www.ana.co.jp/de/at/plan-book/routes-timetables/international-route-information/"
+    },
+    {
+      "t": "Lufthansa Group: up to 50 Japan flights/week in summer 2027",
+      "u": "https://newsroom.lufthansagroup.com/en/focus-on-japan-lufthansa-group-significantly-expands-its-services-and-will-offer-up-to-x50-flights-per-week-in-summer-2027/"
+    },
+    {
+      "t": "JR Hokkaido: luggage & bicycles",
+      "u": "https://www.jrhokkaido.co.jp/global/english/ticket/usage/usage04.html"
+    },
+    {
+      "t": "Ozora limited express (Ekitan)",
+      "u": "https://ekitan.com/en/article/ozora"
+    },
+    {
+      "t": "Tokachi-Obihiro Airport",
+      "u": "https://www.hokkaido-airports.com/en/obihiro/info/index.html"
+    }
+  ],
+  "sections": [
+    {
+      "id": "flights",
+      "title": "Flights from Innsbruck ✈",
+      "lead": "Innsbruck → (Lufthansa bus) → Munich → nonstop Haneda → Hokkaido, ideally all on one ticket.",
+      "html": "<div class='grid2'><div class='card'><h3>The chain</h3><ol>\n<li><b>Innsbruck → Munich Airport: Lufthansa Express Bus.</b> It leaves from in front of the Innsbruck terminal and runs ≈4×/day (per a 2025 report). <b>Only bookable as part of a Lufthansa/partner flight ticket.</b> Your boarding pass is your bus ticket, and you can't buy on board. Munich stop: bus station, stop 13 or 17 (sources disagree)</li>\n<li><b>Munich → Tokyo Haneda nonstop:</b> Lufthansa <b>LH714</b> and ANA <b>NH218</b>, daily and codeshared. Both are confirmed for winter 2026/27, and daily service is planned for summer 2027. It's an overnight flight, so leave Munich <b>26 May</b> to land on 27 May</li>\n<li><b>Haneda → Memanbetsu</b> (ANA/AIRDO or JAL), and back from <b>Kushiro or Obihiro</b>. Add the ANA domestic legs to the same Star Alliance ticket</li>\n<li><b>Home:</b> Haneda → Munich (LH715 / NH217) on 12 Jun or later, then the bus back to Innsbruck</li></ol></div>\n<div class='card'><h3>Why one ticket</h3><ul><li>Bags (and bikes) are checked through Innsbruck → Memanbetsu, and the airline rebooks us if a leg is late</li><li>Domestic add-on legs are often cheap on an international ticket</li><li><b>Fly-through option:</b> if the Haneda arrival is early enough, connect to Memanbetsu the same day (27 May). We wake up in Hokkaido and get a full riding Day 1</li></ul>\n<h3>Bike checks ⚠</h3><ul><li>Lufthansa charges a sports-equipment fee for bikes and wants them pre-registered. Check the current price per direction</li><li><b>Ask Lufthansa whether a bike box fits the Express Bus hold.</b> If not: ÖBB/DB train Innsbruck → München Hbf (≈1 h 50) + S-Bahn S1/S8 to the airport, or a van taxi</li></ul></div></div>\n<p class='pn'>Backup hubs: Lufthansa Group is expanding to ≈50 Japan flights a week in summer 2027 (incl. new Frankfurt–Narita), and Zurich (Swiss) is ≈3.5 h from Innsbruck by train. Both are worth comparing on price.</p>"
+    },
+    {
+      "id": "options",
+      "title": "Route length & airports: 700 to 900 km",
+      "lead": "The total depends mostly on where we start and finish, and on how many riding days we free up. Since we're open to trains, the airport no longer has to set the distance.",
+      "html": "<div class='tablewrap'><table><thead><tr><th>Option</th><th>Route change</th><th>≈ km</th><th>Riding days</th><th>Airport → Haneda</th></tr></thead><tbody>\n<tr><td><b>A</b> (current)</td><td>MMB → … → Akkeshi → Kushiro → KUH</td><td class='num'>≈715</td><td>13</td><td>KUH: JAL + ANA/AIRDO, several a day</td></tr>\n<tr><td><b>B</b> + Lake Akan</td><td>… Kushiro → Akan-ko (Ainu village, marimo, Mt Oakan) → down to KUH</td><td class='num'>≈800</td><td>14</td><td>KUH, same as A</td></tr>\n<tr><td><b>C</b> + Akan & Tokachi</td><td>… Kushiro → Akan-ko → Lake Onneto → Ashoro → Ikeda (wine town) → Obihiro → OBO</td><td class='num'>≈880</td><td>15</td><td>OBO (Tokachi-Obihiro): JAL + AIRDO/ANA daily</td></tr>\n<tr><td><b>D</b> Okhotsk start</td><td>Start at Monbetsu (MBE) → Lake Saroma → Abashiri → Bihoro Pass → … → KUH</td><td class='num'>≈850</td><td>15</td><td>MBE: only ≈1 ANA flight a day, so it's risky with bikes</td></tr>\n<tr><td><b>E</b> Ride + train</td><td>Any of the above, then <b>JR limited express</b> (bikes bagged) from wherever we stop to Kushiro, Obihiro or New Chitose (Sapporo)</td><td class='num'>any</td><td>flexible</td><td>New Chitose (CTS): dozens of flights a day</td></tr>\n</tbody></table></div>\n<div class='grid2' style='margin-top:1rem'><div class='card'><h3>Ways to free up riding days</h3><ul><li><b>+1 day:</b> fly back 10 Jun morning instead of 9 Jun. That still leaves a day before the show, but no fog buffer</li><li><b>+½ day:</b> fly straight through to Memanbetsu on 27 May, so Day 1 becomes a full day</li><li><b>+½–1 day:</b> combine short days: Nosappu into the Nemuro days, or Five Lakes into Day 3</li></ul><p><b>B</b> fits with one of these. <b>C</b> needs two of them, or a train hop somewhere.</p></div>\n<div class='card'><h3>Trains & buses: the safety net</h3><ul><li>Bikes ride free on JR trains if they're <b>taken apart and in a bike bag</b> (<i>rinko</i>). Bring a light rinko bag</li><li>The <b>JR Senmō line</b> runs <i>along our route</i>: Abashiri – Shiretoko-Shari – Kawayu Onsen – Mashū – Kushiro. It's the bail-out for wind, rain or tired legs</li><li><b>Ozora</b> limited express: Kushiro – Obihiro – Sapporo, ≈6/day. All limited expresses have been reserved-seat only since March 2026. Book the seat, and the space behind the last row for the bag</li><li><b>Nakashibetsu airport (SHB)</b>, near Shibetsu, is a mid-route emergency exit: ≈1 ANA flight a day to Haneda</li><li>Buses: rural buses may take a bagged bike if there's room. Don't plan around it</li></ul></div></div>\n<div class='note matcha'><p><b>Suggestion:</b> <b>C</b> (≈880 km, ending in Obihiro) gives us Lake Akan back, Lake Onneto (a colour-changing lake under a volcano) and the Tokachi plains. To fit it: fly back 10 Jun morning and either fly through on 27 May or take one train hop. Pick an option and the day-by-day gets rebuilt as v3.</p></div>"
+    }
+  ]
+}
