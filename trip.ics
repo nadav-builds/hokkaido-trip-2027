@@ -1,0 +1,131 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hokkaido-trip-2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Hokkaido by Bike 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:d1@hokkaido-trip-2027
+DTSTAMP:20261127T210639Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Day 1: Memanbetsu Airport → Abashiri → Koshimizu (≈58 km)
+DESCRIPTION:Sleep: Koshimizu\nhttps://nadavv.github.io/hokkaido-trip-2027/#
+ d1
+URL:https://nadavv.github.io/hokkaido-trip-2027/#d1
+END:VEVENT
+BEGIN:VEVENT
+UID:d2@hokkaido-trip-2027
+DTSTAMP:20261127T210639Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Day 2: Koshimizu → Oshinkoshin Falls → Utoro Onsen (≈62 km)
+DESCRIPTION:Sleep: Utoro Onsen\nhttps://nadavv.github.io/hokkaido-trip-2027
+ /#d2
+URL:https://nadavv.github.io/hokkaido-trip-2027/#d2
+END:VEVENT
+BEGIN:VEVENT
+UID:d3@hokkaido-trip-2027
+DTSTAMP:20261127T210639Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Day 3: Utoro → Shiretoko Five Lakes → Utoro coast (≈55 km)
+DESCRIPTION:Sleep: Utoro\nhttps://nadavv.github.io/hokkaido-trip-2027/#d3
+URL:https://nadavv.github.io/hokkaido-trip-2027/#d3
+END:VEVENT
+BEGIN:VEVENT
+UID:d4@hokkaido-trip-2027
+DTSTAMP:20261127T210639Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Day 4: Utoro → Shiretoko Pass (740 m) → Rausu (≈35 km)
+DESCRIPTION:Sleep: Rausu\nhttps://nadavv.github.io/hokkaido-trip-2027/#d4
+URL:https://nadavv.github.io/hokkaido-trip-2027/#d4
+END:VEVENT
+BEGIN:VEVENT
+UID:d5@hokkaido-trip-2027
+DTSTAMP:20261127T210639Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Day 5: Rausu: no riding\, morning orca & whale cruise
+DESCRIPTION:Sleep: Rausu\nhttps://nadavv.github.io/hokkaido-trip-2027/#d5
+URL:https://nadavv.github.io/hokkaido-trip-2027/#d5
+END:VEVENT
+BEGIN:VEVENT
+UID:d6@hokkaido-trip-2027
+DTSTAMP:20261127T210639Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Day 6: Rausu → Shibetsu coastal plain (≈65 km)
+DESCRIPTION:Sleep: Shibetsu\nhttps://nadavv.github.io/hokkaido-trip-2027/#d
+ 6
+URL:https://nadavv.github.io/hokkaido-trip-2027/#d6
+END:VEVENT
+BEGIN:VEVENT
+UID:d7@hokkaido-trip-2027
+DTSTAMP:20261127T210639Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Day 7: Shibetsu → Nemuro town (≈68 km)
+DESCRIPTION:Sleep: Nemuro\nhttps://nadavv.github.io/hokkaido-trip-2027/#d7
+URL:https://nadavv.github.io/hokkaido-trip-2027/#d7
+END:VEVENT
+BEGIN:VEVENT
+UID:d8@hokkaido-trip-2027
+DTSTAMP:20261127T210639Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Day 8: Nemuro → Cape Nosappu → Attoko (≈65 km)
+DESCRIPTION:Sleep: Attoko\nhttps://nadavv.github.io/hokkaido-trip-2027/#d8
+URL:https://nadavv.github.io/hokkaido-trip-2027/#d8
+END:VEVENT
+BEGIN:VEVENT
+UID:d9@hokkaido-trip-2027
+DTSTAMP:20261127T210639Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Day 9: Attoko → Lake Kussharo / Kawayu Onsen (≈72 km)
+DESCRIPTION:Sleep: Kawayu Onsen\nhttps://nadavv.github.io/hokkaido-trip-202
+ 7/#d9
+URL:https://nadavv.github.io/hokkaido-trip-2027/#d9
+END:VEVENT
+BEGIN:VEVENT
+UID:d10@hokkaido-trip-2027
+DTSTAMP:20261127T210639Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Day 10: Lake Kussharo → Lake Akan (≈58 km)
+DESCRIPTION:Sleep: Akan-ko Onsen\nhttps://nadavv.github.io/hokkaido-trip-20
+ 27/#d10
+URL:https://nadavv.github.io/hokkaido-trip-2027/#d10
+END:VEVENT
+BEGIN:VEVENT
+UID:d11@hokkaido-trip-2027
+DTSTAMP:20261127T210639Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Day 11: Lake Akan → Kushiro Shitsugen wetlands (≈64 km)
+DESCRIPTION:Sleep: Kushiro wetlands\nhttps://nadavv.github.io/hokkaido-trip
+ -2027/#d11
+URL:https://nadavv.github.io/hokkaido-trip-2027/#d11
+END:VEVENT
+BEGIN:VEVENT
+UID:d12@hokkaido-trip-2027
+DTSTAMP:20261127T210639Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Day 12: Kushiro wetlands\, coastal exploration (≈40 km)
+DESCRIPTION:Sleep: Kushiro\nhttps://nadavv.github.io/hokkaido-trip-2027/#d1
+ 2
+URL:https://nadavv.github.io/hokkaido-trip-2027/#d12
+END:VEVENT
+BEGIN:VEVENT
+UID:d13@hokkaido-trip-2027
+DTSTAMP:20261127T210639Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Day 13: Kushiro city → Kushiro Airport\, fly to Tokyo (≈22 km)
+DESCRIPTION:Sleep: Tokyo\nhttps://nadavv.github.io/hokkaido-trip-2027/#d13
+URL:https://nadavv.github.io/hokkaido-trip-2027/#d13
+END:VEVENT
+END:VCALENDAR

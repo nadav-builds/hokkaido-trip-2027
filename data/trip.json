@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "title": "Hokkaido by Bike 2027",
+    "subtitle": "13 days cycling Eastern Hokkaido, Memanbetsu → Kushiro. This is the plan as it came out of the first planning chat, unchanged.",
+    "version": "1.0.0",
+    "updated": "2026-11-27",
+    "versionNote": "The starting point: the route as decided in the first chat, imported unchanged.",
+    "repo": "nadavv/hokkaido-trip-2027",
+    "glanceLead": "Fly Tokyo → Memanbetsu (MMB), ride 13 days, fly Kushiro (KUH) → Tokyo. Dates assumed: 28 May – 9 Jun 2027."
+  },
+  "glanceNote": "<p>Kept exactly as written in the first chat. Distances are the chat's own estimates.</p>",
+  "days": [
+    {"id":"d1","date":"2027-05-28","label":"Day 1","type":"ride","title":"Memanbetsu Airport → Abashiri → Koshimizu","km":58,"sleep":"Koshimizu","route":[[43.880,144.164],[44.020,144.273],[43.856,144.460]]},
+    {"id":"d2","date":"2027-05-29","label":"Day 2","type":"ride","title":"Koshimizu → Oshinkoshin Falls → Utoro Onsen","km":62,"sleep":"Utoro Onsen","route":[[43.856,144.460],[43.910,144.666],[44.003,144.858],[44.071,144.993]]},
+    {"id":"d3","date":"2027-05-30","label":"Day 3","type":"ride","title":"Utoro → Shiretoko Five Lakes → Utoro coast","km":55,"sleep":"Utoro","route":[[44.071,144.993],[44.124,145.080],[44.071,144.993]]},
+    {"id":"d4","date":"2027-05-31","label":"Day 4","type":"ride","title":"Utoro → Shiretoko Pass (740 m) → Rausu","km":35,"sleep":"Rausu","route":[[44.071,144.993],[44.044,145.088],[44.018,145.190]]},
+    {"id":"d5","date":"2027-06-01","label":"Day 5","type":"rest","title":"Rausu: no riding, morning orca & whale cruise","sleep":"Rausu","route":[[44.018,145.190]]},
+    {"id":"d6","date":"2027-06-02","label":"Day 6","type":"ride","title":"Rausu → Shibetsu coastal plain","km":65,"sleep":"Shibetsu","route":[[44.018,145.190],[43.661,145.131]]},
+    {"id":"d7","date":"2027-06-03","label":"Day 7","type":"ride","title":"Shibetsu → Nemuro town","km":68,"sleep":"Nemuro","route":[[43.661,145.131],[43.330,145.583]]},
+    {"id":"d8","date":"2027-06-04","label":"Day 8","type":"ride","title":"Nemuro → Cape Nosappu → Attoko","km":65,"sleep":"Attoko","route":[[43.330,145.583],[43.385,145.817],[43.330,145.583],[43.240,145.255]]},
+    {"id":"d9","date":"2027-06-05","label":"Day 9","type":"ride","title":"Attoko → Lake Kussharo / Kawayu Onsen","km":72,"sleep":"Kawayu Onsen","route":[[43.240,145.255],[43.570,144.970],[43.485,144.460],[43.636,144.440]]},
+    {"id":"d10","date":"2027-06-06","label":"Day 10","type":"ride","title":"Lake Kussharo → Lake Akan","km":58,"sleep":"Akan-ko Onsen","route":[[43.636,144.440],[43.485,144.460],[43.433,144.096]]},
+    {"id":"d11","date":"2027-06-07","label":"Day 11","type":"ride","title":"Lake Akan → Kushiro Shitsugen wetlands","km":64,"sleep":"Kushiro wetlands","route":[[43.433,144.096],[43.110,144.330]]},
+    {"id":"d12","date":"2027-06-08","label":"Day 12","type":"ride","title":"Kushiro wetlands, coastal exploration","km":40,"sleep":"Kushiro","route":[[43.110,144.330],[42.985,144.381]]},
+    {"id":"d13","date":"2027-06-09","label":"Day 13","type":"ride","title":"Kushiro city → Kushiro Airport, fly to Tokyo","km":22,"sleep":"Tokyo","route":[[42.985,144.381],[43.041,144.193]]}
+  ],
+  "questions": [
+    "Arrive in Tokyo on 27 May?",
+    "Radiohead on 12 June: be back 1–2 days before.",
+    "Orca boat: needs planning.",
+    "Japanese lessons alongside the trip."
+  ],
+  "changes": "<p>First version: the plan from the earlier chat, imported unchanged.</p>",
+  "sources": [
+    {"t":"Guatemala trip guide (inspiration for this site)","u":"https://toldry.github.io/guatemala-trip-2026/"}
+  ]
+}
