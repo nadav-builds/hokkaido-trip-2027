@@ -34,7 +34,7 @@
       ${canSpeak ? `<button class="say" data-say="${esc(p.kana || p.jp)}" aria-label="Say ${esc(p.romaji)}">🔊</button>` : ""}
       <div>
         <div class="jp" lang="ja">${esc(p.jp)}${p.kana && p.kana !== p.jp ? ` <span class="pn" lang="ja">${esc(p.kana)}</span>` : ""}</div>
-        <div class="ro">${esc(p.romaji)}</div>
+        <div class="ro">${esc(p.romaji)}${p.tone === "casual" ? ` <span class="chip" title="casual: for friends and each other">😊 casual</span>` : ""}</div>
         <div class="en">${esc(p.en)}</div>
         ${p.note ? `<div class="pn">${esc(p.note)}</div>` : ""}
       </div>

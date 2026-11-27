@@ -2,9 +2,9 @@
   "meta": {
     "title": "Hokkaido by Bike 2027",
     "subtitle": "Tokyo → 13 days cycling Eastern Hokkaido (lakes, Shiretoko, the orca strait, the foggy far east, oysters and cranes) → back to Tokyo for Radiohead. A little Japanese every day.",
-    "version": "2.1.0",
+    "version": "2.2.0",
     "updated": "2026-11-27",
-    "versionNote": "Concert is Fri 11 Jun, not the 12th. Added flights from Innsbruck via Munich, and the 700–900 km options: which airports, trains and extra days each one needs.",
+    "versionNote": "Japanese upgrade: every day now has easy-going sentences as well as words, with casual vs polite marked.",
     "repo": "nadav-builds/hokkaido-trip-2027",
     "glanceLead": "Fly Innsbruck → Munich → Tokyo, landing Thu 27 May. Fly to Memanbetsu (MMB) Fri 28 May, ride to Kushiro (KUH), fly back Wed 9 Jun. One Tokyo buffer day, then Radiohead on Fri 11 Jun. The day-by-day below is still the ≈715 km version: see 'Route length & airports' to stretch it to 900.",
     "daysLead": "Each day has a plan, wildlife odds, what to eat, practical notes and a few Japanese phrases. Rest-ish days are green. Nothing here is fixed: question everything.",
@@ -60,6 +60,28 @@
           "romaji": "arigatō gozaimasu",
           "en": "Thank you (polite)",
           "note": "Add a small nod. Shop staff will say it to you constantly."
+        },
+        {
+          "jp": "はじめまして、よろしくお願いします",
+          "romaji": "hajimemashite, yoroshiku onegai shimasu",
+          "en": "Nice to meet you",
+          "kana": "はじめまして、よろしくおねがいします",
+          "note": "For hosts and guides. 'Yoroshiku' is untranslatable: roughly 'please treat me kindly.'"
+        },
+        {
+          "jp": "日本は初めてです",
+          "romaji": "Nihon wa hajimete desu",
+          "en": "It's our first time in Japan",
+          "kana": "にほんははじめてです",
+          "note": "A great conversation opener. People love hearing it."
+        },
+        {
+          "jp": "疲れたー！",
+          "romaji": "tsukareta~!",
+          "en": "I'm wiped out!",
+          "kana": "つかれたー",
+          "note": "After a 14 h flight. The long 'aaa' is part of it.",
+          "tone": "casual"
         }
       ],
       "lesson": "Japanese politeness is mostly built into the verb ending. If you stick to the polite <i>-masu / desu</i> forms on this page, you'll never sound rude."
@@ -143,6 +165,28 @@
           "romaji": "onegai shimasu",
           "en": "Please (when asking for something)",
           "note": "Point at something and say it, and you're understood: 'this, onegai shimasu.'"
+        },
+        {
+          "jp": "いい天気ですね",
+          "romaji": "ii tenki desu ne",
+          "en": "Nice weather, isn't it?",
+          "kana": "いいてんきですね",
+          "note": "Small talk with anyone, anywhere."
+        },
+        {
+          "jp": "行こう！",
+          "romaji": "ikō!",
+          "en": "Let's go!",
+          "kana": "いこう",
+          "note": "Polite version: ikimashō!",
+          "tone": "casual"
+        },
+        {
+          "jp": "自転車でここまで来ました",
+          "romaji": "jitensha de koko made kimashita",
+          "en": "We came all the way here by bike",
+          "kana": "じてんしゃでここまできました",
+          "note": "Expect 'eeeh, sugoi!' in reply."
         }
       ],
       "lesson": "Japanese drops the obvious. 'Jitensha, onegai shimasu' (bicycle, please) is a complete, polite sentence."
@@ -231,6 +275,28 @@
           "romaji": "oishii!",
           "en": "Delicious!",
           "note": "Past tense on the way out: oishikatta desu."
+        },
+        {
+          "jp": "もうちょっと！",
+          "romaji": "mō chotto!",
+          "en": "Just a bit more!",
+          "note": "Shout it at each other on Mashū's climb.",
+          "tone": "casual"
+        },
+        {
+          "jp": "坂がきつい…",
+          "romaji": "saka ga kitsui…",
+          "en": "This hill is brutal…",
+          "kana": "さかがきつい",
+          "tone": "casual"
+        },
+        {
+          "jp": "お腹すいた",
+          "romaji": "onaka suita",
+          "en": "I'm hungry",
+          "kana": "おなかすいた",
+          "note": "Literally 'stomach got empty'.",
+          "tone": "casual"
         }
       ],
       "lesson": "These meal phrases are fixed rituals, not grammar. Say them every meal from today and they'll stick by Day 5."
@@ -308,6 +374,28 @@
           "romaji": "sugoi!",
           "en": "Amazing! / wow!",
           "note": "Universal. You'll say it on the boat."
+        },
+        {
+          "jp": "クマがいた！",
+          "romaji": "kuma ga ita!",
+          "en": "There was a bear!",
+          "note": "ita = 'was there' (for living things).",
+          "tone": "casual"
+        },
+        {
+          "jp": "近くで見られますか",
+          "romaji": "chikaku de miraremasu ka?",
+          "en": "Can we see it up close?",
+          "kana": "ちかくでみられますか",
+          "note": "Ask the boat crew."
+        },
+        {
+          "jp": "気をつけてね",
+          "romaji": "ki o tsukete ne",
+          "en": "Take care / be careful",
+          "kana": "きをつけてね",
+          "note": "Friendly goodbye, and what locals will tell you about bears.",
+          "tone": "casual"
         }
       ],
       "lesson": "<i>ka</i> at the end makes a question, like a spoken question mark. '<i>wa</i>' marks the topic: 'as for X…'"
@@ -378,6 +466,28 @@
           "romaji": "gaido",
           "en": "guide",
           "note": "Katakana words like this are borrowed from English. Say them the Japanese way and they often just work."
+        },
+        {
+          "jp": "ここ、最高だね",
+          "romaji": "koko, saikō da ne",
+          "en": "This place is the best, huh",
+          "kana": "ここ、さいこうだね",
+          "tone": "casual"
+        },
+        {
+          "jp": "写真、撮りましょうか",
+          "romaji": "shashin, torimashō ka?",
+          "en": "Shall I take a photo for you?",
+          "kana": "しゃしん、とりましょうか",
+          "note": "Offer it to couples at viewpoints. You'll make friends."
+        },
+        {
+          "jp": "ゆっくり行こう",
+          "romaji": "yukkuri ikō",
+          "en": "Let's take it slow",
+          "kana": "ゆっくりいこう",
+          "note": "yukkuri = slowly, relaxed. Also 'goyukkuri' = 'take your time' from hosts.",
+          "tone": "casual"
         }
       ],
       "lesson": "<i>…ne</i> at the end means 'isn't it?' and invites agreement. Japanese conversation runs on <i>ne</i>."
@@ -460,6 +570,28 @@
           "romaji": "tōge",
           "en": "mountain pass",
           "note": "知床峠 = Shiretoko Tōge. A kanji invented in Japan: 'mountain' + 'up' + 'down'."
+        },
+        {
+          "jp": "寒くなってきた",
+          "romaji": "samuku natte kita",
+          "en": "It's getting cold",
+          "kana": "さむくなってきた",
+          "note": "On the descent from the pass.",
+          "tone": "casual"
+        },
+        {
+          "jp": "酔い止めありますか",
+          "romaji": "yoidome arimasu ka?",
+          "en": "Do you have seasickness pills?",
+          "kana": "よいどめありますか",
+          "note": "Ask at a pharmacy (薬局 yakkyoku) or the cruise office."
+        },
+        {
+          "jp": "何頭いますか",
+          "romaji": "nantō imasu ka?",
+          "en": "How many (of them) are there?",
+          "kana": "なんとういますか",
+          "note": "-tō is the counter for big animals: orcas, bears, cows."
         }
       ],
       "lesson": "Notice the katakana (angular script) for animals: シャチ, クジラ, クマ. Science and nature writing often uses katakana for species names."
@@ -533,6 +665,28 @@
           "romaji": "samui / atsui",
           "en": "cold / hot",
           "note": "Expect samui on the boat."
+        },
+        {
+          "jp": "今日もシャチ見られるかな",
+          "romaji": "kyō mo shachi mirareru kana",
+          "en": "I wonder if we'll see orcas today too",
+          "kana": "きょうもシャチみられるかな",
+          "note": "kana at the end = 'I wonder…'.",
+          "tone": "casual"
+        },
+        {
+          "jp": "ちょうどいい",
+          "romaji": "chōdo ii",
+          "en": "Just right",
+          "note": "Onsen temperature, portion size, anything.",
+          "tone": "casual"
+        },
+        {
+          "jp": "何時まで入れますか",
+          "romaji": "nanji made hairemasu ka?",
+          "en": "Until what time can we go in?",
+          "kana": "なんじまではいれますか",
+          "note": "For onsen and museums."
         }
       ],
       "lesson": "Adjectives ending in -i (samui, oishii, kimochi ii) work alone as full sentences. Add <i>desu</i> to be polite: samui desu."
@@ -609,6 +763,29 @@
           "romaji": "tori",
           "en": "bird",
           "note": "オジロワシ (ojiro-washi) = white-tailed eagle: 'white-tail eagle'."
+        },
+        {
+          "jp": "あ、鹿だ！",
+          "romaji": "a, shika da!",
+          "en": "Oh, a deer!",
+          "kana": "あ、しかだ",
+          "note": "da = casual 'is'. You'll say this 50 times today.",
+          "tone": "casual"
+        },
+        {
+          "jp": "向かい風がすごい",
+          "romaji": "mukai-kaze ga sugoi",
+          "en": "The headwind is crazy",
+          "kana": "むかいかぜがすごい",
+          "tone": "casual"
+        },
+        {
+          "jp": "道の駅で休もう",
+          "romaji": "michi-no-eki de yasumō",
+          "en": "Let's rest at the roadside station",
+          "kana": "みちのえきでやすもう",
+          "note": "-ō ending = 'let's'. Same as ikō.",
+          "tone": "casual"
         }
       ],
       "lesson": "Hokkaido animal names often start with Ezo- (エゾ): Ezo-shika, Ezo-risu (squirrel), Ezo-momonga (flying squirrel)."
@@ -684,6 +861,26 @@
           "romaji": "futari desu",
           "en": "Two people",
           "note": "Staff will ask 何名様ですか (nanmei-sama desu ka?) 'how many?' Hold up two fingers too."
+        },
+        {
+          "jp": "二人分お願いします",
+          "romaji": "futari-bun onegai shimasu",
+          "en": "Portions for two, please",
+          "kana": "ふたりぶんおねがいします"
+        },
+        {
+          "jp": "これは何ですか",
+          "romaji": "kore wa nan desu ka?",
+          "en": "What is this?",
+          "kana": "これはなんですか",
+          "note": "Point at the mysterious seafood. Then eat it anyway."
+        },
+        {
+          "jp": "全部美味しかったです",
+          "romaji": "zenbu oishikatta desu",
+          "en": "Everything was delicious",
+          "kana": "ぜんぶおいしかったです",
+          "note": "Say it at checkout. Chefs will be very happy."
         }
       ],
       "lesson": "<i>o kudasai</i> = 'please give me'. Put any noun in front: mizu o kudasai (water, please), biiru o kudasai (beer, please)."
@@ -751,6 +948,29 @@
           "romaji": "daijōbu desu",
           "en": "I'm OK / it's fine / no thanks",
           "note": "Also the polite way to decline: 'bag?' 'daijōbu desu.'"
+        },
+        {
+          "jp": "早起きしてよかった",
+          "romaji": "hayaoki shite yokatta",
+          "en": "So glad we got up early",
+          "kana": "はやおきしてよかった",
+          "note": "…te yokatta = 'glad we did …'.",
+          "tone": "casual"
+        },
+        {
+          "jp": "霧で何も見えない",
+          "romaji": "kiri de nani mo mienai",
+          "en": "Can't see a thing in this fog",
+          "kana": "きりでなにもみえない",
+          "tone": "casual"
+        },
+        {
+          "jp": "大丈夫？",
+          "romaji": "daijōbu?",
+          "en": "You OK?",
+          "kana": "だいじょうぶ",
+          "note": "Rising tone = question.",
+          "tone": "casual"
         }
       ],
       "lesson": "<i>daijōbu</i> means 'fine', but tone matters. 'Daijōbu?' with a rising tone = 'are you OK?'"
@@ -829,6 +1049,28 @@
           "romaji": "nanji desu ka?",
           "en": "What time (is it)?",
           "note": "出発は何時ですか (shuppatsu wa nanji desu ka) = what time do we depart?"
+        },
+        {
+          "jp": "船酔いしそう",
+          "romaji": "funayoi shisō",
+          "en": "I think I'm getting seasick",
+          "kana": "ふなよいしそう",
+          "tone": "casual"
+        },
+        {
+          "jp": "見えた！",
+          "romaji": "mieta!",
+          "en": "I see it!",
+          "kana": "みえた",
+          "note": "When the first puffin shows up.",
+          "tone": "casual"
+        },
+        {
+          "jp": "予約した〇〇です",
+          "romaji": "yoyaku shita ___ desu",
+          "en": "I'm ___, we have a booking",
+          "kana": "よやくした〇〇です",
+          "note": "Fill in your name. Works at every check-in."
         }
       ],
       "lesson": "Ainu is the language of Hokkaido's indigenous people. Kussharo, Shiretoko, Notsuke and Akkeshi are all Ainu names written with borrowed kanji, which is why they're hard to read."
@@ -897,6 +1139,26 @@
           "romaji": "kanpai!",
           "en": "Cheers!",
           "note": "Wait until everyone has a glass. Don't start drinking before the kanpai."
+        },
+        {
+          "jp": "もう一つください",
+          "romaji": "mō hitotsu kudasai",
+          "en": "One more, please",
+          "kana": "もうひとつください",
+          "note": "For oyster number 13."
+        },
+        {
+          "jp": "お腹いっぱい",
+          "romaji": "onaka ippai",
+          "en": "I'm stuffed",
+          "kana": "おなかいっぱい",
+          "tone": "casual"
+        },
+        {
+          "jp": "生で食べられますか",
+          "romaji": "nama de taberaremasu ka?",
+          "en": "Can I eat it raw?",
+          "kana": "なまでたべられますか"
         }
       ],
       "lesson": "Sounds can change when words join: kaki → nama-<b>g</b>aki. You don't need the rule, just recognise it when you hear it."
@@ -968,6 +1230,28 @@
           "romaji": "o-kaikei onegai shimasu",
           "en": "The bill, please",
           "note": "Or make an X with your index fingers. Pay at the counter on the way out. No tipping."
+        },
+        {
+          "jp": "この道で合っていますか",
+          "romaji": "kono michi de atte imasu ka?",
+          "en": "Is this the right road?",
+          "kana": "このみちであっていますか",
+          "note": "Show the map on your phone at the same time."
+        },
+        {
+          "jp": "あと何キロ？",
+          "romaji": "ato nan-kiro?",
+          "en": "How many more km?",
+          "kana": "あとなんキロ",
+          "note": "The eternal cycling question.",
+          "tone": "casual"
+        },
+        {
+          "jp": "乾杯しよう！",
+          "romaji": "kanpai shiyō!",
+          "en": "Let's toast!",
+          "kana": "かんぱいしよう",
+          "tone": "casual"
         }
       ],
       "lesson": "The polite <i>o-</i> in front of nouns (o-kaikei, o-cha, o-furo) adds respect. You'll hear it, and adding it yourself sounds nice."
@@ -1045,6 +1329,27 @@
           "romaji": "arigatō gozaimashita",
           "en": "Thank you (for what you did)",
           "note": "Past tense: thanks for something finished. You've now levelled up from gozaimasu."
+        },
+        {
+          "jp": "本当に楽しかったです",
+          "romaji": "hontō ni tanoshikatta desu",
+          "en": "It was really fun",
+          "kana": "ほんとうにたのしかったです"
+        },
+        {
+          "jp": "また北海道に来たい",
+          "romaji": "mata Hokkaidō ni kitai",
+          "en": "I want to come back to Hokkaido",
+          "kana": "またほっかいどうにきたい",
+          "note": "-tai = 'want to'.",
+          "tone": "casual"
+        },
+        {
+          "jp": "自転車を預けたいです",
+          "romaji": "jitensha o azuketai desu",
+          "en": "I'd like to check in a bicycle",
+          "kana": "じてんしゃをあずけたいです",
+          "note": "At the airport counter."
         }
       ],
       "lesson": "-mashita is the past of -masu. kimasu (come) → kimashita (came); narimasu → narimashita. You know polite past tense now!"
@@ -1082,6 +1387,20 @@
           "romaji": "kore wa ikura desu ka?",
           "en": "How much is this?",
           "note": "Or show your phone calculator."
+        },
+        {
+          "jp": "ちょっと休憩しよう",
+          "romaji": "chotto kyūkei shiyō",
+          "en": "Let's take a little break",
+          "kana": "ちょっときゅうけいしよう",
+          "tone": "casual"
+        },
+        {
+          "jp": "おすすめのお店ありますか",
+          "romaji": "osusume no o-mise arimasu ka?",
+          "en": "Any place you'd recommend?",
+          "kana": "おすすめのおみせありますか",
+          "note": "Ask hotel staff for dinner tips."
         }
       ]
     },
@@ -1119,6 +1438,28 @@
           "romaji": "saikō!",
           "en": "The best! / awesome!",
           "note": "After 'Paranoid Android'."
+        },
+        {
+          "jp": "楽しみ！",
+          "romaji": "tanoshimi!",
+          "en": "Can't wait!",
+          "kana": "たのしみ",
+          "note": "Before the show.",
+          "tone": "casual"
+        },
+        {
+          "jp": "入口はどこですか",
+          "romaji": "iriguchi wa doko desu ka?",
+          "en": "Where's the entrance?",
+          "kana": "いりぐちはどこですか"
+        },
+        {
+          "jp": "鳥肌が立った",
+          "romaji": "torihada ga tatta",
+          "en": "I got goosebumps",
+          "kana": "とりはだがたった",
+          "note": "Literally 'chicken skin stood up'. After 'Everything In Its Right Place'.",
+          "tone": "casual"
         }
       ]
     }
@@ -1133,7 +1474,7 @@
     "html": "<div class='note shu'><p><b>The show is Fri 11 June</b> at <b>GMO Arena Saitama (Saitama Super Arena)</b>, Saitama-Shintoshin, ≈30–40 min north of central Tokyo by JR. It's not in Tokyo itself. (Radiohead play there 8, 9, 11, 12 and 13 June 2027.)</p></div><p>Tokyo bookends: <b>27 May</b> (land, sleep near Haneda, fly north the next morning, or connect straight through; see Flights) and <b>9–11 June</b> (land from Kushiro, one buffer day, concert). Stay on the north/east side of central Tokyo (Ueno, Akihabara, Nippori) for a short ride to Saitama-Shintoshin. Flight home on 12 June or later.</p>"
   },
   "japanese": {
-    "intro": "<p>The goal is courtesy, not fluency: greet, thank, order, ask, and leave nicely. Each day adds a few phrases you'll use <i>that day</i>, and each has one small 💡 idea about how the language works. By Day 13 you'll know polite past tense without trying.</p><p class='pn'>Romaji with ō/ū means a long vowel: arigatō = a-ri-ga-toh.</p>",
+    "intro": "<p>The goal is easy-going, real conversation: greet, thank, order, ask, joke on a climb, leave nicely. Each day mixes <b>single words</b> with <b>short everyday sentences</b> you'll actually say that day. Each has one small 💡 idea about how the language works.</p>\n<p><b>Two registers:</b> phrases tagged <span class='chip'>😊 casual</span> are for each other and friendly moments. Everything else is the polite form, safe with anyone (staff, hosts, guides). Japanese people switch between them all the time. Getting it slightly wrong is fine: you're guests and people will just be happy you tried.</p>\n<p class='pn'>Romaji with ō/ū means a long vowel: arigatō = a-ri-ga-toh.</p>",
     "etiquette": "<h3>Courtesies that matter more than words</h3><ul><li><b>Bow lightly</b> with thanks or greetings. A small nod is perfect</li><li><b>Shoes off</b> where there's a step up at the entrance. Use the toilet slippers only in the toilet</li><li><b>Onsen:</b> wash fully at the taps first. Small towel on your head, never in the water. Tattoos may be refused, so ask: <i>tatū wa daijōbu desu ka?</i></li><li><b>No tipping</b>, ever. It can cause confusion</li><li><b>Carry your trash</b>: bins are rare. Konbini have them</li><li>Quiet on trains. No phone calls</li><li>Receive and give things (cards, money) with two hands</li></ul>"
   },
   "bookings": [
@@ -1262,7 +1603,7 @@
     "<b>Flight home:</b> 12 Jun or later? Any more travel in Japan after the concert?",
     "<b>Comfort level:</b> minshuku/ryokan with dinner every night, or a mix with business hotels in Nemuro and Kushiro?"
   ],
-  "changes": "<h3>v2.1.0</h3><ul><li><b>Concert date fixed:</b> Fri 11 June (still Saitama Super Arena). Tokyo buffer is now 1 day (10 Jun), plus the backup-flight logic</li><li><b>New: Flights from Innsbruck:</b> Lufthansa Express Bus → Munich → LH714 / NH218 nonstop to Haneda, and everything on one ticket</li><li><b>New: Route length & airports:</b> options from ≈715 to ≈880 km (Kushiro, Obihiro, Monbetsu), how to free riding days, and trains (rinko, Senmō line) as a safety net</li><li>Day-by-day unchanged until we pick an option (that will be v3)</li></ul><h3>v2.0.0: what changed from v1</h3><ul><li><b>Fixed a broken leg.</b> v1's Day 8–9 (Nemuro → Nosappu → Attoko → Kussharo) is really ≈85 km then ≈100+ km, not 65 + 72. That's because Kussharo is inland near the start of the trip</li><li><b>New shape:</b> volcanic lakes first (Kussharo, Mashū, Iōzan, straight from MMB), then Shiretoko and the orca strait, then the Pacific coast (Notsuke, Furen, Nemuro, Kiritappu, Akkeshi) to Kushiro. It's one line with no backtracking</li><li><b>Orcas:</b> one cruise → <b>two</b> (+ fallback). Added a <b>bear boat</b> (Utoro) and a <b>puffin & sea-otter boat</b> (Ochiishi)</li><li><b>Added:</b> Notsuke Peninsula, Lake Furen, Cape Kiritappu, Akkeshi oysters, Kushiro's crane center</li><li><b>Dropped:</b> Abashiri/Koshimizu and Lake Akan (see open questions)</li><li><b>Dates set:</b> Tokyo 27 May → ride 28 May–9 Jun → Tokyo 10–11 Jun → Radiohead 12 Jun (Saitama, not Tokyo!)</li><li><b>Honest wildlife notes:</b> Steller's sea eagles are winter visitors and will mostly be gone. White-tailed eagles stay. Hanasaki crab season starts around July</li><li><b>New:</b> daily Japanese, flashcards, booking checklist, calendar feed, offline mode</li></ul>",
+  "changes": "<h3>v2.2.0</h3><ul><li>Japanese: ≈40 new easy-going sentences across the trip (e.g. <i>mō chotto!</i>, <i>shashin, torimashō ka?</i>, <i>torihada ga tatta</i>), each marked casual or polite</li></ul><h3>v2.1.0</h3><ul><li><b>Concert date fixed:</b> Fri 11 June (still Saitama Super Arena). Tokyo buffer is now 1 day (10 Jun), plus the backup-flight logic</li><li><b>New: Flights from Innsbruck:</b> Lufthansa Express Bus → Munich → LH714 / NH218 nonstop to Haneda, and everything on one ticket</li><li><b>New: Route length & airports:</b> options from ≈715 to ≈880 km (Kushiro, Obihiro, Monbetsu), how to free riding days, and trains (rinko, Senmō line) as a safety net</li><li>Day-by-day unchanged until we pick an option (that will be v3)</li></ul><h3>v2.0.0: what changed from v1</h3><ul><li><b>Fixed a broken leg.</b> v1's Day 8–9 (Nemuro → Nosappu → Attoko → Kussharo) is really ≈85 km then ≈100+ km, not 65 + 72. That's because Kussharo is inland near the start of the trip</li><li><b>New shape:</b> volcanic lakes first (Kussharo, Mashū, Iōzan, straight from MMB), then Shiretoko and the orca strait, then the Pacific coast (Notsuke, Furen, Nemuro, Kiritappu, Akkeshi) to Kushiro. It's one line with no backtracking</li><li><b>Orcas:</b> one cruise → <b>two</b> (+ fallback). Added a <b>bear boat</b> (Utoro) and a <b>puffin & sea-otter boat</b> (Ochiishi)</li><li><b>Added:</b> Notsuke Peninsula, Lake Furen, Cape Kiritappu, Akkeshi oysters, Kushiro's crane center</li><li><b>Dropped:</b> Abashiri/Koshimizu and Lake Akan (see open questions)</li><li><b>Dates set:</b> Tokyo 27 May → ride 28 May–9 Jun → Tokyo 10–11 Jun → Radiohead 12 Jun (Saitama, not Tokyo!)</li><li><b>Honest wildlife notes:</b> Steller's sea eagles are winter visitors and will mostly be gone. White-tailed eagles stay. Hanasaki crab season starts around July</li><li><b>New:</b> daily Japanese, flashcards, booking checklist, calendar feed, offline mode</li></ul>",
   "sources": [
     {
       "t": "Radiohead announce 2027 Japan return (Tokyo Weekender)",
