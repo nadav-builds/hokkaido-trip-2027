@@ -6,7 +6,7 @@ X-WR-CALNAME:Hokkaido by Bike 2027
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:t0@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Arrive: Land in Tokyo\, sleep near Haneda
@@ -17,13 +17,13 @@ DESCRIPTION:Land\, buy an IC card (Suica / PASMO) or add one to your phone\
  . It takes 2–3 days\, so it'll be waiting on 8 Jun\nEarly night: the MMB
   flight is in the morning\nSleep: Near Haneda (HND)\n🗣 こんにちは 
  (konnichiwa) = Hello / good afternoon\n🗣 すみません (sumimasen) = 
- Excuse me / sorry / thanks for the trouble\nhttps://nadavv.github.io/hokka
- ido-trip-2027/#t0
-URL:https://nadavv.github.io/hokkaido-trip-2027/#t0
+ Excuse me / sorry / thanks for the trouble\nhttps://nadav-builds.github.io
+ /hokkaido-trip-2027/#t0
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#t0
 END:VEVENT
 BEGIN:VEVENT
 UID:d1@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Day 1: MMB → Bihoro Pass → Lake Kussharo (≈60 km)
@@ -34,22 +34,22 @@ DESCRIPTION:Morning flight HND → MMB (≈1 h 45 min). Assemble the bikes
  r own hot pool in the sand at Sunayu\, or use the free lakeside Wakoto ope
  n-air bath\nSleep: Lake Kussharo shore (Sunayu / Wakoto area)\n🗣 おは
  ようございます (ohayō gozaimasu) = Good morning (polite)\n🗣 自
- 転車 (jitensha) = bicycle\nhttps://nadavv.github.io/hokkaido-trip-2027/#
- d1
-URL:https://nadavv.github.io/hokkaido-trip-2027/#d1
+ 転車 (jitensha) = bicycle\nhttps://nadav-builds.github.io/hokkaido-trip-
+ 2027/#d1
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d1
 END:VEVENT
 BEGIN:VEVENT
 UID:d1-0730@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;TZID=Asia/Tokyo:20270528T073000
 DTEND;TZID=Asia/Tokyo:20270528T091500
 SUMMARY:✈ HND → MMB (time TBC)
 DESCRIPTION:Check bike bags in at least 60 min before departure.\nhttps://n
- adavv.github.io/hokkaido-trip-2027/#d1
+ adav-builds.github.io/hokkaido-trip-2027/#d1
 END:VEVENT
 BEGIN:VEVENT
 UID:d2@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Day 2: Lake Mashū rim → Mt Iō → Nogami Pass → Kiyosato (≈
@@ -64,12 +64,12 @@ DESCRIPTION:Around the lake to Teshikaga\, then the climb to Mashū 1st vie
  2 km down a gravel forest road\nSleep: Kiyosato (or Shari town)\n🗣 い
  ただきます (itadakimasu) = (said before eating)\n🗣 ごちそうさ
  までした (gochisōsama deshita) = Thank you for the meal (after eating
- )\nhttps://nadavv.github.io/hokkaido-trip-2027/#d2
-URL:https://nadavv.github.io/hokkaido-trip-2027/#d2
+ )\nhttps://nadav-builds.github.io/hokkaido-trip-2027/#d2
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d2
 END:VEVENT
 BEGIN:VEVENT
 UID:d3@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Day 3: Shari → Oshinkoshin Falls → Utoro\, bear boat (≈52 km)
@@ -79,22 +79,22 @@ DESCRIPTION:Flat coast road R334 along the Sea of Okhotsk. Cliffs and sea s
  e peninsula's roadless west coast. Bears forage on the beaches in early su
  mmer\nSunset from Yūhidai (sunset terrace)\, then onsen\nSleep: Utoro Ons
  en (2 nights)\n🗣 クマ (kuma) = bear\n🗣 〜はどこですか (~ wa
-  doko desu ka?) = Where is ~?\nhttps://nadavv.github.io/hokkaido-trip-2027
- /#d3
-URL:https://nadavv.github.io/hokkaido-trip-2027/#d3
+  doko desu ka?) = Where is ~?\nhttps://nadav-builds.github.io/hokkaido-tri
+ p-2027/#d3
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d3
 END:VEVENT
 BEGIN:VEVENT
 UID:d3-1400@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;TZID=Asia/Tokyo:20270530T140000
 DTEND;TZID=Asia/Tokyo:20270530T153000
 SUMMARY:🐻 Utoro bear-watching boat (time TBC)
-DESCRIPTION:Small boat. Dress warm and waterproof.\nhttps://nadavv.github.i
- o/hokkaido-trip-2027/#d3
+DESCRIPTION:Small boat. Dress warm and waterproof.\nhttps://nadav-builds.gi
+ thub.io/hokkaido-trip-2027/#d3
 END:VEVENT
 BEGIN:VEVENT
 UID:d4@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Day 4: Shiretoko Five Lakes + Furepe Falls (≈32 km)
@@ -107,12 +107,13 @@ DESCRIPTION:Ride ≈14 km up to Shiretoko Goko (Five Lakes)\nThe elevated b
  al: Kamuiwakka direction past the lakes. Road status changes\, so check on
   the day\nSleep: Utoro Onsen\n🗣 きれい (kirei) = beautiful / clean\n
  🗣 写真を撮ってもいいですか (shashin o totte mo ii desu ka?)
-  = May I take a photo?\nhttps://nadavv.github.io/hokkaido-trip-2027/#d4
-URL:https://nadavv.github.io/hokkaido-trip-2027/#d4
+  = May I take a photo?\nhttps://nadav-builds.github.io/hokkaido-trip-2027/
+ #d4
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d4
 END:VEVENT
 BEGIN:VEVENT
 UID:d5@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Day 5: Shiretoko Pass (738 m) → Rausu\, orca cruise #1 (≈35 km)
@@ -122,21 +123,21 @@ DESCRIPTION:Start early: cooler\, and fewer tour buses on R334\nPhoto at th
  se #1 from Rausu port\nEvening: Kumanoyu\, a free riverside open-air onsen
   run by locals. Strict etiquette: wash first\nSleep: Rausu (2 nights)\n
  🗣 シャチ (shachi) = orca / killer whale\n🗣 クジラ (kujira) = w
- hale\nhttps://nadavv.github.io/hokkaido-trip-2027/#d5
-URL:https://nadavv.github.io/hokkaido-trip-2027/#d5
+ hale\nhttps://nadav-builds.github.io/hokkaido-trip-2027/#d5
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d5
 END:VEVENT
 BEGIN:VEVENT
 UID:d5-1300@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;TZID=Asia/Tokyo:20270601T130000
 DTEND;TZID=Asia/Tokyo:20270601T153000
 SUMMARY:🐋 Rausu orca & whale cruise #1 (time TBC)
 DESCRIPTION:Check in 30 min before at the ticket office behind Michi-no-eki
-  Shiretoko Rausu.\nhttps://nadavv.github.io/hokkaido-trip-2027/#d5
+  Shiretoko Rausu.\nhttps://nadav-builds.github.io/hokkaido-trip-2027/#d5
 END:VEVENT
 BEGIN:VEVENT
 UID:d6@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:Day 6: Rausu: orca cruise #2\, tide-pool onsen (≈20 km)
@@ -146,21 +147,22 @@ DESCRIPTION:Morning orca cruise #2\, a second chance if #1 was quiet or fog
  d ends\nSeseki Onsen: a hot spring in a rock pool on the beach. It only su
  rfaces at low tide\, so check the tide table\nRausu Visitor Center\nSleep:
   Rausu\n🗣 温泉 (onsen) = hot spring\n🗣 気持ちいい (kimochi ii
- ) = (this) feels great\nhttps://nadavv.github.io/hokkaido-trip-2027/#d6
-URL:https://nadavv.github.io/hokkaido-trip-2027/#d6
+ ) = (this) feels great\nhttps://nadav-builds.github.io/hokkaido-trip-2027/
+ #d6
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d6
 END:VEVENT
 BEGIN:VEVENT
 UID:d6-0800@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;TZID=Asia/Tokyo:20270602T080000
 DTEND;TZID=Asia/Tokyo:20270602T103000
 SUMMARY:🐋 Rausu orca & whale cruise #2 (time TBC)
-DESCRIPTION:Backup / second chance.\nhttps://nadavv.github.io/hokkaido-trip
- -2027/#d6
+DESCRIPTION:Backup / second chance.\nhttps://nadav-builds.github.io/hokkaid
+ o-trip-2027/#d6
 END:VEVENT
 BEGIN:VEVENT
 UID:d7@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:Day 7: Rausu → Shibetsu → Notsuke Peninsula (≈75 km)
@@ -169,13 +171,13 @@ DESCRIPTION:Coastal R335 south\, flat\, with Kunashiri Island across the st
   the Notsuke Peninsula Nature Center. Walk to Todowara\, a dead fir forest
   drowned by the sea\nLate light on the spit: deer silhouettes\, eagles\nSl
  eep: Shibetsu or Odaito (Bekkai)\n🗣 鹿 (shika) = deer\n🗣 キタキ
- ツネ (kita-kitsune) = (northern) red fox\nhttps://nadavv.github.io/hokka
- ido-trip-2027/#d7
-URL:https://nadavv.github.io/hokkaido-trip-2027/#d7
+ ツネ (kita-kitsune) = (northern) red fox\nhttps://nadav-builds.github.io
+ /hokkaido-trip-2027/#d7
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d7
 END:VEVENT
 BEGIN:VEVENT
 UID:d8@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Day 8: Odaito → Lake Furen & Shunkunitai → Nemuro (≈75 km)
@@ -185,12 +187,12 @@ DESCRIPTION:Quiet straight roads through Bekkai's dairy plains (cows outnum
  uro\, Japan's easternmost city\nSleep: Nemuro (2 nights)\n🗣 これを
  ください (kore o kudasai) = This one\, please\n🗣 おすすめは何
  ですか (osusume wa nan desu ka?) = What do you recommend?\nhttps://nada
- vv.github.io/hokkaido-trip-2027/#d8
-URL:https://nadavv.github.io/hokkaido-trip-2027/#d8
+ v-builds.github.io/hokkaido-trip-2027/#d8
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d8
 END:VEVENT
 BEGIN:VEVENT
 UID:d9@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:Day 9: Cape Nosappu loop (Japan's east tip) (≈50 km)
@@ -199,13 +201,13 @@ DESCRIPTION:Crazy option: sunrise at Cape Nosappu ≈3:35\, the first sunri
  long the Habomai / Pacific side\nKuril Islands views: Russian-administered
  \, claimed by Japan. Expect political monuments at the cape\nAfternoon: Ha
  nasaki harbour and its basalt 'wheel rock' (Kuruma-ishi)\, then nap\nSleep
- : Nemuro\n🗣 霧 (kiri) = fog\n🗣 風 (kaze) = wind\nhttps://nadavv.gi
- thub.io/hokkaido-trip-2027/#d9
-URL:https://nadavv.github.io/hokkaido-trip-2027/#d9
+ : Nemuro\n🗣 霧 (kiri) = fog\n🗣 風 (kaze) = wind\nhttps://nadav-bui
+ lds.github.io/hokkaido-trip-2027/#d9
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d9
 END:VEVENT
 BEGIN:VEVENT
 UID:d10@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Day 10: Ochiishi puffin cruise → Kiritappu (≈68 km)
@@ -214,22 +216,22 @@ DESCRIPTION:≈25 km to Ochiishi port for the Ochiishi Nature Cruise: a bir
  shi\, Biwase. Cliff\, meadow and fog\nArrive at Kiritappu\, a fishing vill
  age on a headland in a Ramsar wetland\nSleep: Kiritappu (Hamanaka)\n🗣 
  ラッコ (rakko) = sea otter\n🗣 予約しています (yoyaku shite im
- asu) = I have a reservation\nhttps://nadavv.github.io/hokkaido-trip-2027/#
- d10
-URL:https://nadavv.github.io/hokkaido-trip-2027/#d10
+ asu) = I have a reservation\nhttps://nadav-builds.github.io/hokkaido-trip-
+ 2027/#d10
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d10
 END:VEVENT
 BEGIN:VEVENT
 UID:d10-0800@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;TZID=Asia/Tokyo:20270606T080000
 DTEND;TZID=Asia/Tokyo:20270606T103000
 SUMMARY:🐧 Ochiishi Nature Cruise (time TBC)
-DESCRIPTION:Bring binoculars and a warm hat.\nhttps://nadavv.github.io/hokk
- aido-trip-2027/#d10
+DESCRIPTION:Bring binoculars and a warm hat.\nhttps://nadav-builds.github.i
+ o/hokkaido-trip-2027/#d10
 END:VEVENT
 BEGIN:VEVENT
 UID:d11@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
 SUMMARY:Day 11: Cape Kiritappu otters → Akkeshi oysters (≈45 km)
@@ -238,12 +240,12 @@ DESCRIPTION:Early: Cape Kiritappu lookout. Sea otters often float in the ke
  Short ride to Akkeshi: oysters at Michi-no-eki Akkeshi 'Conchiglie'\, or b
  uy them at the shop and grill them yourself\nLazy afternoon by Lake Akkesh
  i\nSleep: Akkeshi\n🗣 牡蠣 (kaki) = oyster\n🗣 生 (nama) = raw / dr
- aught\nhttps://nadavv.github.io/hokkaido-trip-2027/#d11
-URL:https://nadavv.github.io/hokkaido-trip-2027/#d11
+ aught\nhttps://nadav-builds.github.io/hokkaido-trip-2027/#d11
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d11
 END:VEVENT
 BEGIN:VEVENT
 UID:d12@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Day 12: Akkeshi → Kushiro Marsh (east side) → Kushiro (≈80 km
@@ -254,12 +256,12 @@ DESCRIPTION:Inland on quiet roads to the east side of Kushiro Shitsugen Nat
  ro\nCollect the bags we posted on Day 0\, then a big dinner\nSleep: Kushir
  o city\n🗣 タンチョウ (tanchō) = red-crowned crane\n🗣 右 / 左
   / まっすぐ (migi / hidari / massugu) = right / left / straight on\nht
- tps://nadavv.github.io/hokkaido-trip-2027/#d12
-URL:https://nadavv.github.io/hokkaido-trip-2027/#d12
+ tps://nadav-builds.github.io/hokkaido-trip-2027/#d12
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d12
 END:VEVENT
 BEGIN:VEVENT
 UID:d13@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:Day 13: Kushiro market → marsh observatory → crane center → K
@@ -270,21 +272,21 @@ DESCRIPTION:Breakfast at Washō Market: katte-don. Buy a bowl of rice\, the
  n≈15 km to KUH. Pack the bikes\, fly back to Haneda in the evening\nSlee
  p: Tokyo\n🗣 お世話になりました (o-sewa ni narimashita) = Thank
   you for everything (on leaving)\n🗣 また来ます (mata kimasu) = I'l
- l come again\nhttps://nadavv.github.io/hokkaido-trip-2027/#d13
-URL:https://nadavv.github.io/hokkaido-trip-2027/#d13
+ l come again\nhttps://nadav-builds.github.io/hokkaido-trip-2027/#d13
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d13
 END:VEVENT
 BEGIN:VEVENT
 UID:d13-1800@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;TZID=Asia/Tokyo:20270609T180000
 DTEND;TZID=Asia/Tokyo:20270609T194500
 SUMMARY:✈ KUH → HND (time TBC)
-DESCRIPTION:Get there 1.5 h early to pack the bikes.\nhttps://nadavv.github
- .io/hokkaido-trip-2027/#d13
+DESCRIPTION:Get there 1.5 h early to pack the bikes.\nhttps://nadav-builds.
+ github.io/hokkaido-trip-2027/#d13
 END:VEVENT
 BEGIN:VEVENT
 UID:t1@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Tokyo 1: Tokyo free day (buffer)
@@ -293,12 +295,12 @@ DESCRIPTION:Laundry and sleep: you've earned it\nSend the bikes ahead (to t
  anaka old town\, Ueno park\, a depachika (department-store food hall)\nSle
  ep: Tokyo (Ueno / Akihabara side is handy for Saitama)\n🗣 駅 (eki) = s
  tation\n🗣 楽しかった！ (tanoshikatta!) = That was fun!\nhttps://n
- adavv.github.io/hokkaido-trip-2027/#t1
-URL:https://nadavv.github.io/hokkaido-trip-2027/#t1
+ adav-builds.github.io/hokkaido-trip-2027/#t1
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#t1
 END:VEVENT
 BEGIN:VEVENT
 UID:t2@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:Tokyo 2: Tokyo free day
@@ -307,12 +309,12 @@ DESCRIPTION:Second buffer day. If a flight was cancelled\, this is where we
  wa record shops (Radiohead pre-game)\nSleep: Tokyo\n🗣 これはいく
  らですか (kore wa ikura desu ka?) = How much is this?\n🗣 カード
  は使えますか (kādo wa tsukaemasu ka?) = Can I pay by card?\nhttps:/
- /nadavv.github.io/hokkaido-trip-2027/#t2
-URL:https://nadavv.github.io/hokkaido-trip-2027/#t2
+ /nadav-builds.github.io/hokkaido-trip-2027/#t2
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#t2
 END:VEVENT
 BEGIN:VEVENT
 UID:t3@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Concert: 🎸 Radiohead\, Saitama Super Arena
@@ -322,16 +324,17 @@ DESCRIPTION:The arena is in Saitama-Shintoshin\, not central Tokyo: ≈30
   ticket)\nJapanese crowds are quiet between songs and very orderly leaving
  . Allow time for the station queue\nSleep: Tokyo\n🗣 ライブ (raibu) =
   concert / gig\n🗣 最高！ (saikō!) = The best! / awesome!\nhttps://n
- adavv.github.io/hokkaido-trip-2027/#t3
-URL:https://nadavv.github.io/hokkaido-trip-2027/#t3
+ adav-builds.github.io/hokkaido-trip-2027/#t3
+URL:https://nadav-builds.github.io/hokkaido-trip-2027/#t3
 END:VEVENT
 BEGIN:VEVENT
 UID:t3-1530@hokkaido-trip-2027
-DTSTAMP:20261127T211111Z
+DTSTAMP:20261127T213149Z
 DTSTART;TZID=Asia/Tokyo:20270612T153000
 DTEND;TZID=Asia/Tokyo:20270612T213000
 SUMMARY:🎸 Radiohead · GMO Arena Saitama (Saitama Super Arena)
 DESCRIPTION:Doors ≈15:30\, show ≈18:00 (per reports\, check ticket). Sa
- itama-Shintoshin station.\nhttps://nadavv.github.io/hokkaido-trip-2027/#t3
+ itama-Shintoshin station.\nhttps://nadav-builds.github.io/hokkaido-trip-20
+ 27/#t3
 END:VEVENT
 END:VCALENDAR

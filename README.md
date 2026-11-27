@@ -1,6 +1,6 @@
 # Hokkaido by Bike 2027
 
-A live trip guide: **https://nadavv.github.io/hokkaido-trip-2027/**
+A live trip guide: **https://nadav-builds.github.io/hokkaido-trip-2027/**
 
 Tokyo (27 May) → 13 days cycling Eastern Hokkaido, Memanbetsu → Kushiro (28 May – 9 Jun) → Tokyo → Radiohead at Saitama Super Arena (12 Jun 2027). Includes daily Japanese phrases with audio and flashcards, a booking checklist, a calendar feed (`trip.ics`) and offline mode.
 

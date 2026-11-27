@@ -8,5 +8,10 @@
     "v": "2.0.0",
     "date": "2026-11-27",
     "note": "Re-route (lakes first, Pacific finish), two orca cruises, dates, Tokyo + Radiohead, daily Japanese"
+  },
+  {
+    "v": "2.0.1",
+    "date": "2026-11-27",
+    "note": "Moved to the nadav-builds GitHub org (links + calendar feed URLs)"
   }
 ]

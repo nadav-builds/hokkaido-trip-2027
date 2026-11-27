@@ -18,7 +18,7 @@ import shutil
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SITE_URL = "https://nadavv.github.io/hokkaido-trip-2027/"
+SITE_URL = "https://nadav-builds.github.io/hokkaido-trip-2027/"
 
 
 def load_trip():
