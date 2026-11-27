@@ -1,5 +1,5 @@
 // Offline support: after one online visit the guide works without signal (handy on Shiretoko Pass).
-const CACHE = "hokkaido-v1.0.0";
+const CACHE = "hokkaido-v2.0.0";
 const SHELL = ["./", "index.html", "assets/style.css", "assets/app.js", "data/trip.json", "versions.json", "manifest.webmanifest",
   "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css", "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
