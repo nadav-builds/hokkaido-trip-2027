@@ -2,14 +2,28 @@
   "meta": {
     "title": "Hokkaido by Bike 2027",
     "subtitle": "Tokyo → 13 days cycling Eastern Hokkaido (lakes, Shiretoko, the orca strait, the foggy far east, oysters and cranes) → back to Tokyo for Radiohead. A little Japanese every day.",
-    "version": "2.0.1",
+    "version": "2.1.0",
     "updated": "2026-11-27",
-    "versionNote": "Re-routed: volcanic lakes first, Pacific coast to finish. This drops the impossible Attoko → Kussharo leg, adds two chances at orcas plus puffin, sea-otter and bear boats, sets the dates, and adds Tokyo, Radiohead and Japanese.",
+    "versionNote": "Concert is Fri 11 Jun, not the 12th. Added flights from Innsbruck via Munich, and the 700–900 km options: which airports, trains and extra days each one needs.",
     "repo": "nadav-builds/hokkaido-trip-2027",
-    "glanceLead": "Land in Tokyo Thu 27 May. Fly to Memanbetsu (MMB) Fri 28 May and ride 13 days to Kushiro (KUH). Fly back Wed 9 Jun, leaving two full Tokyo days as a buffer before Radiohead on Sat 12 Jun.",
-    "daysLead": "Each day has a plan, wildlife odds, what to eat, practical notes and a few Japanese phrases. Rest-ish days are green. Nothing here is fixed: question everything."
+    "glanceLead": "Fly Innsbruck → Munich → Tokyo, landing Thu 27 May. Fly to Memanbetsu (MMB) Fri 28 May, ride to Kushiro (KUH), fly back Wed 9 Jun. One Tokyo buffer day, then Radiohead on Fri 11 Jun. The day-by-day below is still the ≈715 km version: see 'Route length & airports' to stretch it to 900.",
+    "daysLead": "Each day has a plan, wildlife odds, what to eat, practical notes and a few Japanese phrases. Rest-ish days are green. Nothing here is fixed: question everything.",
+    "chips": [
+      {
+        "t": "🎸 Radiohead · Fri 11 Jun",
+        "c": "shu"
+      },
+      {
+        "t": "🐋 2 orca cruises",
+        "c": "matcha"
+      },
+      {
+        "t": "🚄 bike + train OK",
+        "c": "ai"
+      }
+    ]
   },
-  "glanceNote": "<p><b>Why this shape?</b> Kushiro is one of Japan's foggiest airports in June, and flights get cancelled. Two days of slack before the concert means a cancelled flight is a story, not a missed show. If we'd rather have the slack in Hokkaido, a 14th riding day fits (fly back 10 Jun). That would let us add Lake Akan; see the open questions.</p>",
+  "glanceNote": "<p><b>Why fly back on the 9th?</b> Kushiro is one of Japan's foggiest airports in June. Flying back on 9 Jun leaves the morning of 10 Jun as a backup flight, and still a day before the show. Want more riding? Fly back 10 Jun morning instead (see the options).</p>",
   "days": [
     {
       "id": "t0",
@@ -1000,7 +1014,7 @@
         "Airport snack: Kushiro <i>Spa-katsu</i> (meat sauce spaghetti + cutlet, sizzling)"
       ],
       "notes": [
-        "Fog plan: if the evening KUH flight cancels, there's a morning flight on 10 Jun and still two clear days before the show",
+        "Fog plan: if the evening KUH flight is cancelled, take the 10 Jun morning flight. That still lands us a day before the show",
         "Allow ≥1 h at the airport to box the bikes"
       ],
       "events": [
@@ -1040,13 +1054,13 @@
       "date": "2027-06-10",
       "label": "Tokyo 1",
       "type": "tokyo",
-      "short": "Tokyo free day (buffer)",
-      "title": "Tokyo: recover, wash, eat",
+      "short": "Tokyo buffer day",
+      "title": "Tokyo: recover, wash, eat (and the backup flight day)",
       "sleep": "Tokyo (Ueno / Akihabara side is handy for Saitama)",
       "plan": [
-        "Laundry and sleep: you've earned it",
-        "Send the bikes ahead (to the departure airport, or by takkyūbin)",
-        "Ideas: an onsen-style sentō, Yanaka old town, Ueno park, a depachika (department-store food hall)"
+        "If 9 Jun's KUH flight was fogged out, today's morning flight is the backup",
+        "Laundry, sleep, send the bikes ahead (takkyūbin to HND for the flight home)",
+        "Evening ideas: a sentō, Yanaka old town, a depachika food hall"
       ],
       "jp": [
         {
@@ -1062,44 +1076,22 @@
           "romaji": "tanoshikatta!",
           "en": "That was fun!",
           "note": "Casual past of tanoshii. Use it with friends, or about Hokkaido."
-        }
-      ]
-    },
-    {
-      "id": "t2",
-      "date": "2027-06-11",
-      "label": "Tokyo 2",
-      "type": "tokyo",
-      "short": "Tokyo free day",
-      "title": "Tokyo: a full free day",
-      "sleep": "Tokyo",
-      "plan": [
-        "Second buffer day. If a flight was cancelled, this is where we catch up",
-        "Ideas: teamLab, a Tsukiji outer-market breakfast, Shimokitazawa record shops (Radiohead pre-game)"
-      ],
-      "jp": [
+        },
         {
           "jp": "これはいくらですか",
           "romaji": "kore wa ikura desu ka?",
           "en": "How much is this?",
           "note": "Or show your phone calculator."
-        },
-        {
-          "jp": "カードは使えますか",
-          "kana": "カードはつかえますか",
-          "romaji": "kādo wa tsukaemasu ka?",
-          "en": "Can I pay by card?",
-          "note": "Less needed in Tokyo, very needed in rural Hokkaido."
         }
       ]
     },
     {
       "id": "t3",
-      "date": "2027-06-12",
+      "date": "2027-06-11",
       "label": "Concert",
       "type": "tokyo",
       "short": "🎸 Radiohead, Saitama Super Arena",
-      "title": "Radiohead at Saitama Super Arena",
+      "title": "Radiohead at Saitama Super Arena (Fri 11 Jun)",
       "sleep": "Tokyo",
       "plan": [
         "The arena is in <b>Saitama-Shintoshin</b>, not central Tokyo: ≈30–40 min by JR (Keihin-Tōhoku / Utsunomiya / Takasaki lines) from Ueno or Tokyo station",
@@ -1138,7 +1130,7 @@
   },
   "tokyo": {
     "title": "Tokyo & Radiohead 🎸",
-    "html": "<div class='note shu'><p><b>Heads-up:</b> the 12 June show is <b>not in central Tokyo</b>. It's at <b>GMO Arena Saitama (Saitama Super Arena)</b>, Saitama-Shintoshin, ≈30–40 min north by JR. Radiohead play there on 8, 9, 11, 12 and 13 June 2027.</p><p>The official Japan lottery presale ran 7–27 Sept 2026. <b>Do we have tickets?</b> If not, watch radiohead2027.jp for the general sale / resale. A 11 or 13 June ticket works with this plan too.</p></div><p>Tokyo bookends: <b>27 May</b> (arrive, sleep near Haneda, fly north the next morning) and <b>9–12 June</b> (two buffer days, then the concert). Stay on the north/east side of central Tokyo (Ueno, Akihabara, Nippori) for a short ride to Saitama-Shintoshin.</p>"
+    "html": "<div class='note shu'><p><b>The show is Fri 11 June</b> at <b>GMO Arena Saitama (Saitama Super Arena)</b>, Saitama-Shintoshin, ≈30–40 min north of central Tokyo by JR. It's not in Tokyo itself. (Radiohead play there 8, 9, 11, 12 and 13 June 2027.)</p></div><p>Tokyo bookends: <b>27 May</b> (land, sleep near Haneda, fly north the next morning, or connect straight through; see Flights) and <b>9–11 June</b> (land from Kushiro, one buffer day, concert). Stay on the north/east side of central Tokyo (Ueno, Akihabara, Nippori) for a short ride to Saitama-Shintoshin. Flight home on 12 June or later.</p>"
   },
   "japanese": {
     "intro": "<p>The goal is courtesy, not fluency: greet, thank, order, ask, and leave nicely. Each day adds a few phrases you'll use <i>that day</i>, and each has one small 💡 idea about how the language works. By Day 13 you'll know polite past tense without trying.</p><p class='pn'>Romaji with ō/ū means a long vowel: arigatō = a-ri-ga-toh.</p>",
@@ -1150,7 +1142,7 @@
       "items": [
         {
           "id": "radiohead",
-          "text": "Confirm <b>Radiohead tickets</b> (12 Jun, Saitama). If none, watch general sale / resale"
+          "text": "Confirm <b>Radiohead tickets</b> (Fri 11 Jun, Saitama). If none, watch general sale / resale"
         },
         {
           "id": "bikes",
@@ -1158,7 +1150,7 @@
         },
         {
           "id": "intl",
-          "text": "International flights into Tokyo on 27 May, and out after 12 Jun"
+          "text": "One ticket: Innsbruck (LH bus) → Munich → Haneda → Memanbetsu, back from Kushiro/Obihiro → Haneda → Munich → Innsbruck. Ask about the bike on the bus"
         },
         {
           "id": "lodge-shiretoko",
@@ -1175,7 +1167,7 @@
       "items": [
         {
           "id": "domestic",
-          "text": "Domestic flights HND → MMB (28 May) and KUH → HND (9 Jun). Check the bike-bag rules"
+          "text": "Domestic flights HND → MMB (28 May) and KUH/OBO → HND (9 or 10 Jun). Check the bike-bag rules"
         },
         {
           "id": "orca",
@@ -1195,7 +1187,7 @@
         },
         {
           "id": "lodge-rest",
-          "text": "All other nights: Kussharo, Kiyosato, Nemuro ×2, Akkeshi, Kushiro, Tokyo ×4"
+          "text": "All other nights: Kussharo, Kiyosato, Nemuro ×2, Akkeshi, Kushiro, Tokyo ×3"
         }
       ]
     },
@@ -1205,6 +1197,10 @@
         {
           "id": "gpx",
           "text": "Draw each day in RideWithGPS. Update the km in this guide (new version!)"
+        },
+        {
+          "id": "rinko",
+          "text": "Rinko bike bags (for trains), even if we never use them"
         },
         {
           "id": "gear",
@@ -1258,15 +1254,15 @@
     }
   ],
   "questions": [
-    "<b>Tickets:</b> do we already have Radiohead tickets? Which date?",
-    "<b>Bikes:</b> bring our own (which bikes, which bags?) or rent?",
-    "<b>Lake Akan:</b> v2 drops it, to fix the route. Worth a 14th riding day (fly back 10 Jun, one Tokyo buffer day)? Or swap out Day 4?",
-    "<b>Abashiri & Koshimizu</b> (Okhotsk lagoons, in v1) are dropped too. Miss them?",
-    "<b>Comfort level:</b> minshuku/ryokan with dinner every night, or a mix with business hotels in Nemuro and Kushiro?",
-    "<b>After the concert:</b> when do we leave Japan? Any more travel after 12 Jun?",
-    "<b>Distance appetite:</b> v2 averages ≈70 km on full riding days. More? Less?"
+    "<b>Distance:</b> option A (≈715), B (≈800) or C (≈880)? Or D, starting from Monbetsu? See 'Route length & airports'",
+    "<b>Fly back</b> 9 Jun (fog buffer) or 10 Jun morning (one more riding day)?",
+    "<b>Fly-through</b> to Memanbetsu on 27 May, or one night in Tokyo first?",
+    "<b>Tickets:</b> do we already have Radiohead tickets for 11 June?",
+    "<b>Bikes:</b> bring our own (which bikes, which bags?) or rent? This affects the LH bus, the fees and the rinko bags",
+    "<b>Flight home:</b> 12 Jun or later? Any more travel in Japan after the concert?",
+    "<b>Comfort level:</b> minshuku/ryokan with dinner every night, or a mix with business hotels in Nemuro and Kushiro?"
   ],
-  "changes": "<h3>v2.0.0: what changed from v1 and why</h3><ul><li><b>Fixed a broken leg.</b> v1's Day 8–9 (Nemuro → Nosappu → Attoko → Kussharo) is really ≈85 km then ≈100+ km, not 65 + 72. That's because Kussharo is inland near the start of the trip</li><li><b>New shape:</b> volcanic lakes first (Kussharo, Mashū, Iōzan, straight from MMB), then Shiretoko and the orca strait, then the Pacific coast (Notsuke, Furen, Nemuro, Kiritappu, Akkeshi) to Kushiro. It's one line with no backtracking</li><li><b>Orcas:</b> one cruise → <b>two</b> (+ fallback). Added a <b>bear boat</b> (Utoro) and a <b>puffin & sea-otter boat</b> (Ochiishi)</li><li><b>Added:</b> Notsuke Peninsula, Lake Furen, Cape Kiritappu, Akkeshi oysters, Kushiro's crane center</li><li><b>Dropped:</b> Abashiri/Koshimizu and Lake Akan (see open questions)</li><li><b>Dates set:</b> Tokyo 27 May → ride 28 May–9 Jun → Tokyo 10–11 Jun → Radiohead 12 Jun (Saitama, not Tokyo!)</li><li><b>Honest wildlife notes:</b> Steller's sea eagles are winter visitors and will mostly be gone. White-tailed eagles stay. Hanasaki crab season starts around July</li><li><b>New:</b> daily Japanese, flashcards, booking checklist, calendar feed, offline mode</li></ul>",
+  "changes": "<h3>v2.1.0</h3><ul><li><b>Concert date fixed:</b> Fri 11 June (still Saitama Super Arena). Tokyo buffer is now 1 day (10 Jun), plus the backup-flight logic</li><li><b>New: Flights from Innsbruck:</b> Lufthansa Express Bus → Munich → LH714 / NH218 nonstop to Haneda, and everything on one ticket</li><li><b>New: Route length & airports:</b> options from ≈715 to ≈880 km (Kushiro, Obihiro, Monbetsu), how to free riding days, and trains (rinko, Senmō line) as a safety net</li><li>Day-by-day unchanged until we pick an option (that will be v3)</li></ul><h3>v2.0.0: what changed from v1</h3><ul><li><b>Fixed a broken leg.</b> v1's Day 8–9 (Nemuro → Nosappu → Attoko → Kussharo) is really ≈85 km then ≈100+ km, not 65 + 72. That's because Kussharo is inland near the start of the trip</li><li><b>New shape:</b> volcanic lakes first (Kussharo, Mashū, Iōzan, straight from MMB), then Shiretoko and the orca strait, then the Pacific coast (Notsuke, Furen, Nemuro, Kiritappu, Akkeshi) to Kushiro. It's one line with no backtracking</li><li><b>Orcas:</b> one cruise → <b>two</b> (+ fallback). Added a <b>bear boat</b> (Utoro) and a <b>puffin & sea-otter boat</b> (Ochiishi)</li><li><b>Added:</b> Notsuke Peninsula, Lake Furen, Cape Kiritappu, Akkeshi oysters, Kushiro's crane center</li><li><b>Dropped:</b> Abashiri/Koshimizu and Lake Akan (see open questions)</li><li><b>Dates set:</b> Tokyo 27 May → ride 28 May–9 Jun → Tokyo 10–11 Jun → Radiohead 12 Jun (Saitama, not Tokyo!)</li><li><b>Honest wildlife notes:</b> Steller's sea eagles are winter visitors and will mostly be gone. White-tailed eagles stay. Hanasaki crab season starts around July</li><li><b>New:</b> daily Japanese, flashcards, booking checklist, calendar feed, offline mode</li></ul>",
   "sources": [
     {
       "t": "Radiohead announce 2027 Japan return (Tokyo Weekender)",
@@ -1297,6 +1293,55 @@
     {
       "t": "Guatemala trip guide: the inspiration for this site's format",
       "u": "https://toldry.github.io/guatemala-trip-2026/"
+    },
+    {
+      "t": "Lufthansa Express Bus (Innsbruck – Munich Airport)",
+      "u": "https://www.lufthansa.com/at/en/lufthansa-express-bus",
+      "n": "booking only with a flight; stops"
+    },
+    {
+      "t": "Lufthansa verbindet Innsbruck mit München (aeroTELEGRAPH)",
+      "u": "https://www.aerotelegraph.com/austria/lufthansa-verbindet-innsbruck-mit-bus-mit-muenchen/9gb5y2g",
+      "n": "≈4×/day"
+    },
+    {
+      "t": "Lufthansa schedule for Japan routes",
+      "u": "https://www.lufthansa.com/jp/en/local-page/schedule-for-japan-routes",
+      "n": "LH714/715 daily"
+    },
+    {
+      "t": "ANA international route information (Munich–Haneda)",
+      "u": "https://www.ana.co.jp/de/at/plan-book/routes-timetables/international-route-information/"
+    },
+    {
+      "t": "Lufthansa Group: up to 50 Japan flights/week in summer 2027",
+      "u": "https://newsroom.lufthansagroup.com/en/focus-on-japan-lufthansa-group-significantly-expands-its-services-and-will-offer-up-to-x50-flights-per-week-in-summer-2027/"
+    },
+    {
+      "t": "JR Hokkaido: luggage & bicycles",
+      "u": "https://www.jrhokkaido.co.jp/global/english/ticket/usage/usage04.html"
+    },
+    {
+      "t": "Ozora limited express (Ekitan)",
+      "u": "https://ekitan.com/en/article/ozora"
+    },
+    {
+      "t": "Tokachi-Obihiro Airport",
+      "u": "https://www.hokkaido-airports.com/en/obihiro/info/index.html"
+    }
+  ],
+  "sections": [
+    {
+      "id": "flights",
+      "title": "Flights from Innsbruck ✈",
+      "lead": "Innsbruck → (Lufthansa bus) → Munich → nonstop Haneda → Hokkaido, ideally all on one ticket.",
+      "html": "<div class='grid2'><div class='card'><h3>The chain</h3><ol>\n<li><b>Innsbruck → Munich Airport: Lufthansa Express Bus.</b> It leaves from in front of the Innsbruck terminal and runs ≈4×/day (per a 2025 report). <b>Only bookable as part of a Lufthansa/partner flight ticket.</b> Your boarding pass is your bus ticket, and you can't buy on board. Munich stop: bus station, stop 13 or 17 (sources disagree)</li>\n<li><b>Munich → Tokyo Haneda nonstop:</b> Lufthansa <b>LH714</b> and ANA <b>NH218</b>, daily and codeshared. Both are confirmed for winter 2026/27, and daily service is planned for summer 2027. It's an overnight flight, so leave Munich <b>26 May</b> to land on 27 May</li>\n<li><b>Haneda → Memanbetsu</b> (ANA/AIRDO or JAL), and back from <b>Kushiro or Obihiro</b>. Add the ANA domestic legs to the same Star Alliance ticket</li>\n<li><b>Home:</b> Haneda → Munich (LH715 / NH217) on 12 Jun or later, then the bus back to Innsbruck</li></ol></div>\n<div class='card'><h3>Why one ticket</h3><ul><li>Bags (and bikes) are checked through Innsbruck → Memanbetsu, and the airline rebooks us if a leg is late</li><li>Domestic add-on legs are often cheap on an international ticket</li><li><b>Fly-through option:</b> if the Haneda arrival is early enough, connect to Memanbetsu the same day (27 May). We wake up in Hokkaido and get a full riding Day 1</li></ul>\n<h3>Bike checks ⚠</h3><ul><li>Lufthansa charges a sports-equipment fee for bikes and wants them pre-registered. Check the current price per direction</li><li><b>Ask Lufthansa whether a bike box fits the Express Bus hold.</b> If not: ÖBB/DB train Innsbruck → München Hbf (≈1 h 50) + S-Bahn S1/S8 to the airport, or a van taxi</li></ul></div></div>\n<p class='pn'>Backup hubs: Lufthansa Group is expanding to ≈50 Japan flights a week in summer 2027 (incl. new Frankfurt–Narita), and Zurich (Swiss) is ≈3.5 h from Innsbruck by train. Both are worth comparing on price.</p>"
+    },
+    {
+      "id": "options",
+      "title": "Route length & airports: 700 to 900 km",
+      "lead": "The total depends mostly on where we start and finish, and on how many riding days we free up. Since we're open to trains, the airport no longer has to set the distance.",
+      "html": "<div class='tablewrap'><table><thead><tr><th>Option</th><th>Route change</th><th>≈ km</th><th>Riding days</th><th>Airport → Haneda</th></tr></thead><tbody>\n<tr><td><b>A</b> (current)</td><td>MMB → … → Akkeshi → Kushiro → KUH</td><td class='num'>≈715</td><td>13</td><td>KUH: JAL + ANA/AIRDO, several a day</td></tr>\n<tr><td><b>B</b> + Lake Akan</td><td>… Kushiro → Akan-ko (Ainu village, marimo, Mt Oakan) → down to KUH</td><td class='num'>≈800</td><td>14</td><td>KUH, same as A</td></tr>\n<tr><td><b>C</b> + Akan & Tokachi</td><td>… Kushiro → Akan-ko → Lake Onneto → Ashoro → Ikeda (wine town) → Obihiro → OBO</td><td class='num'>≈880</td><td>15</td><td>OBO (Tokachi-Obihiro): JAL + AIRDO/ANA daily</td></tr>\n<tr><td><b>D</b> Okhotsk start</td><td>Start at Monbetsu (MBE) → Lake Saroma → Abashiri → Bihoro Pass → … → KUH</td><td class='num'>≈850</td><td>15</td><td>MBE: only ≈1 ANA flight a day, so it's risky with bikes</td></tr>\n<tr><td><b>E</b> Ride + train</td><td>Any of the above, then <b>JR limited express</b> (bikes bagged) from wherever we stop to Kushiro, Obihiro or New Chitose (Sapporo)</td><td class='num'>any</td><td>flexible</td><td>New Chitose (CTS): dozens of flights a day</td></tr>\n</tbody></table></div>\n<div class='grid2' style='margin-top:1rem'><div class='card'><h3>Ways to free up riding days</h3><ul><li><b>+1 day:</b> fly back 10 Jun morning instead of 9 Jun. That still leaves a day before the show, but no fog buffer</li><li><b>+½ day:</b> fly straight through to Memanbetsu on 27 May, so Day 1 becomes a full day</li><li><b>+½–1 day:</b> combine short days: Nosappu into the Nemuro days, or Five Lakes into Day 3</li></ul><p><b>B</b> fits with one of these. <b>C</b> needs two of them, or a train hop somewhere.</p></div>\n<div class='card'><h3>Trains & buses: the safety net</h3><ul><li>Bikes ride free on JR trains if they're <b>taken apart and in a bike bag</b> (<i>rinko</i>). Bring a light rinko bag</li><li>The <b>JR Senmō line</b> runs <i>along our route</i>: Abashiri – Shiretoko-Shari – Kawayu Onsen – Mashū – Kushiro. It's the bail-out for wind, rain or tired legs</li><li><b>Ozora</b> limited express: Kushiro – Obihiro – Sapporo, ≈6/day. All limited expresses have been reserved-seat only since March 2026. Book the seat, and the space behind the last row for the bag</li><li><b>Nakashibetsu airport (SHB)</b>, near Shibetsu, is a mid-route emergency exit: ≈1 ANA flight a day to Haneda</li><li>Buses: rural buses may take a bagged bike if there's room. Don't plan around it</li></ul></div></div>\n<div class='note matcha'><p><b>Suggestion:</b> <b>C</b> (≈880 km, ending in Obihiro) gives us Lake Akan back, Lake Onneto (a colour-changing lake under a volcano) and the Tokachi plains. To fit it: fly back 10 Jun morning and either fly through on 27 May or take one train hop. Pick an option and the day-by-day gets rebuilt as v3.</p></div>"
     }
   ]
 }

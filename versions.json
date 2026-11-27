@@ -13,5 +13,10 @@
     "v": "2.0.1",
     "date": "2026-11-27",
     "note": "Moved to the nadav-builds GitHub org (links + calendar feed URLs)"
+  },
+  {
+    "v": "2.1.0",
+    "date": "2026-11-27",
+    "note": "Concert is Fri 11 Jun; flights from Innsbruck via Munich; 700–900 km route & airport options incl. trains"
   }
 ]

@@ -6,7 +6,7 @@ X-WR-CALNAME:Hokkaido by Bike 2027
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:t0@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Arrive: Land in Tokyo\, sleep near Haneda
@@ -23,7 +23,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#t0
 END:VEVENT
 BEGIN:VEVENT
 UID:d1@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Day 1: MMB → Bihoro Pass → Lake Kussharo (≈60 km)
@@ -40,7 +40,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d1
 END:VEVENT
 BEGIN:VEVENT
 UID:d1-0730@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;TZID=Asia/Tokyo:20270528T073000
 DTEND;TZID=Asia/Tokyo:20270528T091500
 SUMMARY:✈ HND → MMB (time TBC)
@@ -49,7 +49,7 @@ DESCRIPTION:Check bike bags in at least 60 min before departure.\nhttps://n
 END:VEVENT
 BEGIN:VEVENT
 UID:d2@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Day 2: Lake Mashū rim → Mt Iō → Nogami Pass → Kiyosato (≈
@@ -69,7 +69,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d2
 END:VEVENT
 BEGIN:VEVENT
 UID:d3@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Day 3: Shari → Oshinkoshin Falls → Utoro\, bear boat (≈52 km)
@@ -85,7 +85,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d3
 END:VEVENT
 BEGIN:VEVENT
 UID:d3-1400@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;TZID=Asia/Tokyo:20270530T140000
 DTEND;TZID=Asia/Tokyo:20270530T153000
 SUMMARY:🐻 Utoro bear-watching boat (time TBC)
@@ -94,7 +94,7 @@ DESCRIPTION:Small boat. Dress warm and waterproof.\nhttps://nadav-builds.gi
 END:VEVENT
 BEGIN:VEVENT
 UID:d4@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Day 4: Shiretoko Five Lakes + Furepe Falls (≈32 km)
@@ -113,7 +113,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d4
 END:VEVENT
 BEGIN:VEVENT
 UID:d5@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Day 5: Shiretoko Pass (738 m) → Rausu\, orca cruise #1 (≈35 km)
@@ -128,7 +128,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d5
 END:VEVENT
 BEGIN:VEVENT
 UID:d5-1300@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;TZID=Asia/Tokyo:20270601T130000
 DTEND;TZID=Asia/Tokyo:20270601T153000
 SUMMARY:🐋 Rausu orca & whale cruise #1 (time TBC)
@@ -137,7 +137,7 @@ DESCRIPTION:Check in 30 min before at the ticket office behind Michi-no-eki
 END:VEVENT
 BEGIN:VEVENT
 UID:d6@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:Day 6: Rausu: orca cruise #2\, tide-pool onsen (≈20 km)
@@ -153,7 +153,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d6
 END:VEVENT
 BEGIN:VEVENT
 UID:d6-0800@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;TZID=Asia/Tokyo:20270602T080000
 DTEND;TZID=Asia/Tokyo:20270602T103000
 SUMMARY:🐋 Rausu orca & whale cruise #2 (time TBC)
@@ -162,7 +162,7 @@ DESCRIPTION:Backup / second chance.\nhttps://nadav-builds.github.io/hokkaid
 END:VEVENT
 BEGIN:VEVENT
 UID:d7@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:Day 7: Rausu → Shibetsu → Notsuke Peninsula (≈75 km)
@@ -177,7 +177,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d7
 END:VEVENT
 BEGIN:VEVENT
 UID:d8@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Day 8: Odaito → Lake Furen & Shunkunitai → Nemuro (≈75 km)
@@ -192,7 +192,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d8
 END:VEVENT
 BEGIN:VEVENT
 UID:d9@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:Day 9: Cape Nosappu loop (Japan's east tip) (≈50 km)
@@ -207,7 +207,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d9
 END:VEVENT
 BEGIN:VEVENT
 UID:d10@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Day 10: Ochiishi puffin cruise → Kiritappu (≈68 km)
@@ -222,7 +222,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d10
 END:VEVENT
 BEGIN:VEVENT
 UID:d10-0800@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;TZID=Asia/Tokyo:20270606T080000
 DTEND;TZID=Asia/Tokyo:20270606T103000
 SUMMARY:🐧 Ochiishi Nature Cruise (time TBC)
@@ -231,7 +231,7 @@ DESCRIPTION:Bring binoculars and a warm hat.\nhttps://nadav-builds.github.i
 END:VEVENT
 BEGIN:VEVENT
 UID:d11@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
 SUMMARY:Day 11: Cape Kiritappu otters → Akkeshi oysters (≈45 km)
@@ -245,7 +245,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d11
 END:VEVENT
 BEGIN:VEVENT
 UID:d12@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Day 12: Akkeshi → Kushiro Marsh (east side) → Kushiro (≈80 km
@@ -261,7 +261,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d12
 END:VEVENT
 BEGIN:VEVENT
 UID:d13@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:Day 13: Kushiro market → marsh observatory → crane center → K
@@ -277,7 +277,7 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#d13
 END:VEVENT
 BEGIN:VEVENT
 UID:d13-1800@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;TZID=Asia/Tokyo:20270609T180000
 DTEND;TZID=Asia/Tokyo:20270609T194500
 SUMMARY:✈ KUH → HND (time TBC)
@@ -286,37 +286,23 @@ DESCRIPTION:Get there 1.5 h early to pack the bikes.\nhttps://nadav-builds.
 END:VEVENT
 BEGIN:VEVENT
 UID:t1@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
-SUMMARY:Tokyo 1: Tokyo free day (buffer)
-DESCRIPTION:Laundry and sleep: you've earned it\nSend the bikes ahead (to t
- he departure airport\, or by takkyūbin)\nIdeas: an onsen-style sentō\, Y
- anaka old town\, Ueno park\, a depachika (department-store food hall)\nSle
- ep: Tokyo (Ueno / Akihabara side is handy for Saitama)\n🗣 駅 (eki) = s
- tation\n🗣 楽しかった！ (tanoshikatta!) = That was fun!\nhttps://n
- adav-builds.github.io/hokkaido-trip-2027/#t1
+SUMMARY:Tokyo 1: Tokyo buffer day
+DESCRIPTION:If 9 Jun's KUH flight was fogged out\, today's morning flight i
+ s the backup\nLaundry\, sleep\, send the bikes ahead (takkyūbin to HND fo
+ r the flight home)\nEvening ideas: a sentō\, Yanaka old town\, a depachik
+ a food hall\nSleep: Tokyo (Ueno / Akihabara side is handy for Saitama)\n
+ 🗣 駅 (eki) = station\n🗣 楽しかった！ (tanoshikatta!) = That w
+ as fun!\nhttps://nadav-builds.github.io/hokkaido-trip-2027/#t1
 URL:https://nadav-builds.github.io/hokkaido-trip-2027/#t1
 END:VEVENT
 BEGIN:VEVENT
-UID:t2@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
+UID:t3@hokkaido-trip-2027
+DTSTAMP:20261127T214339Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
-SUMMARY:Tokyo 2: Tokyo free day
-DESCRIPTION:Second buffer day. If a flight was cancelled\, this is where we
-  catch up\nIdeas: teamLab\, a Tsukiji outer-market breakfast\, Shimokitaza
- wa record shops (Radiohead pre-game)\nSleep: Tokyo\n🗣 これはいく
- らですか (kore wa ikura desu ka?) = How much is this?\n🗣 カード
- は使えますか (kādo wa tsukaemasu ka?) = Can I pay by card?\nhttps:/
- /nadav-builds.github.io/hokkaido-trip-2027/#t2
-URL:https://nadav-builds.github.io/hokkaido-trip-2027/#t2
-END:VEVENT
-BEGIN:VEVENT
-UID:t3@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
-DTSTART;VALUE=DATE:20270612
-DTEND;VALUE=DATE:20270613
 SUMMARY:Concert: 🎸 Radiohead\, Saitama Super Arena
 DESCRIPTION:The arena is in Saitama-Shintoshin\, not central Tokyo: ≈30
  –40 min by JR (Keihin-Tōhoku / Utsunomiya / Takasaki lines) from Ueno o
@@ -329,9 +315,9 @@ URL:https://nadav-builds.github.io/hokkaido-trip-2027/#t3
 END:VEVENT
 BEGIN:VEVENT
 UID:t3-1530@hokkaido-trip-2027
-DTSTAMP:20261127T213149Z
-DTSTART;TZID=Asia/Tokyo:20270612T153000
-DTEND;TZID=Asia/Tokyo:20270612T213000
+DTSTAMP:20261127T214339Z
+DTSTART;TZID=Asia/Tokyo:20270611T153000
+DTEND;TZID=Asia/Tokyo:20270611T213000
 SUMMARY:🎸 Radiohead · GMO Arena Saitama (Saitama Super Arena)
 DESCRIPTION:Doors ≈15:30\, show ≈18:00 (per reports\, check ticket). Sa
  itama-Shintoshin station.\nhttps://nadav-builds.github.io/hokkaido-trip-20

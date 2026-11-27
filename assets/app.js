@@ -97,8 +97,7 @@
         <span class="chip ai">${fmt(first)} → ${fmt(last)} 2027</span>
         <span class="chip">${rideDays.length} days in Hokkaido</span>
         <span class="chip">≈${totalKm} km · ↑≈${(totalClimb / 1000).toFixed(1)} km climbing</span>
-        <span class="chip shu">🎸 Radiohead · Sat 12 Jun</span>
-        <span class="chip matcha">🐋 2 orca cruises</span>
+        ${(T.meta.chips || []).map((c) => `<span class="chip ${esc(c.c || "")}">${esc(c.t)}</span>`).join("")}
       </div>
       ${IS_SNAPSHOT ? `<div class="note shu"><p>You're viewing an <b>old version (v${esc(T.meta.version)})</b>. <a href="${ROOT}">Go to the latest plan →</a></p></div>` : ""}
       <div class="today">${todayCard}${verCard}</div>
@@ -106,7 +105,7 @@
 
     // ---------- toc ----------
     const tocItems = [
-      ["glance", "Trip at a glance"], ["map-sec", "Route map"], ["orca", "Orca hunt plan 🐋"], ["days", "Day by day"],
+      ["glance", "Trip at a glance"], ...(T.sections || []).map((x) => [x.id, x.title]), ["map-sec", "Route map"], ["orca", "Orca hunt plan 🐋"], ["days", "Day by day"],
       ["tokyo", "Tokyo & Radiohead"], ["japanese", "Japanese, a little a day"], ["book", "Booking checklist"],
       ["practical", "Practical: bikes, bears, onsen…"], ["questions", "Open questions"], ["changes", "What changed & versions"], ["sources", "Sources"],
     ].filter(([id]) => id !== "orca" || T.orca).filter(([id]) => id !== "tokyo" || T.tokyo);
@@ -186,7 +185,8 @@
       ${tocItems.slice(0, 8).map(([id, t]) => `<a href="#${id}">${t.replace(/ [🐋]/u, "")}</a>`).join("")}
       <button class="btn" id="theme" aria-label="Toggle dark mode">◐</button></div></nav>`;
 
-    document.getElementById("app").innerHTML = top + hero + toc + glance + map + orca + daysSec + tokyo + jp + book + practical + questions + changes + sources +
+    const extra = (T.sections || []).map((x) => sec(x.id, x.title, x.html, x.lead)).join("");
+    document.getElementById("app").innerHTML = top + hero + toc + glance + extra + map + orca + daysSec + tokyo + jp + book + practical + questions + changes + sources +
       `<footer><div class="wrap">v${esc(T.meta.version)} · built from <a href="https://github.com/${esc(T.meta.repo)}">${esc(T.meta.repo)}</a> · map © OpenStreetMap contributors · calendar feed: <a href="${ROOT}trip.ics">trip.ics</a></div></footer>`;
 
     // interactions
