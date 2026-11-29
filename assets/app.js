@@ -115,7 +115,7 @@
     const glance = sec("glance", "Trip at a glance",
       `<div class="tablewrap"><table><thead><tr><th>Date</th><th>Day</th><th>Route</th><th>km</th><th>↑ m</th><th>Sleep</th></tr></thead><tbody>
       ${days.map((d) => `<tr class="t-${d.type} ${d.date === TODAY ? "is-today" : ""}">
-        <td class="num">${fmt(d.date)}</td><td><a href="#${d.id}">${esc(d.label)}</a></td><td>${esc(d.short || d.title)}</td>
+        <td class="num">${fmt(d.date)}</td><td><a href="#${d.id}">${esc(d.label)}</a></td><td>${esc(d.short || d.title)}${d.foodflag ? ` <span title="${esc(d.foodflag)}">🍙</span>` : ""}</td>
         <td class="num">${d.km ? `<span class="kmbar" style="width:${Math.round((d.km / maxKm) * 46)}px"></span>≈${d.km}` : "—"}</td>
         <td class="num">${d.climb ? "≈" + d.climb : "—"}</td><td>${esc(d.sleep || "")}</td></tr>`).join("")}
       </tbody></table></div>
@@ -137,7 +137,7 @@
         <header><span class="dnum">${esc(d.label)} · ${fmt(d.date)}</span><h3>${esc(d.title)}</h3></header>
         <div class="meta"><span class="chip ${cls}">${lab}</span>
           ${d.km ? `<span class="chip">≈${d.km} km</span>` : ""}${d.climb ? `<span class="chip">↑≈${d.climb} m</span>` : ""}
-          ${d.sleep ? `<span class="chip">🛏 ${esc(d.sleep)}</span>` : ""}</div>
+          ${d.sleep ? `<span class="chip">🛏 ${esc(d.sleep)}</span>` : ""}${d.foodflag ? `<span class="chip shu">🍙 ${esc(d.foodflag)}: carry food</span>` : ""}</div>
         ${d.intro ? `<p>${d.intro}</p>` : ""}
         <div class="cols"><div>
           ${d.plan ? `<div class="label">The day's plan</div>${list(d.plan)}` : ""}

@@ -43,5 +43,10 @@
     "v": "3.0.2",
     "date": "2026-11-27",
     "note": "Decided: keep v3; coast-only variant considered and dropped"
+  },
+  {
+    "v": "3.1.0",
+    "date": "2026-11-27",
+    "note": "Where to eat each day; remote stretches and must-book-dinner nights flagged"
   }
 ]
