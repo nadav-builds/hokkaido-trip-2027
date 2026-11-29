@@ -48,5 +48,10 @@
     "v": "3.1.0",
     "date": "2026-11-27",
     "note": "Where to eat each day; remote stretches and must-book-dinner nights flagged"
+  },
+  {
+    "v": "3.2.0",
+    "date": "2026-11-27",
+    "note": "Camping: tent by default, campground opening dates per night, lake campsites at Wakoto & Onneto"
   }
 ]
